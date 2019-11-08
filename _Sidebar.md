@@ -15,11 +15,6 @@
 - [Recommendations](recommendations)
 - [After Discovery](after-discovery)
 
-**Prototyping**
-
-- [Prototyping Design Considerations](prototyping-design considerations)
-- [Prototype analysis](Prototype analysis)
-
 **Users**
 
 - [Research](discovery-research)
@@ -43,6 +38,11 @@
 - [Volumes & metrics](volumes-and-metrics)
 
 **Design**
+
+**Prototyping**
+
+- [Prototyping Design Considerations](prototyping-design considerations)
+- [Prototype analysis](Prototype analysis)
 
 
 **Technology**
