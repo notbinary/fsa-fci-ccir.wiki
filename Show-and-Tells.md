@@ -1,0 +1,17 @@
+We'd like to share our progress and to hear your feedback and suggestions as we go through the Discovery process. 
+
+Tune in on **Fridays** at **11am-12pm**: https://whereby.com/fsa-inspections. 
+
+Anyone involved with or who uses the meat plant inspections service or data is welcome to join the video call.  
+
+Below is an archive of the sessions. 
+
+Sprint | Dates | Slides | Video | Weeknotes
+---|---|---|---|---
+1 | 4-8 Nov | [Slides](https://docs.google.com/presentation/d/1vqOPj6VvJPT3jbkbNJtquYxVcnXtCu-Phz90CWW-c3c/edit?usp=sharing) | | [Weeknotes]
+2 | 11-15 Nov | [Slides] |  | [Weeknotes]
+3 | 18-22 Nov | [Slides] | | [Weeknotes]
+4 | 25-29 Nov | [Slides] | | [Weeknotes]
+5 | 2-6 Dec | [Slides] | | [Weeknotes]
+6 | 9-13 Dec | [Slides] | | [Weeknotes]
+7 | 16-20 Dec | [Slides] | | [Weeknotes]
