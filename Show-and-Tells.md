@@ -8,7 +8,7 @@ Below is an archive of the sessions.
 
 Sprint | Dates | Slides | Video | Weeknotes
 ---|---|---|---|---
-1 | 4-8 Nov | [Slides](https://docs.google.com/presentation/d/1vqOPj6VvJPT3jbkbNJtquYxVcnXtCu-Phz90CWW-c3c/edit?usp=sharing) | | [Weeknotes]
+1 | 4-8 Nov | [Slides](https://docs.google.com/presentation/d/1vqOPj6VvJPT3jbkbNJtquYxVcnXtCu-Phz90CWW-c3c/edit?usp=sharing) | [Video](https://vimeo.com/371912693) | [Weeknotes]
 2 | 11-15 Nov | [Slides] |  | [Weeknotes]
 3 | 18-22 Nov | [Slides] | | [Weeknotes]
 4 | 25-29 Nov | [Slides] | | [Weeknotes]
