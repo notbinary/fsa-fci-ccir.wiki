@@ -1,4 +1,4 @@
-Notbinary run Discoveries with a pragmatic rather than dogmatic approach - with a strong focus on co-design with the client team members.
+[Notbinary](https://notbinary.co.uk) run Discoveries with a pragmatic rather than dogmatic approach - with a strong focus on co-design with the client team members.
 
 We use a lightweight lean/agile approach which focuses on a rapid cycle of sprint-planning and delivery activities (including daily stand-up meetings and regular [[showcase activities|show-and-tells]], and sprint [[retrospectives]]. This ensures work is delivered both quickly and incrementally, enabling us to demonstrate real progress and capture early feedback. 
 
@@ -14,7 +14,7 @@ A recent addition to our ways of working is a commitment to following the advice
 - [Work in the open](https://notbinary.co.uk/what-we-do/how-we-deliver/ways-of-working/)
 - Actively share as we go
 - Run agile with user-centered design
-- Publish week notes
+- Publish [week notes](https://github.com/notbinary/fsa-weeknotes/wiki)
 
 # Agile practices
 
@@ -22,5 +22,5 @@ The team:
 - Uses sprint planning to commit to a set of tasks to achieve within a sprint
 - Maintains an open project board
 - Works with the [[Product Owner|team]] to define and prioritise the backlog
-- Regularly conducts sprint retrospectives
-- Conduct weekly show & tells
+- Regularly conducts sprint [[retrospectives]]
+- Conduct weekly [[show & tells|show-and-tells]]
