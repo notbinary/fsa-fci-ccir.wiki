@@ -7,7 +7,7 @@ Anyone involved with or who uses the meat plant inspections service or data is w
 Below is an archive of the sessions. 
 
 Sprint | Dates | Slides | Video | Weeknotes
----|---|---|---|---
+:---:|---|---|---|---
 1 | 4-8 Nov | [Slides](https://docs.google.com/presentation/d/1vqOPj6VvJPT3jbkbNJtquYxVcnXtCu-Phz90CWW-c3c/edit?usp=sharing) | [Video](https://vimeo.com/371912693) | [Weeknotes]
 2 | 11-15 Nov | [Slides] |  | [Weeknotes]
 3 | 18-22 Nov | [Slides] | | [Weeknotes]
