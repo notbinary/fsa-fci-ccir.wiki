@@ -1,6 +1,6 @@
 ## Context 
 
-There is an operational link between SOR, rotas and timesheeting. 
+There is an operational link between Statements of Resource (SOR), rotas and timesheeting. 
 
 SOR and rotas could drive more efficient and accurate timesheeting through
 * re-use of data 
@@ -11,14 +11,14 @@ Right now, these resourcing tools and processes are not robust enough to support
 
 ## Goals
 
-If we aim to enter and manage **timesheets by exception** we can help improve key components of the meat plant inspections service: 
-* charging and payments
-* operational delivery and review 
-* contract management 
-
-Build on the recent Timesheeting Discovery to more fully understand
+This discovery will build on the recent Timesheeting Discovery to more fully understand
 * the **limitations of the current resourcing tools** used to support the inspections service, and 
 * their **potential** to better enable the service, including the goal of timesheeting by exception
+
+Key components of the meat plant inspections service in this context are:
+* operational delivery and review
+* contract management
+* charging and payments
 
 ## Scope 
 
