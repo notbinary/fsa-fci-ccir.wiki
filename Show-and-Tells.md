@@ -8,8 +8,8 @@ Below is an archive of the sessions.
 
 Sprint | Dates | Slides | Video | Weeknotes
 :---:|---|---|---|---
-1 | 4-8 Nov | [Slides](https://docs.google.com/presentation/d/1vqOPj6VvJPT3jbkbNJtquYxVcnXtCu-Phz90CWW-c3c/edit?usp=sharing) | [Video](https://vimeo.com/371912693) | [Weeknotes]
-2 | 11-15 Nov | [Slides] |  | [Weeknotes]
+1 | 4-8 Nov | [Slides](https://docs.google.com/presentation/d/1vqOPj6VvJPT3jbkbNJtquYxVcnXtCu-Phz90CWW-c3c/edit?usp=sharing) | [Video](https://vimeo.com/371912693) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-MPI-Discovery-6-Sprint-1)
+2 | 11-15 Nov | [Slides](https://docs.google.com/presentation/d/1pyAOveywAsJlSKwhg6IvcQrPv0JOSo_wfT7NTS_7pxU/edit?usp=sharing) | [Video](https://vimeo.com/373386861)  | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-MPI-Discovery-6-Sprint-2)
 3 | 18-22 Nov | [Slides] | | [Weeknotes]
 4 | 25-29 Nov | [Slides] | | [Weeknotes]
 5 | 2-6 Dec | [Slides] | | [Weeknotes]

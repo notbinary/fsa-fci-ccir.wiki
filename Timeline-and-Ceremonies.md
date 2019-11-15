@@ -9,7 +9,7 @@ Discovery | 7 weeks | 4 Nov 2019 | 20 Dec 2019 | Weekly
 Weekdays, 9:30 - 9:45 / [whereby.com/fsa-inspections](https://whereby.com/fsa-inspections)
 
 ### Show & tell
-Friday 11am-12pm / [whereby.com/fsa-inspections](https://whereby.com/fsa-inspections)
+Friday 11am-12pm / [inspections.notb.in](https://inspections.notb.in)
 
 ### Retrospective & sprint planning
 Friday, 1pm-2:30pm / [whereby.com/fsa-inspections](https://whereby.com/fsa-inspections)
@@ -17,5 +17,7 @@ Friday, 1pm-2:30pm / [whereby.com/fsa-inspections](https://whereby.com/fsa-inspe
 ## Schedule Routine
 
 Monday: working remotely
+
 Tuesday - Thursday: Foss House / Mallard House
+
 Friday: working remotely
