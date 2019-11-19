@@ -31,26 +31,26 @@
 - [Governance overview](governance-overview)
 - [Service experience blueprint](service-experience-blueprint)
 - [Service process flow](service-process-flow)
-- [Service task flow](Service Taskflow)
+- [Service task flow](service-taskflow)
 - [Service timeline](timeline)
-- [Service success criteria](service-success criteria)
+- [Service success criteria](service-success-criteria)
 - [Service constraints](service-constraints)
 - [Volumes & metrics](volumes-and-metrics)
 
 **Design**
 
+- [Design constraints](design-considerations)
+- [Design patterns](design-patterns)
+
 **Prototyping**
 
-- [Prototyping Design Considerations](prototyping-design considerations)
-- [Prototype analysis](Prototype analysis)
-
+- [Prototype analysis](prototype-analysis)
 
 **Technology**
 
 - [Technology overview](technology-overview)
 - [Technology assets](technology-assets)
 - [Common components](common-components)
-- [SIR/Timesheeting](sir-timesheeting)
 - [Technology recommendations](technology-recommendations)
 - [Security considerations](security-considerations)
 - [Strategic opportunities](strategic-opportunities)
