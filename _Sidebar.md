@@ -14,6 +14,7 @@
 - [Pain & opportunities](pain-and-opportunities)
 - [Recommendations](recommendations)
 - [After Discovery](after-discovery)
+- [Service Assessment](service-assessment)
 
 **Users**
 
