@@ -10,7 +10,7 @@
 
 **Discovery**
 
-- [Problem statement, hypothesis & goals](problem-statement-hypothesis-and-goals)
+- [Context, scope & goals](context-scope-and-goals)
 - [Pain & opportunities](pain-and-opportunities)
 - [Recommendations](recommendations)
 - [After Discovery](after-discovery)
@@ -64,6 +64,6 @@
 **Reference**
 
 - [Background Documents](references)
-- [Glossary](acronyms)
+- [Glossary](glossary)
 
 
