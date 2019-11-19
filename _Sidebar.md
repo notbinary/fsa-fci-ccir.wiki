@@ -10,7 +10,7 @@
 
 **Discovery**
 
-- [Context, scope & goals](context-scope-and-goals)
+- [Context, scope & goals](Context,-Goals-and-Scope)
 - [Pain & opportunities](pain-and-opportunities)
 - [Recommendations](recommendations)
 - [After Discovery](after-discovery)
