@@ -16,7 +16,7 @@ ITL | Inspection Team Lead   |
 MHI | Meat Health Inspector |
 N-Code | Non-chargeable Code | Time code for work that is not billable |
 OV | Official vet |
-PIA | Plant Inspection Assistant | PIAs are FBO employees or contractors to the FBO who are authorised to carry out certain official controls under the supervision of the FSA OV in poultry and rabbit slaughterhouses. Establishments permitted to use a PIA system may be entitled to a reduction in their official controls invoice.|
+PIA | Plant Inspection Assistant | PIAs are FBO employees or contractors to the FBO who are authorised to carry out certain official controls under the supervision of the FSA OV in poultry and rabbit slaughterhouses. Establishments permitted to use a PIA system may be entitled to a reduction in their official controls invoice.
 PCP | Poultry Cutting Plant |
 PSP | Poultry Slaughter Plant |
 RA | Revenue Accounting | 
@@ -25,6 +25,6 @@ RSP | Red Meat Slaughter Plant |
 SDP | Service Delivery Partner | Provides contract staff (e.g. CMHI). Eville & Jones as of Nov 2019. 
 SIR | Single Information Repository | Azure managed SQL database supporting a range of applications, including Plant Inspection timesheeting
 SOP | Single Operating Platform | Corporate finance system
-SOR | Statement of Resources | The forecast number of inspectors and hours required for an FBO |
-SP Number | Staff number | Grants legal access to FBO premises (?)
+SOR | Statement of Resources | The forecast number of inspectors and hours required for an FBO 
+SP Number | Staff number | 
 UAI | Unannounced Audit Inspector |
