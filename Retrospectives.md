@@ -3,8 +3,8 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 ## Sprint 1 (4-8 Nov 2019)
 ![](uploads/retro/retro-1.png)
 
-## Sprint 1 (11-15 Nov 2019)
+## Sprint 2 (11-15 Nov 2019)
 ![](uploads/retro/retro-2.png)
 
-## Sprint 1 (11-15 Nov 2019)
+## Sprint 3 (18-22 Nov 2019)
 ![](uploads/retro/retro-3.png)
