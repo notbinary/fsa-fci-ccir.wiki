@@ -9,5 +9,5 @@ Key technology principles that underpin this shift include:
 
 The following principles are also recommended for making strategic use of technology in order to progress as an organisation:
 
- * A design principle of working in the open (by default) enables increased transparency across FSA, SDP(s) and the public, whilst also minimising friction and barriers to integration and collaboration across the inspections service, the wider organisation and third parties. This drives efficiency, accountability and trust.
- * Ensuring technology design is (by default) aligned to current Government Digital and public cloud practice will ensure value can be delivered from FSA's investment in adopting public cloud infrastructure.
+ * A design principle of working in the open (by default) enables increased transparency across FSA, SDP(s) and the public, whilst also minimising friction and barriers to integration and collaboration across the inspections service, the wider organisation and third parties. Openness supports efficiency, accountability and trust.
+ * Ensuring technology design is (by default) aligned to current (and evolving) Government Digital and public cloud/wider industry practice will ensure value can be delivered from FSA's investment in adopting public cloud infrastructure.
