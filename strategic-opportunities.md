@@ -1,6 +1,6 @@
 The key strategic opportunity for SOR and Rotas is for these to become integral parts of an overall Inspections service.
 
-Shifting perspective from a collection of related systems and processes to one of a holistic service delivered collaboratively by a collection of organisations, people, processes and systems in service of an overall objective, provides an attractive step forward in the development of the organisation.
+Shifting perspective from a collection of related systems and processes to one of a holistic service delivered collaboratively by a collection of organisations, people, processes and systems in service of an overall objective, provides an attractive step forward in the development of the service provided by FSA as an organisation.
 
 Key technology principles that underpin this shift include:
 
