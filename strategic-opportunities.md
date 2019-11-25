@@ -5,7 +5,7 @@ Shifting perspective from a collection of related systems and processes to one o
 Key technology principles that underpin this shift include:
 
  * An API-led approach: enabling automated collaboration between systems so data can be held once authoritatively and be accessed and reused across the service, as well as made available to SDP(s) where appropriate (and/or where data can be openly published)
- * Selecting multi-disciplinary collaboration as a key underlying principle (or intent) for the design of the inspections service enables convergent independent decision-making for systems and processes development, ensuring a consistent overall service and enabling each component to be evaluated for alignment to this principle
+ * Selecting multi-disciplinary collaboration as a key underlying principle (or "intent") for the design of the inspections service enables convergent independent decision-making for systems and processes development, ensuring a consistent overall service and enabling each component to be evaluated for alignment to this principle
 
 The following principles are also recommended for making strategic use of technology in order to progress as an organisation:
 
