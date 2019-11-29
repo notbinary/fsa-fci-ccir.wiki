@@ -11,7 +11,7 @@ Sprint | Dates | Slides | Video | Weeknotes
 1 | 4-8 Nov | [Slides](https://docs.google.com/presentation/d/1vqOPj6VvJPT3jbkbNJtquYxVcnXtCu-Phz90CWW-c3c/edit?usp=sharing) | [Video](https://vimeo.com/371912693) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-MPI-Discovery-6-Sprint-1)
 2 | 11-15 Nov | [Slides](https://docs.google.com/presentation/d/1pyAOveywAsJlSKwhg6IvcQrPv0JOSo_wfT7NTS_7pxU/edit?usp=sharing) | [Video](https://vimeo.com/373386861)  | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-MPI-Discovery-6-Sprint-2)
 3 | 18-22 Nov | [Slides](https://docs.google.com/presentation/d/13vvfBcdFu7FrnfQRG5izFq_Sf_-myWXqveAcLmW0Pwg/edit?usp=sharing) | [Video](https://vimeo.com/374924530) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-MPI-Resourcing-Discovery-6-Sprint-3)
-4 | 25-29 Nov | [Slides](https://docs.google.com/presentation/d/1mPcBr3xhsrR0ycSTyuSn3mo_3Uw7AEck7vyBol09FeE/edit?usp=sharing) | [Video] | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-MPI-Resourcing-Discovery-6-Sprint-4)
+4 | 25-29 Nov | [Slides](https://docs.google.com/presentation/d/1mPcBr3xhsrR0ycSTyuSn3mo_3Uw7AEck7vyBol09FeE/edit?usp=sharing) | [Video](https://vimeo.com/376373154/) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-MPI-Resourcing-Discovery-6-Sprint-4)
 5 | 2-6 Dec | [Slides] | [Video] | [Weeknotes]
 6 | 9-13 Dec | [Slides] | [Video] | [Weeknotes]
 7 | 16-20 Dec | [Slides] | [Video]| [Weeknotes]
