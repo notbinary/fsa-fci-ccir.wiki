@@ -1,6 +1,6 @@
 We'd like to share our progress and to hear your feedback and suggestions as we go through the Discovery process. 
 
-Tune in on **Fridays** at **11am-12pm**: https://whereby.com/fsa-inspections. 
+Tune in on **Fridays** at **11am-12pm**: https://meet.google.com/nju-dkah-gfo. 
 
 Anyone involved with or who uses the meat plant inspections service or data is welcome to join the video call.  
 
