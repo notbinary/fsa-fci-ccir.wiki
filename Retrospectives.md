@@ -1,5 +1,9 @@
 A retrospective is a ceremony held by an agile team at the end of each sprint to openly discuss what is going well and what needs improvement. It's a key activity to help the team iteratively improve their working culture.
 
+[TOC]
+
+
+
 ## Sprint 1 (4-8 Nov 2019)
 ![](uploads/retro/retro-1.png)
 
@@ -10,3 +14,5 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 ![](uploads/retro/retro-3.png)
 
 ## Sprint 4 (25-29 Nov 2019)
+
+![](uploads/retro/retro-4.png)
