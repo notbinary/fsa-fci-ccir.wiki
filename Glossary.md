@@ -29,5 +29,5 @@ SDP | Service Delivery Partner | Provides contract staff (e.g. CMHI). Eville & J
 SIR | Single Information Repository | Azure managed SQL database supporting a range of applications, including Plant Inspection timesheeting
 SOP | Single Operating Platform | Corporate finance system
 SOR | Statement of Resources | The forecast number of inspectors and hours required for an FBO 
-SP Number | Staff Payroll number | Applicable to employed staff and contract workers
+SP Number | Staff Payroll number | Applicable to employed staff. Also provided to contract workers to be able to access timesheeting system.
 UAI | Unannounced Audit Inspector |
