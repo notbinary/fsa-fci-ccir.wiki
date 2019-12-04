@@ -16,15 +16,15 @@ Stage        | Activity           | Constraint  | Service analysis notes
 | :-------------------------- |:--------------------| :------------------------|:-------------|
 | Manage legislation, policy & business rules | Define FSA policy & procedures |  Policy and process change may require the revision of government regulations and significantly extended timescales for implementation.| 
 |       | Define FSA policy & procedures      | Policy, process and procedure change requires engagement with the relevant industry bodies and consensus on any revisions.  | |
-|Define resourcing requirements  | Assess meat plant operations|     |     |
-|Document inspection plan | Create or change Statement of Resources|     |     |
-|Approve inspection plan  | Manage appeal against SOR |     |     |
+|Define resourcing requirements  | Assess meat plant operations|Dependence on ITL/OV experience. Lack of central reference guidelines.     |     |
+|Document inspection plan | Create or change Statement of Resources| Current SOR data capture and format creates ambiguity downstream.    |     |
+|Approve inspection plan  | Manage appeal against SOR | n/a    | n/a    |     |
 |Organise resources  | Allocate staff to meat plant inspection| Desire for blended teams and staff flexibility creates inefficiencies.|     |
 |  | Agree FSA/SDP staff deployment | Desire for blended teams and staff flexibility creates inefficiencies.|     |
 |Manage resourcing  | Manage weekly resourcing|     |     |
 |Manage work done  | Review weekly timesheets|     |     |
-|Support SOR application  |  Manage SOR application incidents|     |     |
-|Support rota application  | Manage rota application incidents|     |     |
+|Support SOR application  | Manage SOR application incidents|     |     |
+|Support rota application  | Manage rota application incidents| Tooling and processes is heavily manual. Local and individual ways of working.|     |
 |Support meat plant inspection staff  |  Provide on-the-job support| Lack of coordinated nationwide approach. Dependence on peer-to-peer support.|     |
 |Use meat plant inspection resourcing data|   Manage SOR accuracy| Lack of coordinated service-wide plan for reporting.|     |
 |  | Manage staff utilisation|  Lack of coordinated service-level plan for setting and tracking KPIs.|     |
