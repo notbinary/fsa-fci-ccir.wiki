@@ -6,5 +6,7 @@ Constraints are not necessarily roadblocks or reasons not to do things; they pro
 They enable a service team to either find ways to remove or reduce the constraint, or build an acceptance that there will be limitations to what the service can achieve.
 
 Constraints could be:
-* **Known knowns** - 
-* **Known unknowns** - 
+* **Known knowns** - Things we know will have an impact and can clearly define.
+* **Known unknowns** - Things we know will have an impact but can't clearly define at the moment.
+
+## Identified service constraints
