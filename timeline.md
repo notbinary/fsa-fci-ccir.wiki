@@ -1,3 +1,9 @@
+[INSERT GRAPHIC]
+
+
+***
+
+
 ## Understand the service timeline
 The service timeline gives a high-level view of the end-to-end process of resourcing meat plant inspections. It presents the lifecycle of resourcing with a service design lens. This breaks the process into a series of stages, from creating a service that enables business objectives, through operating the service effectively, with continuous improvement to complete activities efficiently.
 
@@ -19,6 +25,7 @@ Completing daily, weekly and scheduled tasks required to operate the meat inspec
 Resolving problems quickly so that people can continue to get their job done:
 * Having a defined approach for managing and resolving technology incidents.
 * Providing practical support to help people complete tasks and share knowledge and experience.
+
 #### Improve
 Ensuring the service continues to be fit for purpose:
 * Performance indicators and reports are clearly defined and have a defined purpose.
