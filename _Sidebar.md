@@ -11,8 +11,9 @@
 **Discovery**
 
 - [Context, scope & goals](context,-goals-and-scope)
-- [Pain & opportunities](pain-and-opportunities)
+- [Pain & opportunities](themes)
 - [Recommendations](recommendations)
+- [Outputs](project/outputs)
 - [Service Assessment](service-assessment)
 
 **Inspection Resourcing Service** 
@@ -53,8 +54,8 @@
 
 **Reference**
 
-- [Background Documents](references)
+- [Background Documents](reference/references)
 - [User Research](user-research)
-- [Glossary](glossary)
+- [Glossary](reference/glossary)
 
 
