@@ -5,14 +5,13 @@ Stage | Duration | Start | End | Sprint Cycles
 Discovery | 7 weeks | 4 Nov 2019 | 20 Dec 2019 | Weekly
 
 ## Ceremonies
-### Daily stand-up
-Weekdays, 9:30 - 9:45 / [whereby.com/fsa-inspections](https://whereby.com/fsa-inspections)
 
-### Show & tell
-Friday 11am-12pm / [inspections.notb.in](https://inspections.notb.in)
-
-### Retrospective & sprint planning
-Friday, 1pm-2:30pm / [whereby.com/fsa-inspections](https://whereby.com/fsa-inspections)
+Ceremony | Day | Time 
+---|---|---
+Daily stand-up | Weekdays | 9:30am- 9:45am 
+Show & Tell | Friday | 11am-12pm 
+Sprint Planning | Friday | 9:45am - 10:15am
+Retrospective | Friday | 1pm-1:45pm 
 
 ## Schedule Routine
 

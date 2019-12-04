@@ -1,0 +1,32 @@
+## Understand service constraints
+Service constraints are factors that should be taken into consideration when designing, operating and improving workplace planning for meat plant inspections.
+
+Constraints are not necessarily roadblocks or reasons not to do things; they provide a way to recognise concerns, potential clashes of interest, technical and process-related issues, and other factors that could prevent the service from being fully successful.
+
+They enable a service team to either find ways to remove or reduce the constraint, or build an acceptance that there will be limitations to what the service can achieve.
+
+Constraints could be:
+* **Known knowns** - Things we know will have an impact and can clearly define.
+* **Known unknowns** - Things we know will have an impact but can't clearly define at the moment.
+
+## Identified service constraints
+The following constraints in the service lifecycle have been identified:
+
+Stage        | Activity           | Constraint  | Service analysis notes  | 
+| :--------- |:-------------------| :-----------|:------------------------|
+| Manage legislation, policy & business rules | Define FSA policy & procedures |  Policy and process change may require the revision of government regulations and significantly extended timescales for implementation.| 
+|       | Define FSA policy & procedures      | Policy, process and procedure change requires engagement with the relevant industry bodies and consensus on any revisions.  | |
+|Define resourcing requirements  | Assess meat plant operations|Dependence on ITL/OV experience. Lack of central reference guidelines.     |     |
+|Document inspection plan | Create or change Statement of Resources| Current SOR data capture and format creates ambiguity downstream.    |     |
+|Approve inspection plan  | Manage appeal against SOR | n/a    | n/a    |     |
+|Organise resources  | Allocate staff to meat plant inspection| Desire for blended teams and staff flexibility creates inefficiencies.|     |
+|  | Agree FSA/SDP staff deployment | Desire for blended teams and staff flexibility creates inefficiencies.|     |
+|Manage resourcing  | Manage weekly resourcing|     |     |
+|Manage work done  | Review weekly timesheets|     |     |
+|Support SOR application  | Manage SOR application incidents| Local and individual ways of working. | There are relatively few calls regarding K2/SOR application. Most issues relate to individual understanding and interpretation of business rules in compiling the SOR. There is a tendency to rely on peer-to-peer support. There is a lack of coordinated, central support portal or knowledge sharing platform, although MS Teams has been implemented with varying levels of adoption by individual ITLs. There is no collaboration platform for the FSA and SDP. |
+|Support rota application  | Manage rota application incidents| Tooling and processes is heavily manual. Local and individual ways of working.|     |
+|Support meat plant inspection staff  |  Provide on-the-job support| Lack of coordinated nationwide approach. Dependence on peer-to-peer support.|     |
+|Use meat plant inspection resourcing data|   Manage SOR accuracy| Lack of coordinated service-wide plan for reporting.|     |
+|  | Manage staff utilisation|  Lack of coordinated service-level plan for setting and tracking KPIs.|     |
+|  | Manage charging/payment complaint| SOR is not created with downstream user needs in mind.|     |
+|  | Manage debt recovery| SOR is not created with downstream user needs in mind.|     |
