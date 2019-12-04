@@ -10,3 +10,23 @@ Constraints could be:
 * **Known unknowns** - Things we know will have an impact but can't clearly define at the moment.
 
 ## Identified service constraints
+The following constraints in the service lifecycle have been identified:
+
+Stage        | Activity           | Constraint  | Service analysis notes   
+| :-------------------------- |:--------------------| :------------------------|:-------------|
+| Manage legislation, policy & business rules | Define FSA policy & procedures |  Policy and process change may require the revision of government regulations and significantly extended timescales for implementation.| 
+|       | Define FSA policy & procedures      | Policy, process and procedure change requires engagement with the relevant industry bodies and consensus on any revisions.  | |
+|Define resourcing requirements  | Assess meat plant operations|     |     |
+|Document inspection plan | Create or change Statement of Resources|     |     |
+|Approve inspection plan  | Manage appeal against SOR |     |     |
+|Organise resources  | Allocate staff to meat plant inspection| Desire for blended teams and staff flexibility creates inefficiencies.|     |
+|  | Agree FSA/SDP staff deployment | Desire for blended teams and staff flexibility creates inefficiencies.|     |
+|Manage resourcing  | Manage weekly resourcing|     |     |
+|Manage work done  | Review weekly timesheets|     |     |
+|Support SOR application  |  Manage SOR application incidents|     |     |
+|Support rota application  | Manage rota application incidents|     |     |
+|Support meat plant inspection staff  |  Provide on-the-job support| Lack of coordinated nationwide approach. Dependence on peer-to-peer support.|     |
+|Use meat plant inspection resourcing data|   Manage SOR accuracy| Lack of coordinated service-wide plan for reporting.|     |
+|  | Manage staff utilisation|  Lack of coordinated service-level plan for setting and tracking KPIs.|     |
+|  | Manage charging/payment complaint| SOR is not created with downstream user needs in mind.|     |
+|  | Manage debt recovery| SOR is not created with downstream user needs in mind.|     |
