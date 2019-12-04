@@ -10,59 +10,51 @@
 
 **Discovery**
 
-- [Context, scope & goals](Context,-Goals-and-Scope)
+- [Context, scope & goals](context,-goals-and-scope)
 - [Pain & opportunities](pain-and-opportunities)
 - [Recommendations](recommendations)
 - [Service Assessment](service-assessment)
 
-**Users**
+**Inspection Resourcing Service** 
 
-- [Research](discovery-research)
-- [Segments](user-segments)
-- [Personas](personas)
-- [Needs](user-needs)
-- [Journeys](user-research)
+* [Definition](service-definition)
+* [Context](service-context)
+* [Users and Stakeholders](users-stakeholders)
+* [Service Blueprint](service-blueprint) 
+* [Timeline](service-timeline)
+* [Volume and Metrics](volume-metrics)
+* [Constraints](service-constraints)
+* [Success Criteria](service-success-criteria)
+* [Monitoring and Measurement](monitoring-measurement)
 
-**Service**
+**Statement of Resource**
 
-- [Operational overview](operational-overview)
-- [Service overview](service-overview)
-- [Service capabilities](service-capabilities)
-- [Governance overview](governance-overview)
-- [Service experience blueprint](service-experience-blueprint)
-- [Service process flow](service-process-flow)
-- [Service task flow](service-taskflow)
-- [Service timeline](timeline)
-- [Service success criteria](service-success-criteria)
-- [Service constraints](service-constraints)
-- [Volumes & metrics](volumes-and-metrics)
+* [Context](sor-context) 
+* [User Needs](sor-user-needs)
+* [User Journey](sor-user-journey) 
+* [Pains and Opportunities](sor-pains-opportunities)
+* [Process and Task Flow](sor-process-task-flow)
+* [Technology and Data](sor-technology-data)
+* [User Stories](sor-user-stories) 
+* [Scorecard](sor-scorecard)
+* [Prototypes](sor-prototypes)
 
-**Design**
+**Rota**
 
-- [Design constraints](design-considerations)
-- [Design patterns](design-patterns)
-
-**Prototyping**
-
-- [Prototype analysis](prototype-analysis)
-
-**Technology**
-
-- [Technology overview](technology-overview)
-- [Technology assets](technology-assets)
-- [Common components](common-components)
-- [Technology recommendations](technology-recommendations)
-- [Security considerations](security-considerations)
-- [Strategic opportunities](strategic-opportunities)
-
-**Data**
-
-- [Data assets](data-assets)
-- [Privacy Impact Assessment](privacy-impact-assessment)
+* [Context](rota-context) 
+* [User Needs](rota-user-needs)
+* [User Journey](rota-user-journey) 
+* [Pains and Opportunities](rota-pains-opportunities)
+* [Process and Task Flow](rota-process-task-flow)
+* [Technology and Data](rota-technology-data)
+* [User Stories](rota-user-stories) 
+* [Scorecard](rota-scorecard)
+* [Prototypes](rota-prototypes)
 
 **Reference**
 
 - [Background Documents](references)
+- [User Research](user-research)
 - [Glossary](glossary)
 
 
