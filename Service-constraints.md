@@ -12,7 +12,7 @@ Constraints could be:
 ## Identified service constraints
 The following constraints in the service lifecycle have been identified:
 
-Stage        | Activity           | Constraint  | Service analysis notes  | 
+Stage        | Activity           | Constraint  | Service analysis  | 
 | :--------- |:-------------------| :-----------|:------------------------|
 | Manage legislation, policy & business rules | Define FSA policy & procedures |  Policy and process change may require the revision of government regulations and significantly extended timescales for implementation.| 
 |       | Define FSA policy & procedures      | Policy, process and procedure change requires engagement with the relevant industry bodies and consensus on any revisions.  | |
