@@ -54,8 +54,8 @@
 
 **Reference**
 
-- [Background Documents](reference/references)
+- [Background Documents](references)
 - [User Research](user-research)
-- [Glossary](reference/glossary)
+- [Glossary](glossary)
 
 
