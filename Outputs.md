@@ -1,8 +1,8 @@
 **Delivery**
 
-- [Key themes](../discovery/themes)
+- [Key themes](themes)
 
-- [Prioritised recommendations](../discovery/recommendations)
+- [Prioritised recommendations](recommendations)
 
 - Outline scope and potential MVP 
 
@@ -10,25 +10,25 @@
 
 **Service**
 
-- [Definition](../service-definition) (including vision, goals and objectives)
+- [Definition](service-definition) (including vision, goals and objectives)
 
-- [Experience map](../service-blueprint) (including **business process map** and key system touchpoints)
+- [Experience map](service-blueprint) (including **business process map** and key system touchpoints)
 
-- [Metrics](../volume-metrics)
+- [Metrics](volume-metrics)
 
-- [Alignment](../service-context) (FSA context)
+- [Alignment](service-context) (FSA context)
 
-- [Constraints](../service-constraints) (including [policy and legislation](../service-definition))
+- [Constraints](service-constraints) (including [policy and legislation](service-definition))
 
 **Users**
 
-- [Segments](../users-stakeholders) 
+- [Segments](users-stakeholders) 
 
-- Personas ([SOR](../sor-user-needs), [Rota](../rota-user-needs))
+- Personas ([SOR](sor-user-needs), [Rota](rota-user-needs))
 
-- User Stories ([SOR](../sor-user-stories), [Rota](../rota-user-stories))
+- User Stories ([SOR](../sor-user-stories), [Rota](rota-user-stories))
 
-- Journey Map ([SOR](../sor-user-journey), [Rota](../rota-user-journey))
+- Journey Map ([SOR](sor-user-journey), [Rota](rota-user-journey))
 
 - Pain points and opportunities landscape ([SOR](sor-pains-opportunities), [Rota](rota-pains-opportunities)) 
 
