@@ -13,7 +13,7 @@
 - [Context, scope & goals](context,-goals-and-scope)
 - [Pain & opportunities](themes)
 - [Recommendations](recommendations)
-- [Outputs](project/Outputs)
+- [Outputs](../project/Outputs)
 - [Service Assessment](service-assessment)
 
 **Inspection Resourcing Service** 
