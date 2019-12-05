@@ -1,6 +1,8 @@
 ## Understand service success criteria
 
 
+***
+
 ## Identified service success criteria
 The following constraints in the service lifecycle have been identified:
 
