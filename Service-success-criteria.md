@@ -4,7 +4,7 @@
 ***
 
 ## Identified service success criteria
-The following constraints in the service lifecycle have been identified:
+The following success criteria in the service lifecycle have been identified:
 
 Stage        | Activity           | Success criteria  | Service analysis notes  | 
 | :--------- |:-------------------| :-----------|:------------------------|
