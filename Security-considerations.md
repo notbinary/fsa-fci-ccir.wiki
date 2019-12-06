@@ -8,11 +8,11 @@ The current [transformation programme](references#related-research--projects) pr
 
 ## Making things worse
 
-Rotas in particular are currently implemented using uncontrolled, unversioned spreadsheets, with multiple copies being transmitted, unencrypted, over email. This is both a poor experience and an information security risk. It is natural to assume that moving to a unified system for rotas would improve both experience and security.
+Rotas in particular are currently implemented using uncontrolled, unversioned spreadsheets, with multiple copies being transmitted, unencrypted, over email. This is a poor experience, introduces significant time and financial cost and is also an information security risk. It is natural to assume that moving to a unified system for rotas would improve both experience and security.
 
 Whilst this may be true on a technical level, in practice heavy access controls can increase friction, driving users back to previous ways of working. The familiar (if painful) process tends to be preferable to an unfamiliar process that introduces new pain and complexity and creates barriers to getting work done.
 
-If a new rota system is redeveloped, it is crucial that security controls are designed to be appropriate in the context of use and appropriate to the real sensitivity of the data and aggregation being handled, with steps taken to reduce this wherever practical.
+If a new rota system is developed, it is crucial that security controls are designed to be appropriate in the context of use, and appropriate to the specific sensitivity of the data (and aggregation) being handled, with steps taken to reduce this wherever practical.
 
 Given the cultural changes needed to achieve adoption of a unified rota system, the barrier to adoption is expected to be high. There is a very real risk that a new rota system will simply fail to get traction if the technology and security experience introduces friction beyond a minimum necessary level.
 
