@@ -10,7 +10,18 @@
 ### Governance overview
 Various pieces of legislation, policy and business rules, operating at different points in the overarching Meat Plant Inspection service lifecycle, govern and influence the way plant inspection resourcing is delivered.
 
-The following legislation, policy and business rules have been identified:
+Five pieces of governance have been highlighted as playing a role in supporting the resourcing activities:
+
+**EU Regulations:**
+*  Articles 26, 27 & 28 Regulation EC No.882/2004 Meat Hygiene & Animal Welfare
+**UK Regulations:** 
+* The Meat (Official Controls Charges) (England) (Amendment) Regulations 2019
+* The Meat (Official Controls Charges) (Wales) (Amendment) Regulations 2019
+**FSA Policy and Guidelines**
+* Charges Guide
+* Statement of Resources Guidance
+
+Each stage and activity in the service lifecyles is governed by one or more of these pieces of legislation, policy or business rules:
 
 Stage | Activity        | Governance           |  Service analysis notes  | 
 | :--------- |:-------------------| :-----------|:------------------------|
