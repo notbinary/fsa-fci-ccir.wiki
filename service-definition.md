@@ -1,4 +1,4 @@
-## What is inspection resourcing? [UNDER DEVELOPMENT]
+## What is inspection resourcing?
 
 The FSA provides inspection services at meat plants to deliver controls required by EU and UK legislation.
 
