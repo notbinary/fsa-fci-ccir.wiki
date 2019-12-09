@@ -1,5 +1,5 @@
 ## Understand the stakeholder mapping
-The stakeholder mapping completed for this discovery highlights the roles and/or teams involved in resourcing and coordinating staff to deliver Meat Plant Inspections. 
+The stakeholder mapping completed for this discovery highlights the roles and/or teams involved in defining the level of inspection required at each meat plant and coordinating staff to deliver those inspections. 
 
 For each stakeholder, the mapping describes their role and influence on the service, and their objective or interest in ensuring the service operates successfully.
 
