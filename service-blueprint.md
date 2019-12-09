@@ -1,1 +1,66 @@
 ## Understand the service blueprint
+
+Business analysts and service designers take all the things that are needed to make a service work (people, processes, technology) and put them in context. This blueprint gives an end-to-end view of everything that should be considered to make the resourcing part of meat plant inspections work efficiently and effectively.
+
+The context for the blueprint is the broader meat plant inspection process and the need to charge for those services.
+
+Each card on the blueprint contains a brief statement. These act as triggers for anyone involved in designing or running the service.
+
+
+***
+INSERT IMAGE OF BLUEPRINT
+
+
+***
+
+
+
+### Service lifecycle, stages, and activities
+
+Each column in the blueprint represents a stage in the service lifecycle. They show the events that make up how we create SORs and manage rotas. SORs and rotas are used to answer the questions:
+* How many inspection points are needed in a plant?
+* How many inspectors and vets are needed to allow the plant to operate its proposed production hours?
+* How do we organise inspection teams so that the right people turn up in the right place at the right time?
+
+The blueprint also includes activities that leverage the information in SORs and/or rotas, particularly where they are used as part of the charging process. 
+
+The blueprint has been set up with the following stages and activities:
+
+**Manage legislation, policy and business rules**
+* Define FSA policy and procedures
+
+**Define resourcing requirements**
+* Assess meat plant operations
+
+**Document inspection plan**
+* Create or change Statement of Resources
+
+**Organise resources**
+* Allocate staff to meat plant inspection
+* Agree FSA/SDP staff deployment
+
+**Manage resourcing**
+* Manage weekly resourcing
+
+**Manage work done**
+* Review weekly timesheets
+
+**Support SOR application**
+* Manage SOR application incidents
+
+**Support rota application**
+* Manage rota application incidents
+
+**Support meat plant inspection staff**
+* Provide on-the-job support
+
+**Use meat plant inspection resourcing data**
+* Manage SOR accuracy
+* Manage staff utilisation
+* Manage charging/payment complaint
+* Manage debt recovery
+
+### Themes
+Each row in the blueprint represents a theme, such as the activity; success criteria; and the information and/or technology being used.
+
+This means we can cross-reference factors across the lifecycle of the service and keep the bigger picture in mind.
