@@ -1,16 +1,16 @@
-## Statement of Resources recommendations
+## Technology and data: rota
 
-The SOR system is understood to have been implemented as a tactical solution to digitise an existing paper process. Whilst the solution is not ideal, it has been sufficiently fit-for-purpose to enable the delivery of meat plant inspections.
+Rotas are currently handled as spreadsheets. The format and function of rota spreadsheets varies between Inspection Team Leads (ITLs). Whilst a proportion of the format and function is common between rota spreadsheets, there remain significant differences in practice.
 
-There is now an opportunity to review the existing system. The following are key areas of opportunity:
+In addition to rotas maintained by ITLs, the Service Delivery Partner (SDP) also needs to maintain a a form of rotas in order to match contract staff to ITL needs. Where these needs change, there is a need to update and email revised rotas, in addition to notifying contractors and verifying that notifications have been received.
 
- * Improve the user experience to facilitate efficient development, review and adjustment of SOR agreements
- * Integrate SOR with data sources that can help improve user experience, such as information about plants, sites, roles and activity codes
- * Enable SOR to expose agreement data in such a way that this could be used to support improved rota and timesheeting processes
- * The current SOR implementation is primarily driven by the approval number of a plant. It would be helpful to be able to see which agreement is current andh where an agreement is draft, seasonal or superseded
- * Enable SOR data to feed in to improved reporting and enable FSA to continuously improve field operations
+This requires significant manual coordination effort and duplicates data across multiple spreadsheets, whilst also risking miscommunication and inconsistency in the process.
 
-## Rota recommendations
+### Current technology
+
+ * Spreadsheets
+
+### Recommendations
 
 The current rota process is implemented using spreadsheets, off-system knowledge (including individual expertise, but also data which is held in other systems) and manual email, phone and text communications to coordinate resourcing.
 

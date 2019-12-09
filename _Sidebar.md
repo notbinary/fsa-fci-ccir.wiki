@@ -27,6 +27,7 @@
 * [Constraints](service-constraints)
 * [Success Criteria](service-success-criteria)
 * [Monitoring and Measurement](monitoring-measurement)
+* [Security Considerations](security-considerations)
 
 **Statement of Resource**
 
