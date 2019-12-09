@@ -14,10 +14,12 @@ Five pieces of governance have been highlighted as playing a particular role in 
 
 **EU Regulations:**
 *  Articles 26, 27 & 28 Regulation EC No.882/2004 Meat Hygiene & Animal Welfare
+
 **UK Regulations:** 
 * The Meat (Official Controls Charges) (England) (Amendment) Regulations 2019
 * The Meat (Official Controls Charges) (Wales) (Amendment) Regulations 2019
-**FSA Policy and Guidelines**
+
+**FSA Policy and Guidelines:**
 * Charges Guide
 * Statement of Resources Guidance
 
