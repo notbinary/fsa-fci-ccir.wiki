@@ -4,7 +4,7 @@ Business analysts and service designers take all the things that are needed to m
 
 This blueprint gives an end-to-end view of everything that should be considered to make the resourcing part of meat plant inspections work efficiently and effectively.
 
-The context for the blueprint is the broader meat plant inspection process and the need to charge for those services.
+The context for the blueprint is the broader meat plant inspection process and the need to charge for services provided to Food Business Operators and conducted on behalf of the Government.
 
 Each card on the blueprint contains a brief statement. These act as triggers for anyone involved in designing or running the service.
 
