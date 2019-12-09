@@ -8,7 +8,7 @@
 [UNDER DEVELOPMENT]
 
 ### Governance overview
-Various pieces of legislation, policy and business rules, operating at different points in the overarching Meat Plant Inspection service lifecycle, govern and influence the way plant inspection resourcing is delivered.
+Various pieces of legislation, policy and business rules, operating at different points in the overarching Meat Plant Inspection service lifecycle, govern and influence the way resourcing for those services is delivered.
 
 Five pieces of governance have been highlighted as playing a role in supporting the resourcing activities:
 
