@@ -2,7 +2,7 @@
 
 The FSA provides inspection services at meat plants to deliver controls required by EU and UK legislation.
 
-The FSA does this using a mix of FSA, contract and casual staff who work across designated areas of England and Wales.
+The FSA does this using a mix of full-time, contract and casual staff who work across designated areas of England and Wales.
 
 Earlier in the year, a discovery team from Notbinary looked at how inspection activity is logged in timesheets so that work done is correctly charged to either the food business or the Government; Eville & Jones, the incumbent Service Delivery Partner, get paid for the work their vets and inspectors have delivered; and FSA inspectors get paid for any allowances above and beyond their salary.
 
