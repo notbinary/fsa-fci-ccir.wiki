@@ -1,6 +1,6 @@
 ## Understand volumes and metrics
 
-Intro under development
+Under development
 
 ***
 ### Volumes & metrics - Statement of Resources
