@@ -26,7 +26,7 @@ Each column in the blueprint represents a stage in the service lifecycle. They s
 
 The blueprint also includes activities that leverage the information in SORs and/or rotas, particularly where they are used as part of the charging process. 
 
-The blueprint has been set up with the following stages and activities:
+Based on research and analysis in November and December 2019, the blueprint has been designed around the following stages and activities that make up the resourcing part of the Meat Plant Inspection service:
 
 **Manage legislation, policy and business rules**
 * Define FSA policy and procedures
