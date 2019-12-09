@@ -1,6 +1,6 @@
 ## Understand the service blueprint
 
-Business analysts and service designers take all the things that are needed to make a service work (people, processes, technology) and put them in context. This blueprint gives an end-to-end view of everything that should be considered to make the resourcing part of meat plant inspections work efficiently and effectively.
+Business analysts and service designers take all the things that are needed to make a service work (such as people, processes, technology) and put them in context. This blueprint gives an end-to-end view of everything that should be considered to make the resourcing part of meat plant inspections work efficiently and effectively.
 
 The context for the blueprint is the broader meat plant inspection process and the need to charge for those services.
 
