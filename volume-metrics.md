@@ -5,6 +5,13 @@ Intro under development
 ***
 ### Volumes & metrics - Statement of Resources
 
+Baseline stats (November/December 2019)
+
+Activity        | Data           | Statistic  | 
+| :--------- |:-------------------|:------------------------:|
+| Number of Statements of Resources| 1x SOR per approved plant | 
+| Number of in-date SORs|  | 
+| Number of accurate SORs|  |
 
 
 
@@ -12,8 +19,29 @@ Intro under development
 ### Volumes and metrics - Rotas
 Given the way rotas are managed and maintained, without a centralised system, manual processing, and a predominance of local and individual ways of working it is extremely difficult put together statistical data about rotas.
 
+Baseline stats
+
+Activity        | Data           | Statistic  | 
+| :--------- |:-------------------|:------------------------:|
+| Typical number of FSA-produced inspector rotas per week| 1x rota per ITL | 36
+| Typical number of SDP-produced inspector rotas per week|   | 
+| Typical number of SDP-produced official vet rotas per week|   |
+
 The following analysis is based on a survey of 31 ITLs carried out in September 2019 by the SLA Team to gather information on managing changes to rotas:
 
-
-
+Activity        | Metric           | Finding  | 
+| :--------- |:-------------------|:------------------------:|
+| Planning rotas in advance | 4 weeks | 17/31
+|  | 3 weeks | 5/31
+|  | 2 weeks | 4/31
+|  | 1 weeks | 1/31
+| Average no. of changes to rotas | 4+ | 8/31
+|  | 3-4 | 5/31
+|  | 1-2 | 18/31
+| Reasons changes to rotas | Sickness | 28/31
+|  | Short notice leave request | 27/31
+|  | E&J no staff available | 13/31
+|  | FBO resource requirement change | 12/31
+|  | Staff needed for other tasks | 5/31
+|  | Error or correction to rota | 4/31
 
