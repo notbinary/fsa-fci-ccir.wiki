@@ -10,5 +10,5 @@ Timesheeting is not the only part of delivering inspections. The process involve
 
 A big part of that process is deciding how many inspection points are needed in each plant; working out how many inspectors and vets are needed to allow the plant to operate its proposed production hours; and organising inspection teams so that the right people turn up in the right place at the right time. Only with these things in place, can we start to ensure the right information enters the charging and payment processes and can be validated.
 
-Resourcing is how that all comes together.
+Resourcing is a key part setting up the meat inspection service and charging process for success.
 
