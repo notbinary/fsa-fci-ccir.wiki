@@ -5,7 +5,7 @@
 
 ## Meat plant inspection resourcing in context
 
-[UNDER DEVELOPMENT]
+
 
 ### Governance overview
 Various pieces of legislation, policy and business rules, operating at different points in the overarching Meat Plant Inspection service lifecycle, govern and influence the way resourcing for the service is delivered.
