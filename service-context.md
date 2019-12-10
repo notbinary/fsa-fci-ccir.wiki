@@ -23,6 +23,9 @@ Five pieces of governance have been highlighted as playing a particular role in 
 * Charges Guide
 * Statement of Resources Guidance
 
+**Other materials:**
+* The Statement of Resources for each plant is used to validate inspection activity and subsequent charging and payment processes.
+
 Each stage and activity in the service lifecyles is governed by one or more of these pieces of legislation, policy or business rules:
 
 Stage | Activity        | Governance           |  Service analysis notes  | 
