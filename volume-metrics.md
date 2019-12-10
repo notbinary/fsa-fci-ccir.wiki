@@ -17,7 +17,7 @@ Activity        | Data           | Statistic  |
 
 ***
 ### Volumes and metrics - Rotas
-Given the way rotas are managed and maintained, without a centralised system, manual processing, and a predominance of local and individual ways of working it is extremely difficult put together statistical data about rotas.
+Given the way rotas are managed and maintained (without a centralised system; a fully manual process; and large variation caused by local and individual ways of working) it is extremely difficult put together statistical data about rotas.
 
 Baseline stats
 
@@ -45,3 +45,21 @@ Activity        | Metric           | Finding  |
 |  | Staff needed for other tasks | 5/31
 |  | Error or correction to rota | 4/31
 
+
+***
+### Staff utilisation (October 2019)
+The following figures show contract staff utilisation for October 2019, and were provided by Eville & Jones.
+
+Team        | Metric           | Finding  | 
+| :--------- |:-------------------|:------------------------:|
+| Official Veterinarians | No. of AVM | 14 (all qualified OVs)
+|  | No. of OV | 288
+|  | No. of OV required as FTE at 100% utilisation | 255
+|  | Utilisation | 88%
+| Meat Hygiene Inspectors | No. of ARM | 14 (9 OVs, 5 MHI)
+|  | No. of VMHI | 80
+|  | No. of MHI | 209 (non-vet)
+|  | No. of MHI required as FTE at 100% utilisation | 274
+|  | Utilisation | 95%
+
+The Discovery research suggests that 100% utilisation is not possible if the flexibility required for FSA staff cover is to be accommodated.
