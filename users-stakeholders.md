@@ -8,5 +8,6 @@ Note that the focus is on the resourcing part of the service, not the inspection
 
 ***
 
-INSERT IMAGE
+INSERT IMAGE OF PDF and
+INSERT LINK TO SOURCE DOC IN GOOGLE DRIVE
 
