@@ -23,8 +23,10 @@ Five pieces of governance have been highlighted as playing a particular role in 
 * Charges Guide
 * Statement of Resources Guidance
 
-**Other materials:**
-* The Statement of Resources for each plant is used to validate inspection activity and subsequent charging and payment processes.
+**Use of the Statement of Resources as a form of governance**
+The Statement of Resources is not a legally-binding document between the FSA and the Food Business Operator. It is designed to assist the FBO to meet their obligation to declare their business operating hours and working practices to the FSA.
+
+The SOR for each plant is referenced to validate inspection activity and work done, and the subsequent charging and payment processes.
 
 Each stage and activity in the service lifecyles is governed by one or more of these pieces of legislation, policy or business rules:
 
