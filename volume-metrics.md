@@ -1,6 +1,6 @@
 ## Understand volumes and metrics
 
-Under development
+There is no coordinated approach to gathering and producing metrics to support resourcing.
 
 ***
 ### Volumes & metrics - Statement of Resources
@@ -13,7 +13,9 @@ Activity        | Data           | Statistic  |
 | Number of in-date SORs|  | 
 | Number of accurate SORs|  |
 
-
+Statistics that are not currently generated:
+* Frequency of changes to individual SOR.
+* Reason for change to individual SOR.
 
 ***
 ### Volumes and metrics - Rotas
