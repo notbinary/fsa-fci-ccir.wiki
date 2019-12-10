@@ -1,5 +1,8 @@
 ## Understand service success criteria
-[INTRO TEXT]
+[UNDER DEVELOPMENT]
+Success criteria are the outcomes of a process or task that enable a 'job to be done'.
+
+The service blueprint includes the success criteria for the activities at each stage of resourcing for the Meat Plant Inspection service.
 
 ***
 
