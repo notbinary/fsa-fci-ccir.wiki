@@ -50,7 +50,7 @@ Activity        | Metric           | Finding  |
 
 ***
 ### Staff utilisation (October 2019)
-The following figures show contract staff utilisation for October 2019, and were provided by Eville & Jones.
+The following figures show contract staff utilisation, and were provided by Eville & Jones.
 
 Team        | Metric           | Finding  | 
 | :--------- |:-------------------|:------------------------:|
