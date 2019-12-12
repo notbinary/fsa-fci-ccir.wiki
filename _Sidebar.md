@@ -57,7 +57,7 @@
 
 - [Background Documents](references)
 - [User Research](user-research)
-- [Simplified reference data APIs](reference-data-apis)
+- [Data API sketches](reference-data-apis)
 - [Glossary](glossary)
 
 
