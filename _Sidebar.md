@@ -51,7 +51,6 @@
 * [Technology and Data](rota-technology-data)
 * [User Stories](rota-user-stories) 
 * [Scorecard](rota-scorecard)
-* [Prototypes](rota-prototypes)
 
 **Reference**
 
