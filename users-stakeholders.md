@@ -2,7 +2,10 @@
 ### Service Stakeholders
 Enter overview text here
 ### User Segments
-Enter overview text here
+Enter User Segments overview text here
+
+Enter Screenshot of User Segments here
+
 Links to Personas will go here
 
 ## Understand the stakeholder mapping
