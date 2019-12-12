@@ -5,7 +5,7 @@ Prototyping builds on what we learn during the early user research and service a
 
 During discovery this is less about designing what a final solution might be, but more to allow us to surface implicit needs and test understanding and expectation. 
 
-For this discovery, we have explored two types of prototypes, or sketches: 
+For Statements of Resource, we have explored two types of prototypes, or sketches: 
 1. [Application programming interfaces](reference-data-apis)
 2. [User interfaces](sor-user-interface)
 
