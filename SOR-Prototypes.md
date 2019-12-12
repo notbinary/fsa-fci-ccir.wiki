@@ -12,6 +12,5 @@ For Statements of Resource, we have explored two types of prototypes, or sketche
 Outputs are not intended to be used in a production context, but can inform alpha development. They are also not complete, but focus on priority use cases or scenarios.
 
 ![](uploads/retro/retro-1.png)
-
-![sor overview screen](uploads/prototypes/sor/sor-overview-screen.jpeg)
-![sor overview screen - spaced](uploads/prototypes/sor/SOR%20overview%20screen.jpeg)
+![](uploads/prototypes/sor/sor-overview-screen.jpeg)
+![spaced](uploads/prototypes/sor/SOR%20Overview%20Screen.jpeg)
