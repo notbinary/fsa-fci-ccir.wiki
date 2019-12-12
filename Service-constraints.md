@@ -29,4 +29,4 @@ Stage        | Activity           | Constraint  | Service analysis  |
 |Use meat plant inspection resourcing data|   Manage SOR accuracy| Lack of coordinated service-wide plan for reporting.|     |
 |  | Manage staff utilisation|  Lack of coordinated service-level plan for setting and tracking KPIs.|     |
 |  | Manage charging/payment complaint| SOR is not created with downstream user needs in mind.|     |
-|  | Manage debt recovery| SOR is not created with downstream user needs in mind.|     |
+|  | Manage debt recovery| SOR is not created with downstream user needs in mind.| Inconsistent understanding     |
