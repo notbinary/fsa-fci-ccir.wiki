@@ -1,17 +1,17 @@
 # Prototyping
 * [Prototype Walkthrough of final version](https://github.com/notbinary/fsa-inspections/wiki/Prototype-Walkthrough)
 * ### Key areas
-* * Pain points and opportunities (link to full page)
-* * Abstracting roles and individuals from resources
-* * Table view
-* * Inspection points
-* * Plant profile
-* * Language
-* * Version control
-* * Temporary and permanent SORs
-* * Encouraging accurate SOR use
-* * Activity and hours consolidation
-* * Reducing FBO querying through charging feedback
-* * Digital auditing
+  * Pain points and opportunities (link to full page)
+  * Abstracting roles and individuals from resources
+  * Table view
+  * Inspection points
+  * Plant profile
+  * Language
+  * Version control
+  * Temporary and permanent SORs
+  * Encouraging accurate SOR use
+  * Activity and hours consolidation
+  * Reducing FBO querying through charging feedback
+  * Digital auditing
 * [Scripts](https://github.com/notbinary/fsa-inspections/wiki/User-Testing-Script)
 * Pages/Version
