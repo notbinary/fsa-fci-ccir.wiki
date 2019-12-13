@@ -9,7 +9,7 @@
   * [Language](https://github.com/notbinary/fsa-inspections/wiki/Language)
   * [Version control](https://github.com/notbinary/fsa-inspections/wiki/Version-Control)
   * [Temporary and permanent SORs](https://github.com/notbinary/fsa-inspections/wiki/Temporary-And-Permanent-SORs)
-  * [Encouraging accurate SOR use
+  * Encouraging accurate SOR use
   * [Activity and hours consolidation](https://github.com/notbinary/fsa-inspections/wiki/Activity-Hours-Consolidation)
   * [Reducing FBO querying through charging feedback](https://github.com/notbinary/fsa-inspections/wiki/Charges-Feedback)
   * [Digital auditing](https://github.com/notbinary/fsa-inspections/wiki/Digital-Auditing)
