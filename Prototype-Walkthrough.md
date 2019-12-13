@@ -66,6 +66,37 @@ It should be noted that as information about the plants is built up, this inform
 The user selects the species to be processed. They can add multiple if needed. In the future this information can come from a database.
 
 * The user enters the number of inspection points for each species and the number of rotation staff needed. This information will allow FSA to build up a detailed plant level view of resources needed on a national scale.
-## Page 3B - Species processed
+### Page 3B - Species processed
 Example of entering another species for the plant.
 ## Table views for daily workload.
+A table view of weekly resource patterns is then generated from the information entered (species, shifts, production lines and inspection points). The system can use business logic to calculate how many inspectors and vets are required based on the species, lines in use at once and inspection points.
+The user will then enter the start and end times for the kill. This deliberately does not take into account whether the plant will be using permanent or contract staff. Nor does it need to record the extra 30 minutes at the start of a shift that the vets require. 
+It is this idea of the SOR being decoupled from rota planning and used as a statement of what the plant will need.
+The feedback suggested that users could struggle with this concept and so a clear guide and comprehensive training to change user approach to the data entry will be required. 
+
+There will be one table for multiple species
+
+[Screenshots of different types]
+
+## Section 4 - Activity hours
+### Page 5_1
+Activities will be shown per species and broken down into role below the species.
+
+The system can use business logic to present the activities that each role will need to carry out daily. The system can know this as inspectors will need to do certain jobs for instance. 
+After consulting the subject matter experts, we do not believe that these hours can be automatically calulated. We also know from the research that this hours vs activities consolidation caused problems for users. We recommend that a graphical interface is used to alleviate this. As the users enter hours against activities the bar fills up, this should make it easier to set the hours required over a day.
+
+### Page 5_2
+For any activities that are ad-hoc per month or week they can be stated along with estimated hours.
+
+## Section 4 - Sign-off and distribution
+### Page 6
+Based on the information entered, the system will then flag to the FBO/ITL any potential extra charges that the SOR may create along with solutions on how to fix these problems. E.g. Unsociable hours - Shift production start and end times between X and Y hours.
+
+If no extra charges are likely this step will be skipped.
+
+### Page 7
+The user that has filled out the SOR will enter their SP number, populating their name and role. And enter the sign off date.
+
+User research informed us that most users did not keep digital records of signed off SORs and so we have added functionality to scan/take a photo and upload the image to a central database - this will create an audit trail.
+
+The user can then save as a final version, print out or email the SOR to relevant people. To remove the problem of multiple versions being in email chains the system will email a link to a centralised SOR that can be printed. All discussions and work should be carried out in the system to ensure accurate record keeping for the SORs.
