@@ -33,8 +33,6 @@ Within the data entry stage we believe that breaking this down into clearer sect
 4. Feedback around any additional charges based on the information given
 5. Sign-off, audit capture and distribution
 
-- List of the things we were looking to address.
-
 # Walkthrough
 
 ## Context
