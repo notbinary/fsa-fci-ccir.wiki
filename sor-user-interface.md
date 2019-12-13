@@ -2,7 +2,7 @@
 * [Prototype Walkthrough of final version](https://github.com/notbinary/fsa-inspections/wiki/Prototype-Walkthrough)
 * ### Key areas
   * [Pain points and opportunities (link to research page)](https://github.com/notbinary/fsa-inspections/wiki/themes)
-  * [Abstracting roles and individuals from resources]](https://github.com/notbinary/fsa-inspections/wiki/Abstracting-Roles-From-Individuals)
+  * [Abstracting roles and individuals from resources](https://github.com/notbinary/fsa-inspections/wiki/Abstracting-Roles-From-Individuals)
   * [Table view](https://github.com/notbinary/fsa-inspections/wiki/Table-View)
   * [Plant profile](https://github.com/notbinary/fsa-inspections/wiki/Plant-Profile)
   * [Inspection points](https://github.com/notbinary/fsa-inspections/wiki/Inspection-Points)
