@@ -76,12 +76,12 @@ Ticking the box will then show the open close inputs.
 ** Production line.
 It should be noted that as information about the plants is built up, this information can be brought in from a database.
 
-### Page 3A - Species processed
+### Page 2A - Species processed
 
 The user selects the species to be processed. They can add multiple if needed. In the future this information can come from a database.
 
 * The user enters the number of inspection points for each species and the number of rotation staff needed. This information will allow FSA to build up a detailed plant level view of resources needed on a national scale.
-### Page 3B - Species processed
+### Page 2B - Species processed
 Example of entering another species for the plant.
 ## Table views for daily workload.
 A table view of weekly resource patterns is then generated from the information entered (species, shifts, production lines and inspection points). The system can use business logic to calculate how many inspectors and vets are required based on the species, lines in use at once and inspection points.
@@ -93,7 +93,7 @@ There will be one table for multiple species
 
 [Screenshots of different types]
 
-## Section 4 - Activity hours
+## Section 3 - Activity hours
 ### Page 5_1
 Activities will be shown per species and broken down into role below the species.
 
