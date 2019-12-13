@@ -1,6 +1,6 @@
 # Prototyping
-* Walkthrough
-* Key areas
+* [Prototype Walkthrough of final version](https://github.com/notbinary/fsa-inspections/wiki/Prototype-Walkthrough)
+* ### Key areas
 * * Pain points and opportunities (link to full page)
 * * Abstracting roles and individuals from resources
 * * Table view
@@ -13,5 +13,5 @@
 * * Activity and hours consolidation
 * * Reducing FBO querying through charging feedback
 * * Digital auditing
-* Scripts
+* [Scripts](https://github.com/notbinary/fsa-inspections/wiki/User-Testing-Script)
 * Pages/Version
