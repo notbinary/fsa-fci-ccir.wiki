@@ -1,9 +1,9 @@
 # Prototyping
 * Walkthrough
 * Key areas
-* * Pain points and opportunities (link to full page)
-* * Abstracting roles and individuals from resources
-* * Table view
+  * Pain points and opportunities (link to full page)
+  * Abstracting roles and individuals from resources
+  * Table view
 * * Inspection points
 * * Plant profile
 * * Language
