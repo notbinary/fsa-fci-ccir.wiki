@@ -1,7 +1,7 @@
 # Prototyping
 * [Prototype Walkthrough of final version](https://github.com/notbinary/fsa-inspections/wiki/Prototype-Walkthrough)
 * ### Key areas
-  * Pain points and opportunities (link to full page)
+  * [Pain points and opportunities (link to research page)](https://github.com/notbinary/fsa-inspections/wiki/themes)
   * Abstracting roles and individuals from resources
   * Table view
   * Inspection points
