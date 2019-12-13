@@ -20,21 +20,31 @@ Within the data entry stage we believe that breaking this down into clearer sect
 - List of the things we were looking to address.
 
 # Walkthrough
-## Context
+
+# # Context
+
 Our research shows that SORs are usually updated based on time periods (e.g. religious holidays where production will be higher) and rarely are they created from scratch as new plants coming online is a infrequent event. The scenario we presented to users was that of a Christmas period where the FBO wants to increase the through put.
 
 For this walkthrough, the user wants to create a new SOR based on the Christmas period. They have selected the main line SOR to create a new copy from.
+
 # Section 1A - SOR information
-## Page 1
+
+# # Page 1
+
 * The new SOR is given an ID by the system.
-*The user enters a unique name for reference purposes, in this case XMAS TEMP 2019.
+* The user enters a unique name for reference purposes, in this case XMAS TEMP 2019.
 *They have indicated this is a temporary change. At all times there will be a permanent SOR available. The temporary option allows this "mainline" to not be lost and so be easily and quickly reverted to after a period of time. This can be thought of like the daylight savings switch on a clock.
 * The SOR is given an effective from date, once this date is reached it will automatically be switched to. The review date for the SOR will be set 6 months automatically for permanent changes and a custom period of time for temporary.
 Having the review date may encourage ITLs to update SORs more regularly. Once this date is close, it is envisaged that the system will notify the ITL automatically via email and/or system notification.
-#Section 1B - Plant information
-##Page 1
-*Entering the plant approval number will result in the name and type being filled from the database.
+
+# Section 1B - Plant information
+
+## Page 1
+
+* Entering the plant approval number will result in the name and type being filled from the database.
+
 ##Page 2
+
 This page contains the plant operating details. We are asking for quite high level information at this point.
 The first questions are asked to set up if the user needs to set different times for each day or if each day is fairly regular in operation. For all the inputs that occur for everyday of operation, the table at the bottom of the page will be automatically filled in. **All inputs will always be editable by the user.**
 *The user is asked to input the open and close times per day. This is the premises open and close times rather than production line working times, it is the times that FSA staff can get onto the site and when it site closes for the day. We include this information to build up a plant profile that could then be used for forecasting and other operational purposes. 
