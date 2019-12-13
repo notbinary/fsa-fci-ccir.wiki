@@ -3,8 +3,8 @@
 * ### Key areas
   * [Pain points and opportunities (link to research page)](https://github.com/notbinary/fsa-inspections/wiki/themes)
   * Abstracting roles and individuals from resources
-  * Table view
-  * Inspection points
+  * [Table view](https://github.com/notbinary/fsa-inspections/wiki/Table-View)
+  * [Inspection points](https://github.com/notbinary/fsa-inspections/wiki/Inspection-Points)
   * Plant profile
   * Language
   * Version control
