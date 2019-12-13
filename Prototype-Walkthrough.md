@@ -8,8 +8,23 @@ From the user mapping exercise carried out in the research phase, the team ident
 
 The primary focus during prototyping has been on the data entry stage, as it was decided that this is where the greatest pain and opportunities lie. The looking up (stage one) and distribution (stage three) were also touched on during interviews. The main recommendations are around the entering of data and what could be captured to provide a clearer picture of a plant's profile and the abstract resources.
 
-# Hypotheses
-We believe that by removing person specific information from the SOR we will build an accurate picture of the plant and the resources needed. We found through our research that the SOR has grown out to a point where it is being used partly as a resource requirement and partly as a personnel planner. We believe that the information entered into the SOR should be employee agnostic, that is not capturing if a plant will have permanent FSA or contract staff, or specific individual's working arrangements.
+# Hypotheses and findings
+- By removing person specific information from the SOR we will build an accurate picture of the plant and the resources needed. The information entered into the SOR should be employee agnostic that is, not capturing if a plant will have permanent FSA or contract staff or specific individual's working arrangements.
+We found through our research that the SOR has grown out to a point where it is being used partly as a resource requirement and partly as a personnel planner.
+  - Feedback: This is a key part of the vision we are trying to sell, and has been a difficult concept for user's to grasp as it is quite different to the process they are currently following. The personalised pieces of information should be coming at a rota creation level, not a resource requirement level.
+- Adding a naming option for the SOR versions will make it easier to search for files and give options for templating. This could have a wider impact on forcasting as data could be analysed around specific periods of time. This could also encourage more regular updates to SORs therefore improving accuracy.
+  - Feedback: Very positive. Users thought this would be a good idea.
+- The SOR does not need discount information as a text box. Our findings show that ITLs creating SORs do not use the discounts box.
+  - Feedback: Very positive. Users agreed that the discount text box should be removed. The rules around the discounts can be automated by the system, we know the business logic that calculates the discounts therefore we can apply them in this way. Alternatively, discounts could be removed entirely from the SOR and displayed to the FBO when they are given a final bill.
+- Having a single "main" SOR and temporary SORs will encourage more frequent updates, and will provide a more accurate picture of seasonal changes. We know that users find it frustrating to create new SORs. We believe that allowing them to switch to a temporary SOR and back to a "business as usual" SOR will make finding the current and recent SORs clearer. This should be coupled with naming temporary SORs too.
+  - Feedback: Positive. There will need to be further work on how to get this across to users, however once they had been reassured that there would always be a main SOR to switch back to they generally accepted this idea.
+- Consolidating hours vs activities is difficult - a visual tool could make this easier.
+  - Feedback: Positive. Users all said that having the visual cue of how many hours they had left to assign would make this easier. Strongly recommend a visual approach to this over text.
+- The language around start and end times is confusing, user do not seem to be clear on what these times apply to throughout the system.
+  - Feedback: More work to do during alpha. We have experimented with various naming conventions and still found there to be confusion. Users do agree that the language is confusing. Introducing the premesis opening and closing hours caused further confusion, however I believe this could be due to them approaching the prototypes in the same mindset of the current SOR rather than looking at this a new. Again, training and documentation will be key to this.
+  - Further feedback showed that changing wording to say "Estimated" for throughput and line speed would be beneficial.
+- Business rules to calculate if FBO should be charged for overtime. We know there are specific rules (and quite a lot of them) when it comes to calculating this, for example working unsociable hours. Once the user has gone through and entered all the other details for the SOR like line speed, species and everything, the system could  perform calculations and notify you that there will likely be overtime involved.
+  - Feedback: Very positive. Removes the cognitive load on the user, would allow less experienced ITLs to complete SORs more accurately.
 
 Within the data entry stage we believe that breaking this down into clearer sections would benefit the completion.
 1. Plant information - Days and hours of premisis operation, species, **inspection points on site**, rotation staff needed
@@ -95,7 +110,7 @@ Based on the information entered, the system will then flag to the FBO/ITL any p
 If no extra charges are likely this step will be skipped.
 
 ### Page 7
-The user that has filled out the SOR will enter their SP number, populating their name and role. And enter the sign off date.
+The FSA user filling out the SOR will enter their SP number; populating their name and role. And enter the sign off date.
 
 User research informed us that most users did not keep digital records of signed off SORs and so we have added functionality to scan/take a photo and upload the image to a central database - this will create an audit trail.
 
