@@ -3,10 +3,10 @@ Continuous improvement is a critical part of ensuring a service remains fit for 
 
 ### Continuous improvement and resourcing the Meat Plant Inspection service
 **The situation today:**
-* Both the Change & Business Implementation and the Service Level Agreement teams have looked at ways to monitor and measure efficiency in resourcing and managing meat plant inspections. 
-* The 
-* The SLA team has found that SORs contain insufficient information, and are formatted in such a way, that they cannot inform effective business planning or more productive working with service delivery partners. For example, although the SOR describes the intended resourcing....
-* 
+* Both the Change & Business Implementation (CBI) and the Service Level Agreement (SLA) teams have looked at ways to monitor and measure efficiency in resourcing and managing meat plant inspections. 
+* CBI have completed some initial research but this is on hold pending the outcome of this discovery project.
+* The SLA team has found that SORs contain insufficient information, and are formatted in such a way, that they cannot inform effective business planning or more productive working with service delivery partners. 
+* The SLA team has carried out a survey with ITLs to answers questions around known issues with rotas, particularly to understand the reasons for frequent updates as part of managing the relationship with Eville & Jones.
 
 * Data analytics reporting is undertaken by the Change & Business Implementation Team, using PowerBI to compile data-driven reports. These reports are provided to relevant stakeholders on a regular basis. For those involved in the Meat Plant Inspection resourcing, the most relevant report is the SOR Accuracy report. 
 
