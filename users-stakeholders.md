@@ -19,6 +19,6 @@ Note that the focus is on the resourcing part of the service, not the inspection
 
 
 ### Stakeholder mapping for meat plant inspection resourcing
-INSERT IMAGE OF PDF and
+ATTACH PDF IF POSSIBLE and
 INSERT LINK TO SOURCE DOC IN GOOGLE DRIVE
 
