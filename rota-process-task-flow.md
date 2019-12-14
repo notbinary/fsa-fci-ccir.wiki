@@ -4,6 +4,7 @@ It helps highlight the handover points between stakeholders in the process and t
 
 Note that the flow shows the "as is" process which has been explored as part of the Discovery work around inspection resourcing, and is current at December 2019.
 
+The User Needs, User Journey and Pains & Opportunities pages provide the context for this process flow.
 
 ***
 
