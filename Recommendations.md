@@ -1,3 +1,7 @@
+1. [Go back to basics with Statements of Resource](#statements-of-resource)
+2. [Co-design a single shared Rota owned by the FSA](#rota)
+3. [Review FBO interactions with the Inspections Service](#inspections-service)
+
 ## Statements of Resource
 
 ***Go back to basics with Statements of Resource***
