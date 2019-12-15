@@ -1,5 +1,4 @@
 ## Understand service success criteria
-[UNDER DEVELOPMENT]
 Success criteria are the outcomes of a process or task that enable a 'job to be done', and that meets the stakeholder's expectations and objectives.
 
 The service blueprint includes the success criteria for the activities at each stage of resourcing for the Meat Plant Inspection service.
@@ -9,8 +8,8 @@ The service blueprint includes the success criteria for the activities at each s
 ## Identified service success criteria
 The following success criteria in the service lifecycle have been identified:
 
-Stage        | Activity           | Success criteria  | Service analysis  | 
-| :--------- |:-------------------| :-----------|:------------------------|
+Stage        | Activity           | Success criteria  | 
+| :--------- |:-------------------| :-----------|
 | Manage legislation, policy & business rules | Define FSA policy & procedures | Policies, procedures and business rules are defined and agreed.|     |
 |Define resourcing requirements  | Assess meat plant operations| Inspection approach for the individual plant within guidelines is defined. |     |
 |Document inspection plan | Create or change Statement of Resources| Statement of Resource reflects current production in the individual plant. |     |
