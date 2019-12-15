@@ -10,7 +10,7 @@
 
 **Discovery**
 
-- [Context, scope & goals](context,-goals-and-scope)
+- [Scope](context,-goals-and-scope)
 - [Findings](themes)
 - [Recommendations](recommendations)
 - [Outputs](outputs)
