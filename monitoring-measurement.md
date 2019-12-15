@@ -16,5 +16,6 @@ The principle challenge has been collating the required data when either it is n
 
 
 **Future ways of working:**
+
 With proper service design and a more collaborative approach to operating the component parts of meat plant inspections, the following monitoring and measurement could be implemented and could enable ongoing continuous improvement to the service:
 * 
