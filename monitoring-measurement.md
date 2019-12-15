@@ -3,8 +3,10 @@ Continuous improvement is a critical part of ensuring a service remains fit for 
 
 ### Continuous improvement and resourcing the Meat Plant Inspection service
 **The situation today:**
-* The Change & Business Implementation (CBI) and the Service Level Agreement (SLA) teams have separately looked at ways to monitor and measure efficiency in resourcing and managing meat plant inspections. 
-* CBI have conducted some initial investigation into how better business planning could be carried out, but this work is on hold pending the outcome of this discovery project. User research had not been included in the work to date.
+* Continuous Improvement within Finance, and the Change & Business Implementation (CBI), and the Service Level Agreement (SLA) teams have separately looked at ways to monitor and measure efficiency in resourcing and managing meat plant inspections. 
+* Finance and CBI have conducted some initial investigation into how better business planning could be carried out, but this work is on hold pending the outcome of this discovery project. User research with ITLs had not been included in the work to date.
+* This initial work found that while operational resilience was good at the short-term (4-6 week) cluster level, the longer term (12-15 month) resilience planning was poor. This resulted in day-to-day firefighting to backfill resource demands and put pressure on the systems available for workforce planning. These findings are backed up by the output of this discovery. 
+* It was also concluded that to leverage data that would enable continuous improvement, technical development work would be needed to pull data from a number of systems: E&P; rotas; and iTrent. Again, this is supported by the findings of this discovery.
 * Data analytics reporting is undertaken by CBI, using PowerBI to compile data-driven reports. These reports are provided to relevant stakeholders in Field Operations and Finance on a regular basis. For those involved in meat plant inspections and related charging activities, the most relevant report is the SOR Accuracy report. 
 * The SLA team has found that SORs contain insufficient information, and are formatted in such a way that they cannot inform effective business planning or more productive working with service delivery partners. 
 * The SLA team has carried out a survey with ITLs to answers questions around known issues with rotas, particularly to understand the reasons for frequent updates as part of managing the relationship with Eville & Jones. Eville & Jones Area Resource Managers have also provided feedback on the additional work and complexity that the current way of working with rotas introduces to their own processes for providing the required resources, and the impacts on the efficient deployment of their staff.
@@ -18,5 +20,14 @@ Basic statistics, such as the total number of inspection points across the count
 
 **Future ways of working:**
 
-With proper service design, a more collaborative approach to operating the component parts of meat plant inspections, and increased awareness of what better information management and reporting could do, the following monitoring and measurement could be implemented and could enable ongoing continuous improvement to the service:
-* 
+There is a consensus among stakeholders that monitoring and measurement is needed to enable ongoing continuous improvement to the service:
+* Scenario planning for service continuity in the event of incidents.
+* Succession and retention planning for improved workforce management.
+* Operational efficiency planning for improved day-to-day deployment of staff and better workforce planning with service delivery partners. 
+
+To implement effective monitoring, the following are seen as potential steps:
+* Adopting a service-led design approach to align the processes and tasks that make up meat plant inspections.
+* Adopting a more collaborative approach to operating the component parts of meat plant inspections so that monitoring is designed to provide the right data for the right people at the right time.
+* Increasing awareness of what better information management and reporting could do, and designing a reporting plan that is fit for purpose.
+* Ensuring the required data is captured with a clear purpose and without duplicating effort. 
+* Ensuring data is captured in formats that can be extracted and used as easily as possible.
