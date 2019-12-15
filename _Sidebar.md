@@ -11,7 +11,7 @@
 **Discovery**
 
 - [Context, scope & goals](context,-goals-and-scope)
-- [Pain & opportunities](themes)
+- [Findings](themes)
 - [Recommendations](recommendations)
 - [Outputs](outputs)
 - [Service Assessment](service-assessment)
