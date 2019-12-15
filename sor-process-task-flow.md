@@ -6,6 +6,8 @@ Note that the flow shows the "as is" process which has been explored as part of 
 
 The User Needs, User Journey and Pains & Opportunities pages provide the context for this process flow.
 
+The Prototypes page provides the step-by-step detail of completing an SOR (and ideas for improving the interface and flow).
+
 
 ***
 
