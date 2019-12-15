@@ -18,5 +18,5 @@ Basic statistics, such as the total number of inspection points across the count
 
 **Future ways of working:**
 
-With proper service design and a more collaborative approach to operating the component parts of meat plant inspections, the following monitoring and measurement could be implemented and could enable ongoing continuous improvement to the service:
+With proper service design, a more collaborative approach to operating the component parts of meat plant inspections, and increased awareness of what better information management and reporting could do, the following monitoring and measurement could be implemented and could enable ongoing continuous improvement to the service:
 * 
