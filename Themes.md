@@ -12,7 +12,7 @@ Inspection Team Leaders are empowered to manage resourcing at a cluster level. L
 
 Service ownership and change leadership is compromised in the absence of a service-wide perspective of meat plant inspections. 
 
-Inspection tools and systems can support and enable service improvements, but only if the service goals, constraints and behaviours are well-defined and clearly communicated. Getting a shared understanding of the service definition is critical before imposing technology solutions. 
+Inspection tools and systems can support and enable service improvements, but only if the service goals, constraints and behaviours are well-defined and clearly communicated. Collaboratively building a shared understanding of the service definition is critical before imposing technology solutions. 
 
 ## Pains
 
