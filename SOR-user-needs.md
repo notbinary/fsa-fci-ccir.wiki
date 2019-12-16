@@ -1,13 +1,17 @@
 ## SOR user segments
 
-The following Segments were researched through one to one depth interviews;
+Three key user segments were identified as key users (creators or collaborators) of the SOR system and it's outputs.
+
+<INSERT IMAGE OF SEGMENTS MAP>
+
+The following groups were researched in one to one depth user interviews;
 * Inspection Team Leaders
 * Area Managers
 * Area Resource Managers (Service Delivery Partner)
 
-Data captured in these research interviews was used to compile Persona's, which contain broad user profiles, needs and specific pain points relating to creation or consumption of the Statement Of Resources  
-
 ## SOR personas
+
+Data captured in these research interviews was used to compile representative User Personas. These capture the essential information about these users, their roles, needs, goals, and specific pain points in the SOR creation or collaboration process.
 
 Read more about [personas](user-research#about-personas).
 
