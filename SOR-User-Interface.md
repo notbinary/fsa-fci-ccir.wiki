@@ -1,6 +1,5 @@
-# Prototyping
-* [Prototype Walkthrough of final version](Prototype-Walkthrough)
-* ### Key areas
+* [Walkthrough of final version of prototype](Prototype-Walkthrough)
+* ## Key areas
   * [Pain points and opportunities](sor-pains-opportunities)
   * [Abstracting roles and individuals from resources](Abstracting-Roles-From-Individuals)
   * [Table view](Table-View)
