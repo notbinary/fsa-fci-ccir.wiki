@@ -57,6 +57,7 @@
 
 - [Background Documents](references)
 - [User Research](user-research)
+- [Prototyping](prototyping)
 - [Data API sketches](reference-data-apis)
 - [Glossary](glossary)
 
