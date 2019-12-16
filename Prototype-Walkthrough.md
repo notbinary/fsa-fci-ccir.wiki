@@ -1,3 +1,5 @@
+![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%201%20-%20FBO%20and%20SOR%20information.jpeg)
+
 # Introduction
 The paper prototypes were created and iterated on during the second stage of the project. The hypothesis, that is areas for investigation were borne out of the research, specifically the pain points and opportunities for a new system.
 
