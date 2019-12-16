@@ -97,7 +97,8 @@ The user will then enter the start and end times for the kill. This deliberately
 It is this idea of the SOR being decoupled from rota planning and used as a statement of what the plant will need.
 The feedback suggested that users could struggle with this concept and so a clear guide and comprehensive training to change user approach to the data entry will be required. 
 
-There will be one table for multiple species
+There will be one table for multiple species.
+
 ![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20shift%20and%20line.png)
 _Single species, single shift, single production line_
 
