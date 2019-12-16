@@ -113,11 +113,11 @@ _Single species, multi-shift, single production line_
 _Single species, single shift, multi-production line_
 
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multispecies%20single%20shift%20and%20line.jpeg)
+![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multispecies%20single%20shift%20and%20line.png)
 _Multi-species, single shift, single production line_
 
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multi%20species%20multi%20shift%20single%20line.jpeg)
+![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multi%20species%20multi%20shift%20single%20line.png)
 _Multi-species, multi-shift, multi production line_
 
 ## Section 3 - Activity hours
