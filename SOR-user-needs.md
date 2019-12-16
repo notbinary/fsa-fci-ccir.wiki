@@ -8,7 +8,7 @@ Three key [User Segments](users-and-stakeholders#user-segments) were identified 
 
 ## SOR personas
 
-Data captured in these research interviews was used to compile representative User Personas. These capture the essential information about these users, their roles, needs, goals, and specific pain points in the SOR creation or collaboration process.
+Data captured in depth one on one research interviews was used to compile representative User Personas. These capture the essential information about these users, their roles, needs, goals, and specific pain points in the SOR creation or collaboration process.
 
 Read more about [personas](user-research#about-personas).
 
