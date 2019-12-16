@@ -5,7 +5,7 @@ It helps highlight the handover points between stakeholders in the process and t
 
 Note that the flow shows the "as is" process which has been explored as part of the Discovery work around inspection resourcing, and is current at December 2019.
 
-The [User Needs](rota-user-needs), [User Journey](rota-user-journey) and [Pains & Opportunities](rota-pains-opportunities) pages provide the context for this process flow.
+The [User Needs](rota-user-needs), [User Journey](rota-user-journey) and [Pains & Opportunities](rota-pains-and-opportunities) pages provide the context for this process flow.
 
 ***
 
