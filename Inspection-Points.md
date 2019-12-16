@@ -2,4 +2,6 @@ The FSA does not currently have any centeralised store of plant information. Thi
 
 Stating the number of inspection points would also encourage ITLs to think of the SOR as a plant resource tool, rather than a rota related tool - this abstract document idea that we are trying to convey.
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%202%20-%20Plant%20operating%20details.jpeg)
+![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%203_1%20-%20Single%20Species%20Cattle.jpeg)
+
+![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%203_2%20-%20Species%20Pigs.jpeg)
