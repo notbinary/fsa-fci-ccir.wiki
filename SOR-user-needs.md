@@ -14,13 +14,13 @@ Read more about [personas](user-research#about-personas).
 
 ![](uploads/personas-overview.png)
 
-
-
 ### Graham - Experienced Inspection Team Leader
 
-* Long standing MHI and then ITL, managing a large and complex cluster. Very time poor, has low expectations of technology. Just gets the job done.
-* Persona Image
-* Elaborate goals and needs in text
+Long standing MHI and then ITL, managing a large and complex cluster. Very time poor, has low expectations of technology. Just gets the job done.
+
+![](uploads/user-persona-itl-graham.jpg)
+
+TODO: Elaborate goals and needs in text
 
 ### Nathan - New Inspection Team Leader
 
@@ -37,12 +37,6 @@ Read more about [personas](user-research#about-personas).
 ### Eva - Area Resource Manager (Service Delivery Partner)
 
 * ARM managing 3-5 ITLs. Key SOR consumer (forecast & fulfillment) and Rota firefighter. Always ‘on’ availability, also managing own workforce’s needs. 
-* Persona Image
-* Elaborate goals and needs in text
-
-### Caroline - Office Administrator (Service Delivery Partner)
-
-* Office based support to ARM. Primary rota recipient and collaborator, dealing with the worst of rota workflow inefficiencies. 
 * Persona Image
 * Elaborate goals and needs in text
 
