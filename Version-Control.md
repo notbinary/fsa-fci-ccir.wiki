@@ -7,5 +7,5 @@ We have several ideas to remove this pain point:
 There will always be a Main version of the SOR. This will be available to switch back to from temporary SORs.
 ![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%203_2%20-%20Species%20Pigs.jpeg)
 
-![](uploads/prototypes/user%20journeys/Flow%20diagrams/Version%201%20-%20Initial%20flow%20plus%20disucussion%20points/Version%201%20-%20Page%202%20-%20Section%203%20-%20Version%20control.jpeg)
+![](uploads/prototypes/sor/Flow%20diagrams/Version%201%20-%20Initial%20flow%20plus%20disucussion%20points/Version%201%20-%20Page%202%20-%20Section%203%20-%20Version%20control.jpeg)
 
