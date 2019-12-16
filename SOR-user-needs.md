@@ -54,9 +54,9 @@ Two of the above segments (Inspection Team Leaders and Area Resource Managers) h
 
 
 
-## **SOR User Needs**
+## **SOR User Needs - Graham ITL**
 
-See Needs in context at the SOR Journey Mapping here
+See Needs in context at the [SOR Journey Mapping here](sor-user-journey)
 
 
 
