@@ -44,14 +44,16 @@ INSERT personas-overview-table.png SUMMARY HERE
 * Persona Image
 * Elaborate goals and needs in text
 
-To learn more about Persona’s and their role in user centred design read about them here:LINK: 
+To learn more about Persona’s and their role in user centred design read about them [here](user-research#about-personas)
+
+
 Copy below here is not final / may be moved
  ------
-
-
+Two of the above segments  (Inspection Team Leaders and Area Resource Managers) have been documented in further detail
+LINK TO GOOGLE DOC FOR EXPANDED PERSONAS
 Content [linktext](https://docs.google.com/document/d/13tqfHmrYjilTJeYYefaeOztpI3Epxwmw3GImGlfgOVs/edit#heading=h.korqeac0q00s)
 
-REMOVE THE FOLLOWING AND LINK TO GOOGLE DOC FOR EXPANDED PERSONAS
 
-# Personas: Expanded Analysis
+
+
 
