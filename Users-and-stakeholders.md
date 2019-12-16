@@ -21,7 +21,7 @@ These User Segments are illustrated below and are categorised in 3 ways:
 
 *UPLOAD JPEG OF SEGMENT MAP HERE*
 
-These User Segments are further explored and illustrated as Personas on the following pages: INSERT LINK TO USER NEEDS PAGES (SOR & Rota)
+These User Segments are further explored and illustrated as Personas for [Statements of Resource](sor-user-needs) and [Rotas](rota-user-needs).
 
 
 ***
