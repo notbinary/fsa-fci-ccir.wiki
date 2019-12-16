@@ -2,6 +2,8 @@
 
 ## Rota personas
 
+Read more about [personas](user-research#about-personas).
+
 ### Persona A?
 
 * Persona Image
