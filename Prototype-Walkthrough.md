@@ -1,5 +1,3 @@
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%201%20-%20FBO%20and%20SOR%20information.jpeg)
-
 # Introduction
 The paper prototypes were created and iterated on during the second stage of the project. The hypothesis, that is areas for investigation were borne out of the research, specifically the pain points and opportunities for a new system.
 
@@ -47,6 +45,8 @@ For this walkthrough, the user wants to create a new SOR based on the Christmas 
 
 ### Page 1
 
+![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%201%20-%20FBO%20and%20SOR%20information.jpeg)
+
 * The new SOR is given an ID by the system.
 * The user enters a unique name for reference purposes, in this case XMAS TEMP 2019.
 * They have indicated this is a temporary change. At all times there will be a permanent SOR available. The temporary option allows this "mainline" to not be lost and so be easily and quickly reverted to after a period of time. This can be thought of like the daylight savings switch on a clock.
@@ -60,6 +60,8 @@ Having the review date may encourage ITLs to update SORs more regularly. Once th
 * Entering the plant approval number will result in the name and type being filled from the database.
 
 ### Page 2
+
+![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%202%20-%20Plant%20operating%20details.jpeg)
 
 This page contains the plant operating details. We are asking for quite high level information at this point.
 The first questions are asked to set up if the user needs to set different times for each day or if each day is fairly regular in operation. For all the inputs that occur for everyday of operation, the table at the bottom of the page will be automatically filled in. **All inputs will always be editable by the user.**
