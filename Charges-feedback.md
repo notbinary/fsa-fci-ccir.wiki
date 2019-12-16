@@ -5,3 +5,5 @@ We recommend that estimated charges and how to resolve these could be shown to t
 Once all the information has been entered into the SOR, the system will compare the entered information against the business rules around excessive charges. For any that are met, the system will feedback to the user along with a solution that could be put in place to alleviate this.
 
 In the future, a fully integrated system that plugs into the HR and forecasting databases could be used to also take into account permanent staff available at a plant/area and give an even more accurate level of detail about excessive charges.
+
+![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%206%20-%20Charges.jpeg)
