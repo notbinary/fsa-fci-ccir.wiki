@@ -1,26 +1,44 @@
 ## SOR user segments
 
+The following Segments were researched through one to one depth interviews;
+* Inspection Team Leaders
+* Area Managers
+* Area Resource Managers (Service Delivery Partner)
+
+Data captured in these research interviews was used to compile Persona's, which contain broad user profiles, needs and specific pain points relating to creation or consumption of the Statement Of Resources  
+
 ## SOR personas
 
 Read more about [personas](user-research#about-personas).
 
-### Persona A?
+### Graham - Experienced Inspection Team Leader
 
 * Persona Image
 * Elaborate goals and needs in text
 
-### Persona B?
+### Nathan - New Inspection Team Leader
 
 * Persona Image
 * Elaborate goals and needs in text
+
+### Julia - Area Manager (FSA)
+
+* Persona Image
+* Elaborate goals and needs in text
+
+### Eva - Area Resource Manager (Service Delivery Partner)
+
+* Persona Image
+* Elaborate goals and needs in text
+
 
 Copy below here is not final / may be moved
  ------
 
-# Key User Personas
 
 Content [linktext](https://docs.google.com/document/d/13tqfHmrYjilTJeYYefaeOztpI3Epxwmw3GImGlfgOVs/edit#heading=h.korqeac0q00s)
 
+REMOVE THE FOLLOWING AND LINK TO GOOGLE DOC FOR EXPANDED PERSONAS
 
 # Personas: Expanded Analysis
 
