@@ -7,9 +7,12 @@
 
 ## Technology & Data
 
-| Reference | Notes | Source |
-| --------- | ----- | ------ |
-|           |       |        |
+| Reference                                                    | Notes                                                        | Source                      |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | --------------------------- |
+| [FSA **Data Ecosystem**](https://drive.google.com/open?id=1OLtHfuStjztTF20mlDuy7TEDCwP_MYml) Aug 2019 | Visualisation of user, service, process, application, publication, report, microservice and dataset connections | FSA Data Team (Adam Locker) |
+| [**SIR Flow**](https://drive.google.com/open?id=1x1qFhLXotn2AKtMoOCwrlG4p-bIwK0-I) | Visualisation of applications and platforms relating to the Single Infomation Repository | FSA ODD (David Brown)       |
+| [FSA **SIR Report** - Final Draft - 1 Jul 2019](https://drive.google.com/open?id=1N9MwWx1v7zqIBwXOJWgyHHseDyQSSH6f) | GDPR assessment of SIR database, including related systems, data tables and entity relationship diagrams | BDO                         |
+| [**FSA IT Services and Applications**](https://drive.google.com/open?id=1a_0gipiak1gfUjSqXU5CpdVZmiZA5xTX) Aug 2019 | Index of FSA applications by service                         | FSA ODD (Paul Turner)       |
 
 ## Revenue & Finance
 | Reference                                                    | Notes                                                        | Source                       |
@@ -35,4 +38,4 @@
 | [Rota Centralisation](https://drive.google.com/drive/u/0/folders/1k6DOU4nLJ4WXDmmnXjpoOrhujrUZDZ5K) |                                                              | Field Ops (Dave Kerswell) |
 | [Rotas and Service Delivery Partners](https://drive.google.com/drive/u/0/folders/1JJUwOzrer7sXTK_5kluYrifGwWkzbfbT) | [SLA & Contracts Guide](https://drive.google.com/open?id=0B5I7Zs6_A2LBNEJSX044dlpMMWIwcXM5cV9CcWQ0RFZLWElJ). <br /> Survey of resource deployment (how ITLs maintain and adjust rotas). | SLA Team (Gemma Beadnell) |
 | [**Forecasting**](https://drive.google.com/open?id=0B6IdcCb61lJ1SnNmalBGd0tOQVEzYlh3UEljSENIS0Fpc0VJ) | Discovery project investigating Field Ops resource modelling / forecasting [process](https://drive.google.com/open?id=0B6IdcCb61lJ1Y1Z5YS1ZU05wdXhfZnR1eXRGWGhMQWlBMjlN) and [user needs and pain points](https://drive.google.com/open?id=0B6IdcCb61lJ1cFlJRnEzVUwwZkE2bFk1NHV2Y2ZmbFZfZlBJ). Including [Rainmaker Lightning Hack report](https://drive.google.com/open?id=0B6IdcCb61lJ1THlzTGhlaWliUXpQODBod0JOenlBeGRwWUZJ) | Field Ops / FSA Digital   |
-|                                                              |                                                              |                           |
+
