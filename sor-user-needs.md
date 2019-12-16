@@ -38,8 +38,8 @@ Analysis covers the following:
 * Context
 * Technology
 * Key Responsibilities
-* SOR
-* Rota
+* SOR Needs
+* Rota Needs
 * Key Persona Pain Points
 
 
