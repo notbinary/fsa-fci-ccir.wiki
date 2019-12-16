@@ -7,10 +7,10 @@ The User Segments identified for this discovery cover the roles and/or teams inv
 
 #### Principal User Segments: 
 SOR & Rota - Resourcing Tooling
-* FSA:
+FSA:
  * Inspection Team Leaders 
  * Area Managers 
-* Service Delivery Partner:
+Service Delivery Partner:
  * Area Resource Manager 
  * Office Admin
 
