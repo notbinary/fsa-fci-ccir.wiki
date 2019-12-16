@@ -4,7 +4,6 @@ Three key [User Segments](users-and-stakeholders#user-segments) were identified 
 
 <INSERT IMAGE OF SEGMENTS MAP>
 
-The following groups were researched in one to one depth user interviews;
 * Inspection Team Leaders
 * Area Managers
 * Area Resource Managers (Service Delivery Partner)
