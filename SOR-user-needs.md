@@ -20,8 +20,6 @@ Long standing MHI and then ITL, managing a large and complex cluster. Very time 
 
 ![](uploads/user-persona-itl-graham.jpg)
 
-TODO: Elaborate goals and needs in text
-
 ### Nathan - New Inspection Team Leader
 
 * New to industry ITL, smaller area, with transferred in-skills. Attempts to innovate locally but throttled by ageing tech & not joined up processes.
