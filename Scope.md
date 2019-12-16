@@ -1,6 +1,6 @@
 ## Opportunity
 
-There is an operational link between SOR, rotas and timesheeting. 
+There is an operational link between [Statements of Resource](sor-context) (SOR), [rotas](rota-context) and timesheeting. 
 
 SOR and rotas could drive more efficient and accurate timesheeting through
 * re-use of data 
