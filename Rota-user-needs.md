@@ -13,15 +13,13 @@ Data captured in depth one on one research interviews was used to compile repres
 
 Read more about [personas](user-research#about-personas).
 
-![](C:/Users/Jagusti/Downloads/- notbinary/fsa-inspections.wiki/uploads/personas-overview.png)
+![](uploads/personas-overview.png)
 
 ### Graham - Experienced Inspection Team Leader
 
 Long standing MHI and then ITL, managing a large and complex cluster. Very time poor, has low expectations of technology. Just gets the job done.
 
-![](C:/Users/Jagusti/Downloads/- notbinary/fsa-inspections.wiki/uploads/user-persona-itl-graham.jpg)
-
-TODO: Elaborate goals and needs in text
+![](uploads/user-persona-itl-graham.jpg)
 
 ### Nathan - New Inspection Team Leader
 
