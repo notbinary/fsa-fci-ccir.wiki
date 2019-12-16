@@ -102,14 +102,18 @@ There will be one table for multiple species.
 ![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20shift%20and%20line.png)
 _Single species, single shift, single production line_
 
+
 ![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20multi%20shift%20single%20lines.png)
 _Single species, multi-shift, single production line_
+
 
 ![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20single%20shift%20multi%20lines.png)
 _Single species, single shift, multi-production line_
 
+
 ![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multispecies%20single%20shift%20and%20line.jpeg)
 _Multi-species, single shift, single production line_
+
 
 ![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multi%20species%20multi%20shift%20single%20line.jpeg)
 _Multi-species, multi-shift, multi production line_
