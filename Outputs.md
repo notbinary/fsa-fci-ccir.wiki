@@ -1,6 +1,6 @@
 **Delivery**
 
-- [Key themes](../themes)
+- [Key themes](themes)
 
 - [Prioritised recommendations](../recommendations)
 
