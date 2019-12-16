@@ -10,7 +10,7 @@ These User Segments are illustrated below and are categorised in 3 ways:
 2. Role as creators, collaborators or consumers of the tool and its outputs (by tool)
 3. Internal to the FSA or an External party (i.e. Food Business Operator or Service Delivery Partner) 
 
-![](uploads/user-segments-overview.png)
+![](uploads/user-segments-overview.jpg)
 
 #### Principal User Segments
 SOR & Rota - Resourcing Tooling
