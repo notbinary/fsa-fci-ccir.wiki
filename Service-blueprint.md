@@ -10,7 +10,7 @@ Each card on the blueprint contains a brief statement. These act as triggers for
 
 The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in user segments, personas, and user stories.
 
-![](/uploads/20191213_inspections_resourcing_service_blueprint.jpg)
+![](uploads/20191213_inspections_resourcing_service_blueprint.jpg)
 
 ### Service lifecycle, stages, and activities
 
