@@ -3,9 +3,13 @@
 The service stakeholders identified for this discovery cover the roles and/or teams involved in defining the level of inspection required at each meat plant and coordinating staff to deliver those inspections.
 
 ### User Segments
-Enter User Segments overview text here
+The User Segments identified for this discovery cover the roles and/or teams involved in directly creating, editing, consulting on and consuming two specific resourcing tools, namely the Statement of Resources and the Rota.
+These User Segments are illustrated below in terms of:
+1. Whether they are a primary user group or an additional user group (by tool)
+2. Whether they are creators, collaborators or consumers of the tool and its outputs (by tool)
+3. Whether they are internal to the FSA or an External party (i.e. Food business or service delivery partner) 
 
-Enter Screenshot of User Segments here
+UPLOAD JPEG OF SEGMENT MAP HERE
 
 Links to Personas will go here
 
