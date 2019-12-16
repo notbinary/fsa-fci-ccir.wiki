@@ -1,5 +1,6 @@
 **Project**
 
+- [Home](home)
 - [Methodology](methodology)
 - [Principles](principles)
 - [Team](team)
