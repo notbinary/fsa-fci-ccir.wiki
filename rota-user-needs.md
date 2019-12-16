@@ -4,10 +4,12 @@
 
 ### Persona A?
 
-### Persona B?
+Persona Image
+Elaborate goals and needs in text
 
-Including Needs
+### Persona B?
 
 Persona Image
 Elaborate goals and needs in text
+
 
