@@ -1,8 +1,3 @@
-[INSERT GRAPHIC] 
-
-
-***
-
 ## Meat plant inspection resourcing in context
 
 Resourcing is not a standalone activity. It is the part of an overarching Meat Plant Inspection service that ensures people with the right skills and experience deliver the FSA's legal obligation to provide controls in food businesses in England and Wales (Note. Delivery of those controls in Northern Ireland is not in scope for this discovery). 
