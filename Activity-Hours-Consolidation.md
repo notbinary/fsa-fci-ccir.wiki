@@ -3,15 +3,12 @@ We believe that by introducing a visual feedback for users in the style of a pro
 
 ![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205%20-%20Activity%20hours.jpeg)
 
-As the hours on the activity are added, the bar fills up.
-
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%201%20-%20FBO%20and%20SOR%20information.jpeg)
-
-There are extra hours for activities that are more ad-hoc or monthly, these will not be related to the progress bar. For any activities that are ad-hoc per month or week they can be stated along with estimated hours.
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205_2%20-%20Monthly%20activities.jpeg)
-
+As the hours on the activity are added, the bar fills up:
 ![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205_2%20-%20Pig%20activity%20hours.jpeg)
 
 ![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205_3%20-%20Pig%20activity%20hours.jpeg)
+
+There are extra hours for activities that are more ad-hoc or monthly, these will not be related to the progress bar. For any activities that are ad-hoc per month or week they can be stated along with estimated hours.
+![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205_2%20-%20Monthly%20activities.jpeg)
 
 The message to communicate to our users is that the SOR is a guideline of hours to be worked, it is not a definitive document.
