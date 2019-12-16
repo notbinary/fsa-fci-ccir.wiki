@@ -5,6 +5,13 @@ The service stakeholders identified for this discovery cover the roles and/or te
 ### User Segments
 The User Segments identified for this discovery cover the roles and/or teams involved in directly creating, editing, consulting on and consuming two specific resourcing tools, namely the Statement of Resources and the Rota.
 
+These User Segments are illustrated below and are categorised in 3 ways:
+1. Principal user group or an additional user group (by tool)
+2. Role as creators, collaborators or consumers of the tool and its outputs (by tool)
+3. Internal to the FSA or an External party (i.e. Food business or service delivery partner) 
+
+*UPLOAD JPEG OF SEGMENT MAP HERE*
+
 #### Principal User Segments: 
 SOR & Rota - Resourcing Tooling
 
@@ -21,14 +28,6 @@ SOR & Rota - Resourcing Tooling
  * Contract Meat Inspectors (Service Delivery Partner)
  * Contract Official Veterinarians (Service Delivery Partner)
  * Business Teams (FSA) 
-
-
-These User Segments are illustrated below and are categorised in 3 ways:
-1. Principal user group or an additional user group (by tool)
-2. Role as creators, collaborators or consumers of the tool and its outputs (by tool)
-3. Internal to the FSA or an External party (i.e. Food business or service delivery partner) 
-
-*UPLOAD JPEG OF SEGMENT MAP HERE*
 
 These User Segments are further explored and illustrated as Personas for [Statements of Resource](sor-user-needs) and [Rotas](rota-user-needs).
 
