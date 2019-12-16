@@ -5,7 +5,7 @@ It helps highlight the handover points between stakeholders in the process and t
 
 Note that the flow shows the "as is" process which has been explored as part of the Discovery work around inspection resourcing, and is current at December 2019.
 
-The [User Needs](sor-user-needs), [User Journey](sor-user-journey) and [Pains & Opportunities](sor-pains-opportunities) pages provide the context for this process flow.
+The [User Needs](sor-user-needs), [User Journey](sor-user-journey) and [Pains & Opportunities](sor-pains-and-opportunities) pages provide the context for this process flow.
 
 The Prototypes page provides the step-by-step detail of completing an SOR (and ideas for improving the interface and flow).
 
