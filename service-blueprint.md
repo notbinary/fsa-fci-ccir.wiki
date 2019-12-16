@@ -13,6 +13,7 @@ The blueprint addresses a service-level view; the user-level experience is addre
 
 ***
 INSERT IMAGE OF BLUEPRINT
+![](https://drive.google.com/file/d/1PM1Zgzi31b_0wB30CSEGCumZwrEK0sy2/view)
 
 2019 12 13 resourcing_analysis_meat plant  inspection service blueprint
 
