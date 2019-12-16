@@ -12,7 +12,7 @@ Data captured in depth one on one research interviews was used to compile repres
 
 Read more about [personas](user-research#about-personas).
 
-INSERT TABLE OF PERSONA SUMMARY HERE
+INSERT personas-overview-table.png SUMMARY HERE
 
 ### Graham - Experienced Inspection Team Leader
 
