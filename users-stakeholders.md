@@ -5,6 +5,16 @@ The service stakeholders identified for this discovery cover the roles and/or te
 ### User Segments
 The User Segments identified for this discovery cover the roles and/or teams involved in directly creating, editing, consulting on and consuming two specific resourcing tools, namely the Statement of Resources and the Rota.
 
+#### Principal User Segments: 
+SOR & Rota - Resourcing Tooling
+* FSA:
+* * Inspection Team Leaders 
+* * Area Managers 
+* Service Delivery Partner:
+* * Area Resource Manager 
+* * Office Admin
+
+
 These User Segments are illustrated below and are categorised in 3 ways:
 1. Primary user group or an additional user group (by tool)
 2. Role as creators, collaborators or consumers of the tool and its outputs (by tool)
