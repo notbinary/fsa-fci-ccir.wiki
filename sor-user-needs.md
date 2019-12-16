@@ -1,3 +1,22 @@
+## SOR user segments
+
+## SOR personas
+
+Read more about [personas](user-research#about-personas).
+
+### Persona A?
+
+* Persona Image
+* Elaborate goals and needs in text
+
+### Persona B?
+
+* Persona Image
+* Elaborate goals and needs in text
+
+Copy below here is not final / may be moved
+ ------
+
 # Key User Personas
 
 Content [linktext](https://docs.google.com/document/d/13tqfHmrYjilTJeYYefaeOztpI3Epxwmw3GImGlfgOVs/edit#heading=h.korqeac0q00s)
