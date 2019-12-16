@@ -12,6 +12,8 @@ Data captured in depth one on one research interviews was used to compile repres
 
 Read more about [personas](user-research#about-personas).
 
+INSERT TABLE OF PERSONA SUMMARY HERE
+
 ### Graham - Experienced Inspection Team Leader
 
 * Long standing MHI and then ITL, managing a large and complex cluster. Very time poor, has low expectations of technology. Just gets the job done.
