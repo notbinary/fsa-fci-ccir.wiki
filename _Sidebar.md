@@ -37,7 +37,7 @@
 * [User Journey](sor-user-journey) 
 * [Pains and Opportunities](sor-pains-and-opportunities)
 * [Process and Task Flow](sor-process-and-task-flow)
-* [Technology and Data](sor-technology-data)
+* [Technology and Data](sor-technology-and-data)
 * [User Stories](sor-user-stories) 
 * [Scorecard](sor-scorecard)
 * [Prototypes](sor-prototypes)
@@ -49,7 +49,7 @@
 * [User Journey](rota-user-journey) 
 * [Pains and Opportunities](rota-pains-and-opportunities)
 * [Process and Task Flow](rota-process-and-task-flow)
-* [Technology and Data](rota-technology-data)
+* [Technology and Data](rota-technology-and-data)
 * [User Stories](rota-user-stories) 
 * [Scorecard](rota-scorecard)
 
