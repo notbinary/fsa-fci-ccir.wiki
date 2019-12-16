@@ -41,6 +41,8 @@ Our research shows that SORs are usually updated based on time periods (e.g. rel
 
 For this walkthrough, the user wants to create a new SOR based on the Christmas period. They have selected the main line SOR to create a new copy from.
 
+[Slideshow walkthrough.](https://docs.google.com/presentation/d/1FrA8BptNLlrluDhEzBRt7C_6nIUPuBfeReyjyxIH2hw/edit?usp=sharing)
+
 ## Section 1A - SOR information
 
 ### Page 1
