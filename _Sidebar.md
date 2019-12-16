@@ -14,7 +14,7 @@
 - [Scope](context,-goals-and-scope)
 - [Findings](themes)
 - [Recommendations](recommendations)
-- [Learnings and Actions](learnings-actions)
+- [Learnings and Actions](learnings-and-actions)
 - [Service Assessment](service-assessment)
 
 **Inspection Resourcing Service** 
