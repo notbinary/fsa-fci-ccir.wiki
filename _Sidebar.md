@@ -21,13 +21,13 @@
 
 * [Definition](service-definition)
 * [Context](service-context)
-* [Users and Stakeholders](users-stakeholders)
+* [Users and Stakeholders](users-and-stakeholders)
 * [Service Blueprint](service-blueprint) 
 * [Timeline](service-timeline)
-* [Volume and Metrics](volume-metrics)
+* [Volumes and Metrics](volumes-and-metrics)
 * [Constraints](service-constraints)
 * [Success Criteria](service-success-criteria)
-* [Monitoring and Measurement](monitoring-measurement)
+* [Monitoring and Measurement](monitoring-and-measurement)
 * [Security Considerations](security-considerations)
 
 **Statement of Resource**
