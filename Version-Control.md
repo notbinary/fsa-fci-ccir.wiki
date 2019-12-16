@@ -5,7 +5,6 @@ We have several ideas to remove this pain point:
 - Each time the SOR is saved (main or temporary) it cycles to the next version number. So main will start 1.0, 1.1, 1.2 etc. When a temporary SOR is created, this is saved to a version of that SOR. So Xmas 2019 v1, v1.1 etc.
 
 There will always be a Main version of the SOR. This will be available to switch back to from temporary SORs.
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%203_2%20-%20Species%20Pigs.jpeg)
 
 ![](uploads/prototypes/user-journeys/Flow%20diagrams/Version%201%20-%20Initial%20flow%20plus%20disucussion%20points/Version%201%20-%20Page%202%20-%20Section%203%20-%20Version%20control.jpeg)
 
