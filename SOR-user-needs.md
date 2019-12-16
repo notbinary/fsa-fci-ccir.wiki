@@ -2,8 +2,6 @@
 
 Three key [User Segments](users-and-stakeholders#user-segments) were identified as key users (creators or collaborators) of the SOR system and it's outputs.
 
-INSERT IMAGE OF SEGMENTS MAP
-
 * Inspection Team Leaders
 * Area Managers
 * Area Resource Managers (Service Delivery Partner)
