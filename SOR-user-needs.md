@@ -9,7 +9,7 @@ Three key [User Segments](users-and-stakeholders#user-segments) were identified 
 
 Data collected through in-depth one-on-one research interviews was used to compile representative User Personas. These capture the essential information about these users, their roles, needs, goals, and specific pain points in the SOR creation or collaboration process.
 
-Read more about [personas](user-research#about-personas).
+To learn more about personas and their role in user-centred design read about them [here](user-research#about-personas).
 
 ![](uploads/personas-overview.png)
 
@@ -36,8 +36,6 @@ Long standing MHI and then ITL, managing a large and complex cluster. Very time 
 * ARM managing 3-5 ITLs. Key SOR consumer (forecast & fulfillment) and Rota firefighter. Always ‘on’ availability, also managing own workforce’s needs. 
 * Persona Image
 * Elaborate goals and needs in text
-
-To learn more about personas and their role in user centred design read about them [here](user-research#about-personas)
 
 
 Two of the above segments (Inspection Team Leaders and Area Resource Managers) have been documented in further detail. Read about [Expanded Segment-Personas here](https://docs.google.com/document/d/1SkmACJrEt2YaLNtnZ7YkR1PWm2L9Pyvtej5X1uF-zCQ/edit#heading=h.gsoo64xixhx4)
