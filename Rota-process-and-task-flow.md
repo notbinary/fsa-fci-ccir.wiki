@@ -10,8 +10,4 @@ The User Needs, User Journey and Pains & Opportunities pages provide the context
 
 ### Meat Plant Inspection - Rota process flow
 
-INSERT IMAGE OF PROCESS FLOW HERE
-
-2019 12 13 resourcing_analysis_meat plant inspection rota process flow
-
-https://drive.google.com/open?id=1MrOnkcMyI6Wz67qq6uYvauAlb4BB4gDL
+![](uploads/20191213_inspections_resourcing_rota_process_flow.jpg)
