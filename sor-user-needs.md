@@ -1,16 +1,22 @@
 # Personas: Expanded Analysis
 
 
-## Fuller analysis from user research interviews that informs Key Personas and Journey Mapping
+### Full persona analysis from user research interviews that informs Journey Mapping, Needs, Pain Points & Opportunities
 
-In this Document:
+On this Page we discuss two key persona's / User groups in detail:
 
+1. FSA Inspection Team Leaders 
+2. Service Delivery Partner Area Resource Managers (as supported by Office Admins)
 
-
-1. FSA Meat Inspection: 
-    1. Inspection Team Leaders 
-2. Service Delivery Partners:
-    2. Area Resource Managers & Admin Support
+Analysis covers the following:
+* About Them
+* About Their Role
+* Context
+* Technology
+* Key Responsibilities
+* SOR
+* Rota
+* Key Persona Pain Points
 
 
 ## Inspection Team Leaders 
