@@ -24,3 +24,5 @@ _Multi-species, single shift, single production line_
 
 ![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multi%20species%20multi%20shift%20single%20line.png)
 _Multi-species, multi-shift, multi production line_
+
+The images above contain prototypes built with Excel. This is to illustrate the layout - a wireframe - rather than a suggested design. Points of consideration are large cells for ease of use, tabbed navigation, and autofill cells.
