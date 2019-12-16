@@ -47,9 +47,7 @@ INSERT personas-overview-table.png SUMMARY HERE
 To learn more about Persona’s and their role in user centred design read about them [here](user-research#about-personas)
 
 
-## Copy below here is not final / may be moved
-
-Two of the above segments  (Inspection Team Leaders and Area Resource Managers) have been documented in further detail [Expanded Segment-Persona](https://docs.google.com/document/d/1SkmACJrEt2YaLNtnZ7YkR1PWm2L9Pyvtej5X1uF-zCQ/edit#heading=h.gsoo64xixhx4)
+Two of the above segments (Inspection Team Leaders and Area Resource Managers) have been documented in further detail. Read about [Expanded Segment-Personas here](https://docs.google.com/document/d/1SkmACJrEt2YaLNtnZ7YkR1PWm2L9Pyvtej5X1uF-zCQ/edit#heading=h.gsoo64xixhx4)
 
 
 
