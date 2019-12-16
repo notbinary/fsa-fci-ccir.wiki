@@ -13,8 +13,4 @@ The Prototypes page provides the step-by-step detail of completing an SOR (and i
 
 ### Meat Plant Inspection - SOR process flow
 
-INSERT IMAGE OF PROCESS FLOW HERE
-
-2019 12 13 resourcing_analysis_meat plant inspection sor process flow
-
-https://drive.google.com/open?id=1NQ3JjIKthwKVsNbNRDX-uDBlCPxJ-ZmV
+![](uploads/20191213_inspections_resourcing_sor_process_flow.jpg)
