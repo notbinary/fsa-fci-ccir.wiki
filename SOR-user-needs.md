@@ -1,5 +1,5 @@
 ## SOR user segments
-Three key [User Segments](users-and-stakeholders#user-segments) were identified as key users (creators or collaborators) of the SOR system and it's outputs.
+Three key [User Segments](users-and-stakeholders#user-segments) were identified as key users (creators or collaborators) of the SOR system and its outputs.
 
 * Inspection Team Leaders
 * Area Managers
@@ -7,7 +7,7 @@ Three key [User Segments](users-and-stakeholders#user-segments) were identified 
 
 ## SOR personas
 
-Data captured in depth one on one research interviews was used to compile representative User Personas. These capture the essential information about these users, their roles, needs, goals, and specific pain points in the SOR creation or collaboration process.
+Data collected through in-depth one-on-one research interviews was used to compile representative User Personas. These capture the essential information about these users, their roles, needs, goals, and specific pain points in the SOR creation or collaboration process.
 
 Read more about [personas](user-research#about-personas).
 
