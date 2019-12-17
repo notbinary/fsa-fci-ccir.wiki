@@ -1,6 +1,6 @@
 ## 2-6 Dec 2019
 
-![](C:/Users/Jagusti/Downloads/- notbinary/fsa-inspections.wiki/uploads/retro/retro-5.png)
+![](uploads/retro/retro-5.png)
 
 ## Kudos
 
