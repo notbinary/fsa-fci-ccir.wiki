@@ -24,7 +24,7 @@ Statistics that are not currently generated:
 
 This has an impact on effective recruitment, skills development, operational planning and forecasting, business continuity, and succession planning.
 
-Without this level of basic data, identifying the true cost of resourcing meat plant inspections and is difficult, and modelling alternatives is all but impossible.
+Without this level of basic data, identifying the true cost of resourcing meat plant inspections is difficult, and modelling alternatives is all but impossible.
 
 ***
 ### Volumes and metrics - Rotas
