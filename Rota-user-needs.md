@@ -8,11 +8,13 @@ Three key [User Segments](users-and-stakeholders#user-segments) were identified 
 
 ## Rota personas
 
-Data collected through in-depth one-on-one research interviews was used to compile representative User Personas. These capture the essential information about these users, their roles, needs, goals, and specific pain points in the rota creation or collaboration process.
+Data collected through in-depth one-on-one research interviews was used to compile representative user personas. These capture the essential information about these users, their roles, needs, goals, and specific pain points in the rota creation or collaboration process.
 
-Read more about [personas](user-research#about-personas).
+To learn more about Persona’s and their role in user centred design read about them [here](user-research#about-personas). 
 
 ![](uploads/personas-overview.png)
+
+Core persona details follow. Inspection Team Leaders and Area Resource Managers are [detailed further here](https://docs.google.com/document/d/1SkmACJrEt2YaLNtnZ7YkR1PWm2L9Pyvtej5X1uF-zCQ/edit#heading=h.gsoo64xixhx4).
 
 ### Graham - Experienced Inspection Team Leader
 
@@ -22,32 +24,30 @@ Long standing MHI and then ITL, managing a large and complex cluster. Very time 
 
 ### Nathan - New Inspection Team Leader
 
-* New to industry ITL, smaller area, with transferred in-skills. Attempts to innovate locally but throttled by ageing tech & not joined up processes.
-* Persona Image
-* Elaborate goals and needs in text
+New to industry ITL, smaller area, with transferred in-skills. Attempts to innovate locally but throttled by ageing tech & not joined up processes.
+
+![](uploads/user-persona-itl-nathan.jpg)
 
 ### Julia - Area Manager (FSA)
 
-* Long standing ITL, now an AM. Deep sector experience. Diligent in monitoring their area, developing & supporting ITLs. Outlook bridges Field Ops and HQ.
-* Persona Image
-* Elaborate goals and needs in text
+Long standing ITL, now an AM. Deep sector experience. Diligent in monitoring their area, developing & supporting ITLs. Outlook bridges Field Ops and HQ.
+
+![](uploads/user-persona-am-julia.jpg)
 
 ### Eva - Area Resource Manager (Service Delivery Partner)
 
-* ARM managing 3-5 ITLs. Key SOR consumer (forecast & fulfillment) and Rota firefighter. Always ‘on’ availability, also managing own workforce’s needs. 
-* Persona Image
-* Elaborate goals and needs in text
+ARM managing 3-5 ITLs. Key SOR consumer (forecasting & fulfilment) and Rota firefighter. Always ‘on’ availability, also managing own workforce’s needs. 
+
+![](uploads/user-persona-sdp-arm-eva.jpg)
 
 ### Caroline - Office Administrator (Service Delivery Partner)
 
-* Office based support to ARM. Primary rota recipient and collaborator, dealing with the worst of rota workflow inefficiencies. 
-* Persona Image
-* Elaborate goals and needs in text
+Office based support to ARM. Primary rota recipient and collaborator, dealing with the worst of rota workflow inefficiencies. 
 
-To learn more about Persona’s and their role in user centred design read about them [here](user-research#about-personas)
+![](uploads/user-persona-sdp-admin-caroline.jpg)
 
 
-Two of the above segments (Inspection Team Leaders and Area Resource Managers) have been documented in further detail. Read about [Expanded Segment-Personas here](https://docs.google.com/document/d/1SkmACJrEt2YaLNtnZ7YkR1PWm2L9Pyvtej5X1uF-zCQ/edit#heading=h.gsoo64xixhx4)
+
 
 
 

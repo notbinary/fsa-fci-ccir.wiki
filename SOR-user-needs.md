@@ -13,32 +13,37 @@ To learn more about personas and their role in user-centred design read about th
 
 ![](uploads/personas-overview.png)
 
+Core persona details follow. Inspection Team Leaders and Area Resource Managers are [detailed further here](https://docs.google.com/document/d/1SkmACJrEt2YaLNtnZ7YkR1PWm2L9Pyvtej5X1uF-zCQ/edit#heading=h.gsoo64xixhx4).
+
 ### Graham - Experienced Inspection Team Leader
 
 Long standing MHI and then ITL, managing a large and complex cluster. Very time poor, has low expectations of technology. Just gets the job done.
 
-![](uploads/user-persona-itl-graham.jpg)
+![](C:/Users/Jagusti/Downloads/- notbinary/fsa-inspections.wiki/uploads/user-persona-itl-graham.jpg)
 
 ### Nathan - New Inspection Team Leader
 
-* New to industry ITL, smaller area, with transferred in-skills. Attempts to innovate locally but throttled by ageing tech & not joined up processes.
-* Persona Image
-* Elaborate goals and needs in text
+New to industry ITL, smaller area, with transferred in-skills. Attempts to innovate locally but throttled by ageing tech & not joined up processes.
+
+![](C:/Users/Jagusti/Downloads/- notbinary/fsa-inspections.wiki/uploads/user-persona-itl-nathan.jpg)
 
 ### Julia - Area Manager (FSA)
 
-* Long standing ITL, now an AM. Deep sector experience. Diligent in monitoring their area, developing & supporting ITLs. Outlook bridges Field Ops and HQ.
-* Persona Image
-* Elaborate goals and needs in text
+Long standing ITL, now an AM. Deep sector experience. Diligent in monitoring their area, developing & supporting ITLs. Outlook bridges Field Ops and HQ.
+
+![](C:/Users/Jagusti/Downloads/- notbinary/fsa-inspections.wiki/uploads/user-persona-am-julia.jpg)
 
 ### Eva - Area Resource Manager (Service Delivery Partner)
 
-* ARM managing 3-5 ITLs. Key SOR consumer (forecast & fulfillment) and Rota firefighter. Always ‘on’ availability, also managing own workforce’s needs. 
-* Persona Image
-* Elaborate goals and needs in text
+ARM managing 3-5 ITLs. Key SOR consumer (forecasting & fulfilment) and Rota firefighter. Always ‘on’ availability, also managing own workforce’s needs. 
 
+![](C:/Users/Jagusti/Downloads/- notbinary/fsa-inspections.wiki/uploads/user-persona-sdp-arm-eva.jpg)
 
-Two of the above segments (Inspection Team Leaders and Area Resource Managers) have been documented in further detail. Read about [Expanded Segment-Personas here](https://docs.google.com/document/d/1SkmACJrEt2YaLNtnZ7YkR1PWm2L9Pyvtej5X1uF-zCQ/edit#heading=h.gsoo64xixhx4)
+### Caroline - Office Administrator (Service Delivery Partner)
+
+Office based support to ARM. Primary rota recipient and collaborator, dealing with the worst of rota workflow inefficiencies. 
+
+![](C:/Users/Jagusti/Downloads/- notbinary/fsa-inspections.wiki/uploads/user-persona-sdp-admin-caroline.jpg)
 
 
 ## **SOR User Needs - Graham ITL**
