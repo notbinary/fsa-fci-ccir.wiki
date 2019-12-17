@@ -11,8 +11,10 @@ Baseline stats (November/December 2019)
 Activity        | Data           | Statistic  | 
 | :--------- |:-------------------|:------------------------:|
 | Number of Statements of Resources| 1x SOR per approved plant | 
-| Number of in-date SORs|  | 
-| Number of accurate SORs|  |
+| Number of in-date SORs| Reviewed within 0-6 months  | 77.14%
+| Number of in-date SORs| Reviewed within 6-12 months | 18.93%
+| Number of out-of-date SORs| Reviewed more than 12 months ago | 3.93%
+| Number of accurate SORs| Estimated vs actual chargeable hours | 0.44%
 
 Statistics that are not currently generated:
 * Total number of inspection points within: a plant; a cluster; an area; or nationwide.
@@ -52,6 +54,9 @@ Activity        | Metric           | Finding  |
 |  | Staff needed for other tasks | 5/31
 |  | Error or correction to rota | 4/31
 
+These findings, along with the user research conducted during this discovery, show that the advance preparation of rotas is determined entirely by the ITL's individual ways of working and there is a lack of consistency into how far in advance workforce planning is occurring.
+
+There is also a widespread sense that emergency leave requests are being misused to cover a range of activities, some of which such as training and personal reviews could be arranged ahead of time. These requests have the biggest impact on the ability to support flexible working and back-filling for sickness etc.
 
 ***
 ### Staff utilisation (October 2019)
