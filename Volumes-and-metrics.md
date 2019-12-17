@@ -1,7 +1,10 @@
 ## Understand volumes and metrics
 
 There is no coordinated approach to gathering and producing metrics to support resourcing.
-A number of reports are produced by different teams in Change and Business Implementation and Finance to support specific parts of the the field operations and charging processes, such as the SOR Accuracy Report and the Missing Timesheets Report. However, there is relatively little in the way of usable data for more rigorous analysis and there is a general lack of confidence in the data available where information originates in the SOR because there is inconsistency in the way it is created and maintained.
+
+A number of reports are produced by different teams in Change and Business Implementation and Finance to support specific parts of the the field operations and charging processes, such as the SOR Accuracy Report and the Missing Timesheets Report. 
+
+However, there is relatively little in the way of usable data for more rigorous analysis and there is a general lack of confidence in the data available where information originates in the SOR because there is inconsistency in the way it is created and maintained.
 
 ***
 ### Volumes & metrics - Statement of Resources
