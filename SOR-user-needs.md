@@ -66,7 +66,7 @@ See Needs in context of the [SOR User Journey Map](sor-user-journey).
 *   I need to estimate the volume of staff the plant will need to work the change (based on my experience and local knowledge)
 *   I need to know current and realistic throughput, line speed and inspection point information about the site, so that the SOR reflects what will actually be worked
 *   I need to indicate in the SOR which roles will be performing which chargeable and non chargeable tasks per day so that the FBO is charged correctly
-### Dissemination
+### Handoff
 *   I need to distribute the SOR agreement to all relevant parties, so that there is a shared understanding of its impact
 *   I need to give my staff, the FBO and Service Delivery Partner visibility of new working hours and patterns
 *   I need to give the SDP visibility of activity breakdowns in hours so that they can allocate appropriately skilled workers where they are required
