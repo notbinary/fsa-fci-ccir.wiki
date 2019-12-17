@@ -8,7 +8,6 @@
   * [Language](Language)
   * [Version control](Version-Control)
   * [Temporary and permanent SORs](Temporary-And-Permanent-SORs)
-  * Encouraging accurate SOR use
   * [Activity and hours consolidation](Activity-Hours-Consolidation)
   * [Reducing FBO querying through charging feedback](Charges-Feedback)
   * [Digital auditing](Digital-Auditing)
