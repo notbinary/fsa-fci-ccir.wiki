@@ -1,13 +1,9 @@
-##
 
+## Rota Pain Points
 
-### Rota Pain Points In Summary:
-
-
-
-*   Rota’s are heavily manual (excel), and multiple formats proliferate.
+*   Rotas are heavily manual (excel), and multiple formats proliferate.
     *   Each ITL has preferred ways of completing, versioning, & broadcasting.
-*   They are used to communicate a very wide range of information simultaneously to multiple audiences. (They suffer from bloat of information and the core purpose is obscured.)
+*   They are used to communicate a very wide range of information simultaneously to multiple audiences. Rotas suffer from bloat of information and the core purpose is obscured.
     *   Daily tasks, movement between plants etc.
     *   It’s a tall order for ITL not to miss something.
     *   Team relied on to distribute as ITL is remote
@@ -21,29 +17,23 @@
 *   No authoritative version of the week as worked stored.
 
 
-### Rota Opportunities in Summary:
+## Rota Opportunities
 
 
-#### Technology:
-
-
+### Technology
 
 *   Single source of truth - a live web based rota with version & status.
 *   Automatic update leave, trainings, secondment etc.
 *   Distribution & change notification system
 
-#### Process:
+### Process
 
-
-
-*   Early visibility & shared planning (Transparency & openness)
+*   Early visibility & shared planning (transparency & openness)
 *   Earlier cut offs, clear ‘no change’ periods.
 *   Clear bi-directional partnership relationship with SDP
 
 
-#### People:
+### People
 
-
-
-*   Consideration and voice for all stakeholders, inc. Frontline staff, SDP, Reporting users etc.
+*   Consideration and voice for all stakeholders, including frontline staff, SDP, reporting users etc.
 *   Behaviour change - leave request cut offs, right tool right job.
