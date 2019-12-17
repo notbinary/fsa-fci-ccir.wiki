@@ -46,7 +46,8 @@ Office based support to ARM. Primary rota recipient and collaborator, dealing wi
 ![](C:/Users/Jagusti/Downloads/- notbinary/fsa-inspections.wiki/uploads/user-persona-sdp-admin-caroline.jpg)
 
 
-## **SOR User Needs - ITL Personas (Graham & Nathan)**
+## **SOR User Needs**
+### ITL Personas - Graham & Nathan
 
 See Needs in context of the [SOR User Journey Map](sor-user-journey).
 ### Preparation
