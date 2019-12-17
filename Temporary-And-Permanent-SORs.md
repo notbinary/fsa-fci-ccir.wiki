@@ -1,5 +1,4 @@
-![](uploads/user-journeys/flow/v1-0/Version%201%20-%20Page%202%20-%20Section%203%20-%20Version%20control.jpeg)
-
+![](uploads/user-journeys/flow/v1-1/Version%201%20-%20Page%202%20-%20Section%203%20-%20Version%20control.jpeg)
 
 ![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%201%20-%20FBO%20and%20SOR%20information.jpeg)
 
