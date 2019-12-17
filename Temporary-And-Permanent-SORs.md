@@ -1,6 +1,6 @@
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%201%20-%20FBO%20and%20SOR%20information.jpeg)
-
 There will always be a main SOR. This is the permanent, day-to-day statement of resources and should be reviewed every 6 months to a year. Throughout this time there may be periods where the FBO wishing to increase their production output, for example during religious holidays. In this case we are proposing the option to create a new but temporary SOR to cover a set period. When creating the SOR the user will have the option to set it as a temporary change, and set the review date to be a point in the future.
+
+![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%201%20-%20FBO%20and%20SOR%20information.jpeg)
 
 Once this time approaches the SOR will be switched over to the new SOR. 
 When the end date gets closer the user will be notified that they need to review the SOR with the FBO and decide if they want to keep using it, change it, or revert to the main SOR.
