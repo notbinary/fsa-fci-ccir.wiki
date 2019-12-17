@@ -24,6 +24,8 @@ Statistics that are not currently generated:
 
 This has an impact on effective recruitment, skills development, operational planning and forecasting, business continuity, and succession planning.
 
+Without this level of basic data, identifying the true cost of resourcing meat plant inspections and is difficult, and modelling alternatives is all but impossible.
+
 ***
 ### Volumes and metrics - Rotas
 Given the way rotas are managed and maintained (without a centralised system; a fully manual process; and large variation caused by local and individual ways of working) it is extremely difficult put together statistical data about rotas.
