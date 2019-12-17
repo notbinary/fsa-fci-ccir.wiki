@@ -60,5 +60,6 @@
 - [Prototyping](prototyping)
 - [Data API sketches](reference-data-apis)
 - [Glossary](glossary)
+- [Outputs](outputs)
 
 
