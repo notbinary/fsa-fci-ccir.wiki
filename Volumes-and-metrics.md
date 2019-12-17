@@ -10,7 +10,7 @@ Baseline stats (sample stats November/December 2019)
 
 Activity        | Data           | Statistic  | 
 | :--------- |:-------------------|:------------------------:|
-| Number of Statements of Resources| 1x SOR per approved plant | 
+| Number of Statements of Resources| 1x SOR per approved plant | approx 900
 | Number of in-date SORs| Reviewed within 0-6 months  | 77.14%
 | Number of in-date SORs| Reviewed within 6-12 months | 18.93%
 | Number of out-of-date SORs| Reviewed more than 12 months ago | 3.93%
