@@ -11,4 +11,4 @@ The resourcing tools in focus are [Statements of Resource](https://github.com/no
 
 ***
 
-This documentation is supplemented by weekly [show and tell](show-and-tells) videos and summary [project notes](https://github.com/notbinary/fsa-weeknotes/wiki#meat-plant-inspections).
+This documentation is supplemented by weekly [show and tell](show-and-tells) videos, summary [project notes](https://github.com/notbinary/fsa-weeknotes/wiki#meat-plant-inspections) and [full project documentation](https://drive.google.com/drive/folders/1-B1PdZ9Cw1uRerBDSZm4IQqmFb6PiPby).
