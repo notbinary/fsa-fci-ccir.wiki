@@ -6,7 +6,7 @@ A number of reports are produced by different teams in Change and Business Imple
 ***
 ### Volumes & metrics - Statement of Resources
 
-Baseline stats (November/December 2019)
+Baseline stats (sample stats November/December 2019)
 
 Activity        | Data           | Statistic  | 
 | :--------- |:-------------------|:------------------------:|
