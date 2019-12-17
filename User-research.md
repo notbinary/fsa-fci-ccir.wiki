@@ -1,15 +1,27 @@
-* Background description of the methodology and interviewing statistics goes here
 * Links to supplementary documents, assets and notes go here
 
-##Research Methodology
-At the project outset the team scoped the tools in focus and identified the User Segments of interest for this Discovery. These can be seen summarised here INSERT LINK TO SEGMENTS MAP
+## Research Methods
 
-Key Users groups of Inspection Team Leaders and Area Managers were identified for interview.
+At the project outset, with the help of subjects matter experts from the FSA Operational Change Team, we scoped the tools in focus - the SOR and Rota - to identify the primary users, as well as those who are additional users of the systems or their outputs in the context of the wider meat inspection service.
 
-We conducted 13 depth 1 on1 remotes interviews:
-* 
+These can be seen [summarised here](https://github.com/notbinary/fsa-inspections/wiki/users-and-stakeholders#user-segments) 
 
+*  SOR and Rota Creators were prioritised for research
+*  Rota Collaborators were also consulted
 
+We conducted a total of 13 depth 1 on 1 remote interviews.  
+
+Conducting 10 with Rota and SOR creators;
+* 6 with Inspection Team Leaders
+* 4 with Area Managers
+
+Supplementing with;
+* 3 Service Delivery Partner (Area Resourcing Manager) interviews 
+* 1 Service Delivery Partner Head Office 
+
+### Method
+
+This method was depth 1 on 1 remote interviews.
 
 ## About Personas
 
