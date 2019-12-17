@@ -9,7 +9,6 @@ The [User Needs](sor-user-needs), [User Journey](sor-user-journey) and [Pains & 
 
 The Prototypes page provides the step-by-step detail of completing an SOR (and ideas for improving the interface and flow).
 
-
 ***
 
 ### Meat Plant Inspection - SOR process flow
