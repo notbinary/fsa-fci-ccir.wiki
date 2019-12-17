@@ -1,9 +1,7 @@
-[INSERT GRAPHIC]
-2019 12 13 fsa_meat_plant_inspection_service_resourcing_timeline
-***
-
+![](uploads/20191213_inspections_resourcing_timeline.PNG)
 
 ## Understand the service timeline
+
 The service timeline gives a high-level view of the end-to-end process of resourcing meat plant inspections. It presents the lifecycle of resourcing with a service design lens. This breaks the process into a series of stages, from creating a service that enables business objectives, through operating the service effectively, with continuous improvement to complete activities efficiently.
 
 The timeline outlines some typical tasks and activities related to getting the right people to the right plant at the right time. The timeline extends from the initial plant assessment through to maintaining an efficient and sustainable inspection service.
