@@ -50,8 +50,7 @@ Office based support to ARM. Primary rota recipient and collaborator, dealing wi
 ### ITL Personas - Graham & Nathan
 
 See Needs in context of the [SOR User Journey Map](sor-user-journey).
-### Preparation
-
+#### Preparation
 *   I need to monitor the current SOR for fit to the FBO's needs over time so that labour is being used efficiently
 *   I need to balance providing a timely staffing service to the FBO and being flexible to market needs, with the FSA and SDP’s resourcing capabilities and constraints
 *   I need to decide whether a change to the SOR is required or not based on the impact of a change on inspection work
@@ -59,14 +58,14 @@ See Needs in context of the [SOR User Journey Map](sor-user-journey).
 *   I need to understand the cost implications of different ratios of employed/contract staff working different shift patterns (impact on overtime rates, unsocial hours etc)
 *   I need to canvas opinion from the FBO, my team and the SDP on proposed SOR changes 
 *   I need to conduct scoping and preparation work offline, often from rural locations with poor connectivity
-### Data Input
+#### Data Entry
 *   I need to reuse large amounts of information when only small changes are being requested, without onerous rework
 *   I need to record the particulars of the discussed and agreed new model so that it is documented for both parties and any future query can be traced
 *   I need to record local staff contract specifics such as overtime rates and shift allowances that  will have a bearing on what the FBO is charged
 *   I need to estimate the volume of staff the plant will need to work the change (based on my experience and local knowledge)
 *   I need to know current and realistic throughput, line speed and inspection point information about the site, so that the SOR reflects what will actually be worked
 *   I need to indicate in the SOR which roles will be performing which chargeable and non chargeable tasks per day so that the FBO is charged correctly
-### Handoff
+#### Handoff
 *   I need to distribute the SOR agreement to all relevant parties, so that there is a shared understanding of its impact
 *   I need to give my staff, the FBO and Service Delivery Partner visibility of new working hours and patterns
 *   I need to give the SDP visibility of activity breakdowns in hours so that they can allocate appropriately skilled workers where they are required
