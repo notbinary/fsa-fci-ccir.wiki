@@ -34,6 +34,7 @@ Baseline stats
 
 Activity        | Data           | Statistic  | 
 | :--------- |:-------------------|:------------------------:|
+| Number of inspection staff to be available per week| MHI, CMHI and OV  | 900+
 | Typical number of FSA-produced inspector rotas per week| 1x rota per ITL | 33
 | Typical number of SDP-produced inspector rotas per week| 1x rota per ITL  | 33
 | Typical number of SDP-produced official vet rotas per week| 1x rota per ITL  | 33
