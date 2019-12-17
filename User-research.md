@@ -7,7 +7,7 @@
 Personas are behavioural archetypes that illustrate fictional individuals from key user segments. They are evidence driven, combining insights from across all research participants within a segment and are not a representation of any one individual.
 
 Design Personas capture;
-* Personal profile, role, behaviours.
+* Personal profile, role, attitudes and behaviours.
 * Tools, skills and context of use.
 * Tasks, motivations and goals.
 * Key pain points and barriers with the task, tool or service
