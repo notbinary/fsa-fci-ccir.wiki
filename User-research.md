@@ -2,7 +2,8 @@
 
 ## Research Methods
 
-At the project outset, with the help of subjects matter experts from the FSA Operational Change Team, we scoped the tools in focus - the SOR and Rota - to identify the primary users, as well as those who are additional users of the systems or their outputs in the context of the wider meat inspection service.
+At the project outset, with the help of subject matter experts from the FSA Operational Change Team, we identified the key primary users of SOR and Rotas tools. We also identified a long-list of additional users who can be classed as either collaborators in their use of the tools or consumers of their outputs.
+
 
 These can be seen [summarised here](https://github.com/notbinary/fsa-inspections/wiki/users-and-stakeholders#user-segments) 
 
