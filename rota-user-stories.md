@@ -8,5 +8,6 @@ The user stories have been organised by job role and the "as is" process which i
 
 ## Meat Plant Inspection rota user stories
 
-ATTACH EXCEL DOC IF POSSIBLE.
-INSERT LINK TO GOOGLE DRIVE. 
+The rota user stories are available in Google Sheets format:
+
+https://drive.google.com/open?id=1oPlvZwu8VmXCd0WJ_7T3FdpkSt4GW6smfWXetbwD7SU 
