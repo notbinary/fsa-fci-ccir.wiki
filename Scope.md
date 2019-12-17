@@ -1,6 +1,6 @@
 ## Opportunity
 
-There is an operational link between [Statements of Resource](sor-context) (SOR), [rotas](rota-context) and timesheeting. 
+There is an operational link between [Statements of Resource](sor-context) (SOR), [rotas](rota-context) and [timesheeting](http://fsa-timesheeting.herokuapp.com/). 
 
 SOR and rotas could drive more efficient and accurate timesheeting through
 * re-use of data 
