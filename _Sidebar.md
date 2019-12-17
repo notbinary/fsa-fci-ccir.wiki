@@ -11,7 +11,7 @@
 
 **Discovery**
 
-- [Scope](context,-goals-and-scope)
+- [Scope](scope)
 - [Findings](themes)
 - [Recommendations](recommendations)
 - [Learnings and Actions](learnings-and-actions)
