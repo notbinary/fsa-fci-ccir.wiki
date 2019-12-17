@@ -6,5 +6,5 @@ We have several ideas to remove this pain point:
 
 There will always be a Main version of the SOR. This will be available to switch back to from temporary SORs.
 
-![](uploads/prototypes/User-Journeys/Flow/Version%201%20-%20Initial%20flow%20plus%20disucussion%20points/Version%201%20-%20Page%202%20-%20Section%203%20-%20Version%20control.jpeg)
+![](uploads/prototypes/user-journeys/flow/v1-0/Version%201%20-%20Page%202%20-%20Section%203%20-%20Version%20control.jpeg)
 
