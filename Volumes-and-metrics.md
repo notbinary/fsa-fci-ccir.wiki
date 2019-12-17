@@ -61,6 +61,9 @@ These findings, along with the user research conducted during this discovery, sh
 
 There is also a widespread sense that emergency leave requests are being misused to cover a range of activities, some of which such as training and personal reviews could be arranged ahead of time. These requests have the biggest impact on the ability to support flexible working and back-filling for sickness etc.
 
+It should be noted that although there is a baseline number of 33 rotas per week, these typically change twice before being implemented. The way that rotas are transferred between stakeholders via email means that for every change the number of rota documents in existence is multiplied by the number of changes multiplied by the number of email recipients.
+Our user research found cases of rotas being changed up to eight times within a week.
+
 ***
 ### Staff utilisation (October 2019)
 The following figures show contract staff utilisation, and were provided by Eville & Jones.
