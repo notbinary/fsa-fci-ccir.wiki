@@ -1,6 +1,15 @@
 * Background description of the methodology and interviewing statistics goes here
 * Links to supplementary documents, assets and notes go here
 
+##Research Methodology
+At the project outset the team scoped the tools in focus and identified the User Segments of interest for this Discovery. These can be seen summarised here INSERT LINK TO SEGMENTS MAP
+
+Key Users groups of Inspection Team Leaders and Area Managers were identified for interview.
+
+We conducted 13 depth 1 on1 remotes interviews:
+* 
+
+
 
 ## About Personas
 
