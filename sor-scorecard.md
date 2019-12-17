@@ -7,6 +7,7 @@ The scorecard has been organised by job role and the "as is" process which is cu
 ***
 
 ## SOR scorecard
+The scorecard is available as a Google Doc and PDF.
 
-ATTACH PDF IF POSSIBLE.
-INSERT LINK TO GOOGLE DRIVE. 
+For the Google Doc, go to: https://drive.google.com/open?id=1Z_6NGk4I8DxHidISsgWNXH7ffXHZSQGippGA5W7U5GQ
+
