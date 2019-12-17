@@ -6,5 +6,5 @@ The following map illustrates the journey of editing a Rota, from the perspectiv
 
 [Download a full-size version of this map](https://drive.google.com/open?id=1PiD1Mr8Pa5qMKxYLHZ_qBVAs_EQkgPpQ) (pdf)
 
-![](uploads/sor-user-journey-map.jpg)
+[![SOR user journey diagram](uploads/sor-user-journey-map.jpg)](uploads/sor-user-journey-map.jpg)
 
