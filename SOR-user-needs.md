@@ -55,8 +55,8 @@ See Needs in context of the [SOR User Journey Map](sor-user-journey).
 *   I need to decide whether a change to the SOR is required or not based on the impact of a change on inspection work
 *   I need to understand what availability and flexibility my team and the SDP contract team have in order to meet FBO change requests
 *   I need to understand the cost implications of different ratios of employed/contract staff working different shift patterns (impact on overtime rates, unsocial hours etc)
-*   I need to gain agreement to proposed changes from the FBO, my team and the SDP
-*   I need to access a stable system often from rural locations on poor networks
+*   I need to canvas opinion from the FBO, my team and the SDP on proposed SOR changes 
+*   I need to conduct scoping and preparation work offline, often from rural locations with poor connectivity
 *   I need to reuse large amounts of information when only small changes are being requested, without onerous rework
 *   I need to record the particulars of the discussed and agreed new model so that it is documented for both parties and any future query can be traced
 *   I need to record local staff contract specifics such as overtime rates and shift allowances that  will have a bearing on what the FBO is charged
@@ -65,6 +65,6 @@ See Needs in context of the [SOR User Journey Map](sor-user-journey).
 *   I need to indicate in the SOR which roles will be performing which chargeable and non chargeable tasks per day so that the FBO is charged correctly
 *   I need to distribute the SOR agreement to all relevant parties, so that there is a shared understanding of its impact
 *   I need to give my staff, the FBO and Service Delivery Partner visibility of new working hours and patterns
-*   I need to give the SDP visibility of activity breakdowns in hours so that their staff can complete timesheets correctly
+*   I need to give the SDP visibility of activity breakdowns in hours so that they can allocate appropriately skilled workers where they are required
 
 
