@@ -30,9 +30,9 @@ Baseline stats
 
 Activity        | Data           | Statistic  | 
 | :--------- |:-------------------|:------------------------:|
-| Typical number of FSA-produced inspector rotas per week| 1x rota per ITL | 36
-| Typical number of SDP-produced inspector rotas per week|   | 
-| Typical number of SDP-produced official vet rotas per week|   |
+| Typical number of FSA-produced inspector rotas per week| 1x rota per ITL | 33
+| Typical number of SDP-produced inspector rotas per week| 1x rota per ITL  | 33
+| Typical number of SDP-produced official vet rotas per week| 1x rota per ITL  | 33
 
 The following analysis is based on a survey of 31 ITLs carried out in September 2019 by the SLA Team to gather information on managing changes to rotas:
 
