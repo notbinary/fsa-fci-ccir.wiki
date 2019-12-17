@@ -46,7 +46,7 @@ A successful outcome of improved resourcing include:
 ## Components of meat plant inspection resourcing
 There are two key components that underpin resourcing for meat plant inspections:
 * Statements of Resource - used to outline proposed workloads and anticipated volumes.
-* Rotas - used to allocate people to plants and tasks.
+* Rotas - used to allocate people to plants and tasks to fulfill the obligation to inspect meat plant operations.
 
 The information in SORs and rotas inform the the work that gets done in each plant, which is then recorded by inspection and veterinary staff in timesheets. 
 
