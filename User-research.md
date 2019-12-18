@@ -12,13 +12,13 @@ These can be seen [summarised here](https://github.com/notbinary/fsa-inspections
 
 We conducted a total of 13 depth 1 on 1 remote interviews.  
 
-Conducting 10 with Rota and SOR creators;
+10 with Rota and SOR creators;
 * 6 with Inspection Team Leaders
 * 4 with Area Managers
 
-Supplementing with;
+4 with Rota collaborators and SOR consumers;
 * 3 Service Delivery Partner (Area Resourcing Manager) interviews 
-* 1 Service Delivery Partner Head Office 
+* 1 Service Delivery Partner Head Office Administrator interview
 
 ### Method
 
