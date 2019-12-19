@@ -1,5 +1,5 @@
 
-The technology recommendations for SOR and Rotas build on the recommendations for Timesheeting: an incremental, systemic technology transformation from a single system (SIR) with additional stand-alone applications and tools (SOR, Rotas) to a set of focused single-responsibility service components able to collaborate in delivering an integrated Inspection Resourcing service.
+The technology recommendations for SOR and Rotas build on the recommendations for Timesheeting: an _incremental, systemic technology transformation_ from a single system (SIR) with additional stand-alone applications and tools (SOR, Rotas) to a set of focused single-responsibility service components able to collaborate in delivering an integrated Inspection Resourcing service.
 
 Two orienting design principles are indicated by research to date (including Timesheeting): 
 
