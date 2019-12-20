@@ -37,3 +37,10 @@
 
 *   Consideration and voice for all stakeholders, including frontline staff, SDP, reporting users etc.
 *   Behaviour change - leave request cut offs, right tool right job.
+
+## Full Pain Points & Opportunity Landscape
+
+Items below are drawn from the [Rota user journey map](rota-user-journey).
+
+
+### SOR Pain Points
