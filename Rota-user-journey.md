@@ -7,5 +7,3 @@ The following map illustrates the journey of editing a Rota, from the perspectiv
 [Download a full-size version of this map](replace-with-URL-to-pdf-in-drive) (pdf)
 
 [![Rota user journey diagram](uploads/rota-user-journey-map.jpg)](uploads/rota-user-journey-map.jpg)
-
-![Uploaded file](uploads/rota-user-journey-map.jpg)
