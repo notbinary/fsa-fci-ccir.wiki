@@ -14,7 +14,10 @@ To learn more about Persona’s and their role in user centred design read about
 
 [![Personas overview](uploads/personas-overview.png)](uploads/personas-overview.png)
 
-Core persona details follow. Additionally, Inspection Team Leaders and Area Resource Managers are discussed in [further detail here](personas).
+Core persona details follow below.  
+[Download a full-size version of all personas](https://drive.google.com/a/notbinary.co.uk/file/d/19HdVPE_6yfBY7MSDTY56HvDqgjyF0cDW/view?usp=sharing) (pdf)
+
+Additionally, Inspection Team Leaders and Area Resource Managers are discussed in [further detail here](personas).
 
 ### Graham - Experienced Inspection Team Leader
 
