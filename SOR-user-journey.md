@@ -1,4 +1,4 @@
-The following map illustrates the journey of editing a Rota, from the perspective of [experienced ITL persona Graham](sor-user-needs). 
+The following map illustrates the journey of editing a Statement of Resource, from the perspective of [experienced ITL persona Graham](sor-user-needs). 
 
 - Pink indicates [pain points](sor-pains-and-opportunities#SOR-Pain-Points)
 - Blue indicates [opportunities](sor-pains-and-opportunities#SOR-Opportunities) 
