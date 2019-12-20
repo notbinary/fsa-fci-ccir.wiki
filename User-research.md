@@ -1,4 +1,3 @@
-* Links to supplementary documents, assets and notes go here
 
 ## Research Methods
 
@@ -22,7 +21,9 @@ We conducted a total of 14 depth 1 on 1 remote interviews.
 
 ### Method
 
-This method was depth 1 on 1 remote interviews.
+The method was depth 1 on 1 remote interviews.
+
+The original research plan for week 1-3 discovery interviews can be viewed here [LINK]
 
 ## About Personas
 
@@ -34,7 +35,7 @@ Design Personas capture;
 * Tasks, motivations and goals.
 * Key pain points and barriers with the task, tool or service
 
-Personas are intended as a design tool and reference point, to support and inform a user centric approach to solving key service challenges. By keeping the attributes of different audience groups visible and front of mind, the design and service team can ensure they remain focussed on end user realities and goals. They inform and support reflective critique of work in progress (designs or builds).
+Personas are intended as a design tool and reference point, to support and inform a user centric approach to solving key service challenges. By keeping the attributes of different audience groups visible and front of mind, the design and service team can ensure they remain focused on end user realities and goals. They inform and support reflective critique of work in progress (designs or builds).
 
 They should evolve as the project progresses and more is learned about each one and further sub-persona’s may emerge.
 
