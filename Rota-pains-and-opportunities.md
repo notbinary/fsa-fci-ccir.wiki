@@ -43,15 +43,6 @@
 Detailed items below are drawn from the [Rota user journey map](rota-user-journey).
 
 
-### Rota Pain Points
-
-### Rota Opportunities
-
-## Full Pain Points & Opportunity Landscape:
-
-(from the rota user journey map)
-
-
 ### Rota Pain Points:
 
 
