@@ -60,7 +60,6 @@ See Needs in context of the [Rota User Journey Map](rota-user-journey).
 *   I need to maintain a medium term future view of staffing levels, with known absence personnel changes recorded
 *   I need to coordinate with the SDP on mid-term planning to ensure sufficient inspection staff coverage during recurring busy periods
 *   I need to maintain a rota template that reflects current FBO working patterns and current MHI staff names and contracts
-*   I need to share or handover my rota plans to other ITLs or AM's in my absence
 #### Data input
 *   I need to allocate a sufficient total number of inspection staff to each food business so that they can operate within regulation
 *   I need to allocate my staff in a manner that is financially efficient for the FSA and the FBO
@@ -74,6 +73,7 @@ See Needs in context of the [Rota User Journey Map](rota-user-journey).
 *   I need a quick, efficient and accurate way of communicating and collaborating  with the service delivery partner
 *   I need to be able to efficiently remedy a short notice change as soon as possible without communication overlap
 *   I need to be able to clearly track a large volume of changes in a short space of time without error or confusion
+*   I need to share or handover my rota plans to other ITLs or AM's in my absence
 #### Distribution
 *   I need to contact and distribute information to a wide set of people which can vary week by week
 *   I need to reliably reach staff who have varying levels of technical literacy / access
