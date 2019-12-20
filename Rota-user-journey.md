@@ -4,8 +4,6 @@ The following map illustrates the journey of editing a Rota, from the perspectiv
 - Blue indicates [opportunities](rota-pains-and-opportunities#rota-Opportunities) 
 - Green indicates core [users needs](Rota-user-needs#rota-user-needs)
 
-[Download a full-size version of this map](replace-with-URL-to-pdf-in-drive) (pdf)
-
-[![Rota user journey diagram](uploads/rota-user-journey-map.jpg)](uploads/rota-user-journey-map.jpg)
+[Download a full-size version of this map](https://drive.google.com/a/notbinary.co.uk/file/d/1pJkoULYWe5bRxT3wx-wFumnsbYO-D5d3/view?usp=sharing) (pdf)
 
 ![Uploaded file](uploads/rota-user-journey-map2.jpg)
