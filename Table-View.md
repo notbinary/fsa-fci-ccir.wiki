@@ -5,24 +5,21 @@ We are proposing that there is one table to contain all weekly data of number of
 
 The feedback was generally positive to move forward with this approach. There is certainly work to do during the alpha stage in order to get this correct, however users were onboard with the concept. The recommendation also includes that this table should be as close to an "web based Excel" as can be achieved to ensure speed when moving around it and user familiarity.
 
+[![Single species, single shift, single production line](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20shift%20and%20line.png)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20shift%20and%20line.png)
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20shift%20and%20line.png)
 _Single species, single shift, single production line_
 
-
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20multi%20shift%20single%20lines.png)
+[![Single species, multi-shift, single production line](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20multi%20shift%20single%20lines.png)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20multi%20shift%20single%20lines.png)
 _Single species, multi-shift, single production line_
 
-
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20single%20shift%20multi%20lines.png)
+[![Single species, single shift, multi-production line](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20single%20shift%20multi%20lines.png)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20single%20shift%20multi%20lines.png)
 _Single species, single shift, multi-production line_
 
-
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multispecies%20single%20shift%20and%20line.png)
+[![Multi-species, single shift, single production line](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multispecies%20single%20shift%20and%20line.png)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multispecies%20single%20shift%20and%20line.png)
 _Multi-species, single shift, single production line_
 
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multi%20species%20multi%20shift%20single%20line.png)
+[![Multi-species, multi-shift, multi production line](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multi%20species%20multi%20shift%20single%20line.png)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multi%20species%20multi%20shift%20single%20line.png)
 _Multi-species, multi-shift, multi production line_
 
 The images above contain prototypes built with Excel. This is to illustrate the layout - a wireframe - rather than a suggested design. Points of consideration are large cells for ease of use, tabbed navigation, and autofill cells.

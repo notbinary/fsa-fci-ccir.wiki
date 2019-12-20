@@ -54,7 +54,7 @@ For this walkthrough, the user wants to create a new SOR based on the Christmas 
 
 #### Page 1
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%201%20-%20FBO%20and%20SOR%20information.jpeg)
+[![FBO and SOR information](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%201%20-%20FBO%20and%20SOR%20information.jpeg)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%201%20-%20FBO%20and%20SOR%20information.jpeg)
 
 * The new SOR is given an ID by the system.
 * The user enters a unique name for reference purposes, in this case XMAS TEMP 2019.
@@ -70,7 +70,7 @@ Having the review date may encourage ITLs to update SORs more regularly. Once th
 
 #### Page 2
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%202%20-%20Plant%20operating%20details.jpeg)
+[![Plant operating details](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%202%20-%20Plant%20operating%20details.jpeg)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%202%20-%20Plant%20operating%20details.jpeg)
 
 - This page contains the plant operating details. We are asking for quite high level information at this point.
   The first questions are asked to set up if the user needs to set different times for each day or if each day is fairly regular in operation. For all the inputs that occur for everyday of operation, the table at the bottom of the page will be automatically filled in. **All inputs will always be editable by the user.**
@@ -93,13 +93,13 @@ It should be noted that as information about the plants is built up, this inform
 The user selects the species to be processed. They can add multiple if needed. In the future this information can come from a database.
 
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%203_1%20-%20Single%20Species%20Cattle.jpeg)
+[![Single species inspection points](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%203_1%20-%20Single%20Species%20Cattle.jpeg)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%203_1%20-%20Single%20Species%20Cattle.jpeg)
 
 * The user enters the number of inspection points for each species and the number of rotation staff needed. This information will allow FSA to build up a detailed plant level view of resources needed on a national scale.
 #### Page 2B - Species processed
 Example of entering another species for the plant.
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%203_2%20-%20Species%20Pigs.jpeg)
+[![Multi-species inspections points](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%203_2%20-%20Species%20Pigs.jpeg)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%203_2%20-%20Species%20Pigs.jpeg)
 
 ### Table views for daily workload.
 A table view of weekly resource patterns is then generated from the information entered (species, shifts, production lines and inspection points). The system can use business logic to calculate how many inspectors and vets are required based on the species, lines in use at once and inspection points.
@@ -111,30 +111,31 @@ The feedback suggested that users could struggle with this concept and so a clea
 
 There will be one table for multiple species.
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20shift%20and%20line.png)
+[![Single species, single shift, single production line](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20shift%20and%20line.png)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20shift%20and%20line.png)
+
 _Single species, single shift, single production line_
 
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20multi%20shift%20single%20lines.png)
+[![Single species multi-shift, single production line](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20multi%20shift%20single%20lines.png)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20multi%20shift%20single%20lines.png)
 _Single species, multi-shift, single production line_
 
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20single%20shift%20multi%20lines.png)
+[![Single species, single shift, multi-production line](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20single%20shift%20multi%20lines.png)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Single%20species%20single%20shift%20multi%20lines.png)
 _Single species, single shift, multi-production line_
 
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multispecies%20single%20shift%20and%20line.png)
+[![Multi-species, single shift, single production line](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multispecies%20single%20shift%20and%20line.png)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multispecies%20single%20shift%20and%20line.png)
 _Multi-species, single shift, single production line_
 
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multi%20species%20multi%20shift%20single%20line.png)
+[![Multi-species, multi-shift, multi production line](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multi%20species%20multi%20shift%20single%20line.png)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Multi%20species%20multi%20shift%20single%20line.png)
 _Multi-species, multi-shift, multi production line_
 
 ### Section 3 - Activity hours
 #### Page 5_1
 Activities will be shown per species and broken down into role below the species.
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205%20-%20Activity%20hours.jpeg)
+[![Activity hours](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205%20-%20Activity%20hours.jpeg)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205%20-%20Activity%20hours.jpeg)
 
 The system can use business logic to present the activities that each role will need to carry out daily. The system can know this as inspectors will need to do certain jobs for instance. 
 
@@ -144,25 +145,25 @@ We recommend that a graphical interface is used to alleviate this. As the users 
 
 #### Page 5_2
 For any activities that are ad-hoc per month or week they can be stated along with estimated hours.
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205_2%20-%20Monthly%20activities.jpeg)
+[![Monthly activities](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205_2%20-%20Monthly%20activities.jpeg)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205_2%20-%20Monthly%20activities.jpeg)
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205_2%20-%20Pig%20activity%20hours.jpeg)
+[![Species activity hours](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205_2%20-%20Pig%20activity%20hours.jpeg)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205_2%20-%20Pig%20activity%20hours.jpeg)
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205_3%20-%20Pig%20activity%20hours.jpeg)
+[![Species activity hours](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205_3%20-%20Pig%20activity%20hours.jpeg)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%205_3%20-%20Pig%20activity%20hours.jpeg)
 
 
 ### Section 4 - Sign-off and distribution
 #### Page 6
 Based on the information entered, the system will then flag to the FBO/ITL any potential extra charges that the SOR may create along with solutions on how to fix these problems, eg, unsociable hours based on shift production start and end times between X and Y hours.
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%206%20-%20Charges.jpeg)
+[![Possible charges](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%206%20-%20Charges.jpeg)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%206%20-%20Charges.jpeg)
 
 If no extra charges are likely this step will be skipped.
 
 #### Page 7
 The FSA user filling out the SOR will enter their SP number; populating their name and role. And enter the sign off date.
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%207%20-%20Sign%20off%20and%20distribute.jpeg)
+[![Sign and distribute](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%207%20-%20Sign%20off%20and%20distribute.jpeg)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%207%20-%20Sign%20off%20and%20distribute.jpeg)
 
 User research informed us that most users did not keep digital records of signed off SORs and so we have added functionality to scan/take a photo and upload the image to a central database - this will create an audit trail.
 

@@ -11,4 +11,4 @@ The [User Needs](rota-user-needs), [User Journey](rota-user-journey) and [Pains 
 
 ### Meat Plant Inspection - Rota process flow
 
-![](uploads/20191213_inspections_resourcing_rota_process_flow.jpg)
+[![Rota process flow](uploads/20191213_inspections_resourcing_rota_process_flow.jpg)](uploads/20191213_inspections_resourcing_rota_process_flow.jpg)

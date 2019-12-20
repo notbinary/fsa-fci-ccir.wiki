@@ -13,5 +13,5 @@ Much of this data is not transferred from operating databases into the PowerBI r
 
 Apart from useful contextual data not being available, headline hours is a relatively crude indicator of the accuracy of plant resourcing needs. **Comparing activity logged to actual throughput** could give be a clearer metric for the action and outcome that the report is intended to enable - which is more accurate resourcing profiles for meat plant establishments, in order to drive more efficient workforce allocation at a better cost threshold for the FBO and FSA. 
 
-![](uploads/sor-accuracy-dashboard.png)
+[![SOR Accuracy Dashboard](uploads/sor-accuracy-dashboard.png)](uploads/sor-accuracy-dashboard.png)
 

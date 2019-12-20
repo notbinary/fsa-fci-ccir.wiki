@@ -1,4 +1,4 @@
-![](uploads/20191213_inspections_resourcing_timeline.PNG)
+[![Inspections resourcing timeline](uploads/20191213_inspections_resourcing_timeline.PNG)](uploads/20191213_inspections_resourcing_timeline.PNG)
 
 ## Understand the service timeline
 

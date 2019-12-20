@@ -1,6 +1,6 @@
 ## 2-6 Dec 2019
 
-![](uploads/retro/retro-5.png)
+[![Sprint 5 Retrospective board](uploads/retro/retro-5.png)](uploads/retro/retro-5.png)
 
 ## Kudos
 

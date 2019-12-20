@@ -5,24 +5,22 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 
 
 ## Sprint 1 (4-8 Nov 2019)
-![](uploads/retro/retro-1.png)
+[![Sprint 1 Retrospective board](uploads/retro/retro-1.png)]![](uploads/retro/retro-1.png)
 
 ## Sprint 2 (11-15 Nov 2019)
-![](uploads/retro/retro-2.png)
+[![Sprint 2 Retrospective board](uploads/retro/retro-2.png)](uploads/retro/retro-2.png)
 
 ## Sprint 3 (18-22 Nov 2019)
-![](uploads/retro/retro-3.png)
+[![Sprint 3 Retrospective board](uploads/retro/retro-3.png)](uploads/retro/retro-3.png)
 
 ## Sprint 4 (25-29 Nov 2019)
-![](uploads/retro/retro-4.png)
+[![Sprint 4 Retrospective board](uploads/retro/retro-4.png)](uploads/retro/retro-4.png)
 
 ## [Sprint 5 (2-6 Dec 2019)](Sprint-5-Retrospective)
-![](uploads/retro/retro-5.png)
+[![Sprint 5 Retrospective board](uploads/retro/retro-5.png)](uploads/retro/retro-5.png)
 
 ## [Sprint 6 (9-17 Dec 2019)](Sprint-6-Retrospective)
-
-![](uploads/retro/retro-6.png)
+[![Sprint 6 Retrospective board](uploads/retro/retro-6.png)](uploads/retro/retro-6.png)
 
 ## [Full Discovery Retrospective](Discovery-Retrospective)
-
-![](uploads/retro/retro-disco.png)
+[![Full Discovery Retrospective board](uploads/retro/retro-disco.png)](uploads/retro/retro-disco.png)

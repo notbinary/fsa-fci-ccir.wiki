@@ -4,9 +4,7 @@
 
 - [Prioritised recommendations](recommendations)
 
-- Outline scope and potential MVP 
-
-- Discovery pack
+- [Discovery pack]()
 
 **Service**
 
@@ -37,7 +35,5 @@
 - Current architecture ([SOR](sor-technology-data), [Rota](rota-technology-data))
 
 - High-level data flows (internal and external ecosystems) ([SOR](sor-technology-data#data-considerations), [Rota](rota-technology-data#data-considerations))
-
-- Functional overview
 
 - Potential [common components](common-components)

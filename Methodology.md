@@ -6,7 +6,7 @@ Our method is strongly influenced by [the approach Will Myddelton wrote about](h
 
 Whilst Discovery is a team sport, goals are assigned to individual Discovery team members - it helps to give individuals responsibility for ensuring delivery. The goals are loosely divided amongst the team in line with the Discovery Blocks diagram:
 
-![](https://images.squarespace-cdn.com/content/v1/57aed7ec59cc68f15750d291/1511190880292-YZK4UJOOOO8WZ6N73XZ1/ke17ZwdGBToddI8pDm48kL-HbRspMkjJNGEAUR8yVqtZw-zPPgdn4jUwVcJE1ZvWEtT5uBSRWt4vQZAgTJucoTqqXjS3CfNDSuuf31e0tVG-pbt3Cf4Y2AweLhdKssWNWvbt_ugindZJGP6PQEZ6BD-3CTWZQ124CTRPXn-dnvM/Discovery+02b+-+block+diagram.png?format=750w)
+[![Discovery Blocks diagram](https://images.squarespace-cdn.com/content/v1/57aed7ec59cc68f15750d291/1511190880292-YZK4UJOOOO8WZ6N73XZ1/ke17ZwdGBToddI8pDm48kL-HbRspMkjJNGEAUR8yVqtZw-zPPgdn4jUwVcJE1ZvWEtT5uBSRWt4vQZAgTJucoTqqXjS3CfNDSuuf31e0tVG-pbt3Cf4Y2AweLhdKssWNWvbt_ugindZJGP6PQEZ6BD-3CTWZQ124CTRPXn-dnvM/Discovery+02b+-+block+diagram.png?format=750w)](https://images.squarespace-cdn.com/content/v1/57aed7ec59cc68f15750d291/1511190880292-YZK4UJOOOO8WZ6N73XZ1/ke17ZwdGBToddI8pDm48kL-HbRspMkjJNGEAUR8yVqtZw-zPPgdn4jUwVcJE1ZvWEtT5uBSRWt4vQZAgTJucoTqqXjS3CfNDSuuf31e0tVG-pbt3Cf4Y2AweLhdKssWNWvbt_ugindZJGP6PQEZ6BD-3CTWZQ124CTRPXn-dnvM/Discovery+02b+-+block+diagram.png?format=750w)
 
 A recent addition to our ways of working is a commitment to following the advice from this guidance published by Doteveryone about writing better final 'reports' - https://doteveryone.org.uk/wp-content/uploads/2019/07/Doteveryone-definition-of-done-.pdf.
 

@@ -7,4 +7,4 @@ Introducing sections to the SOR will help create clear delineation between the d
 By creating a plant profile the FSA can more accurately assign resources and allow new members of staff easy access to information from a centralised point.
 
 
-![](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%202%20-%20Plant%20operating%20details.jpeg)
+[![Plant operating details](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%202%20-%20Plant%20operating%20details.jpeg)](uploads/prototypes/sor/Version%202.X/Version%202.8%20-%20Final/Version%202.8%20-%20Page%202%20-%20Plant%20operating%20details.jpeg)

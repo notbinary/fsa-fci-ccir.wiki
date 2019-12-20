@@ -1,6 +1,6 @@
 ## 18 Dec 2019
 
-![](uploads/retro/retro-disco.png)
+[![Full discovery retrospective board](uploads/retro/retro-disco.png)](uploads/retro/retro-disco.png)
 
 ## Kudos
 
