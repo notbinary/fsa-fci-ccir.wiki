@@ -2,8 +2,8 @@
 Continuous improvement is a critical part of ensuring a service remains fit for purpose and making it a long-term success. Continuous improvement means having an ongoing approach to monitoring and measuring all the elements that make up a service and refining them as situations and business needs change.
 
 
-### Continuous improvement and resourcing the Meat Plant Inspection service
-**The situation today:**
+## Continuous improvement and resourcing the Meat Plant Inspection service
+### The situation today
 * Continuous Improvement within Finance, and the Change & Business Implementation (CBI), and the Service Level Agreement (SLA) teams have separately looked at ways to monitor and measure efficiency in resourcing and managing meat plant inspections. 
 * Finance and CBI have conducted some initial investigation into how better business planning could be carried out, but this work is on hold pending the outcome of this discovery project. User research with ITLs had not been included in the work to date.
 * This initial work found that while operational resilience was good at the short-term (4-6 week) cluster level, the longer term (12-15 month) resilience planning was poor. This resulted in day-to-day firefighting to backfill resource demands and put pressure on the systems available for workforce planning. These findings are backed up by the output of this discovery. 
@@ -20,7 +20,7 @@ The principle challenge has been collating the required data that either is not 
 
 Basic statistics, such as the total number of inspection points across the country, either cannot be calculated from the data currently collected or can only be deduced by manually auditing SORs and rotas. There is no consistent audit trail for SORs or rotas that can be relied upon to show how often information is changed and why. It is incredibly difficult to create a baseline picture on which to design a monitoring approach.
 
-**Future ways of working:**
+### Future ways of working
 
 There is a consensus among stakeholders that monitoring and measurement is needed to enable ongoing continuous improvement to the service:
 * Scenario planning for service continuity in the event of incidents.
