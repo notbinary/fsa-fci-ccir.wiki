@@ -2,7 +2,7 @@ This wiki documents research and [recommendations](recommendations) for the [**F
 
 Findings are based on a [discovery](methodology) project carried out by [Notbinary](team) during [Nov-Dec 2019](timeline-and-ceremonies). 
 
-The discovery [goal](context,-goals-and-scope) is to more fully understand
+The discovery [goal](scope) is to more fully understand
 
 - the **limitations of the current resourcing tools** used to support the inspections service, and
 - their **potential** to better enable the service
