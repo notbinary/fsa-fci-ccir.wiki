@@ -23,7 +23,12 @@ We conducted a total of 14 depth 1 on 1 remote interviews.
 
 The method was depth 1 on 1 remote interviews.
 
-The original research plan for week 1-3 discovery interviews can be viewed here [LINK]
+The original [research plan for week 1-3](https://drive.google.com/open?id=1PiD1Mr8Pa5qMKxYLHZ_qBVAs_EQkgPpQ) provides further detail on session structure and content.
+
+### Interview Script
+
+The original research [discussion guide](https://docs.google.com/document/d/18xVEw0CyHjUtNL4nBjYZeFB9cqf57PX0IGwElmkvxRk/edit?usp=sharing) can be found here.
+
 
 ## About Personas
 
