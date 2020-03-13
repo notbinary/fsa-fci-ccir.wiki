@@ -1,17 +1,17 @@
+
+
 ## Understand the service blueprint
 
 Business analysts and service designers take all the things that are needed to make a service work (such as people, processes, technology) and put them in context. The service blueprint is a way of collating and summarising that information in a single page.
 
-This blueprint gives an end-to-end view of everything that should be considered to make the resourcing part of meat plant inspections work efficiently and effectively.
+This blueprint gives an end-to-end view of the components that combine within FSA Field Operations to deliver food safety inspections in the Dairy, Meat and Wine sectors. The blueprint shows the tasks, people, information and technology, and the touch points between them, that should be considered by anyone involved in designing and developing processes and tools for Field Operations. 
 
-The context for the blueprint is the broader meat plant inspection process and the need to charge for services provided to Food Business Operators and conducted on behalf of the Government.
-
-Each card on the blueprint contains a brief statement. These act as triggers for anyone involved in designing or running the service.
+The context for the blueprint is the broader FSA remit to ensure trust in the food people eat and that it is what it says it is.
 
 The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in user segments, personas, and user stories.
 
 
-[![Service blueprint diagram](uploads/20191213_inspections_resourcing_service_blueprint.jpg)](uploads/20191213_inspections_resourcing_service_blueprint.jpg)
+INSERT SERVICE BLUEPRINT DIAGRAM(S)
 
 
 ### Service lifecycle, stages, and activities
