@@ -1,31 +1,61 @@
-**UNDER DEVELOPMENT**
-
-## Understand the service blueprint
-
+Understand the service blueprint
 Business analysts and service designers take all the things that are needed to make a service work (such as people, processes, technology) and put them in context. The service blueprint is a way of collating and summarising that information in a single page.
 
-This blueprint gives an end-to-end view of the components that combine within FSA Field Operations to deliver food safety inspections in the Dairy, Meat and Wine sectors. The blueprint shows the tasks, people, information and technology, and the touch points between them, that should be considered by anyone involved in designing and developing processes and tools for Field Operations. 
+This blueprint gives an end-to-end view of everything that should be considered to make the resourcing part of meat plant inspections work efficiently and effectively.
 
-The context for the blueprint is the broader FSA remit to ensure trust in the food people eat and that it is what it says it is.
+The context for the blueprint is the broader meat plant inspection process and the need to charge for services provided to Food Business Operators and conducted on behalf of the Government.
+
+Each card on the blueprint contains a brief statement. These act as triggers for anyone involved in designing or running the service.
 
 The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in user segments, personas, and user stories.
 
+Service blueprint diagram
 
-INSERT SERVICE BLUEPRINT DIAGRAM(S)
+Service lifecycle, stages, and activities
+Each column in the blueprint represents a stage in the service lifecycle. They show the events that make up how we create SORs and manage rotas. SORs and rotas are used to answer the questions:
 
+How many inspection points are needed in a plant?
+How many inspectors and vets are needed to allow the plant to operate its proposed production hours?
+How do we organise inspection teams so that the right people turn up in the right place at the right time?
+The blueprint also includes activities that leverage the information in SORs and/or rotas, particularly where they are used as part of the charging process.
 
-### Service value chain, user journey stages, and 'jobs to be done'.
+Based on research and analysis in November and December 2019, the blueprint has been designed around the following stages and activities that make up the resourcing part of the Meat Plant Inspection service:
 
-The service value chain shows the five key operations that FSA Field Operations delivers: Approvals; Inspections; Sampling & Testing; Audits; and Enforcements. This value chain was originally captured by Deloitte in 2018 and has been retained as part of the guiding framework for this discovery.
+Manage legislation, policy and business rules
 
-The user journey stages have been identified by this discovery. They align with the service value chain, but are used to group the more practical activities carried out to deliver inspections.
+Define FSA policy and procedures
+Define resourcing requirements
 
-The blueprint shows high-level processes and the 'jobs to be done' to complete those processes. These are the tasks that go into delivering food inspections. Essentially, these are the activities Field Operations currently undertake to deliver the FSA's food safety objective.
+Assess meat plant operations
+Document inspection plan
 
-Based on research and analysis between January and March 2020, the blueprint has been designed around the following stages and activities that make up the resourcing part of the Meat Plant Inspection service:
+Create or change Statement of Resources
+Organise resources
 
-ROWS & COLUMNS
+Allocate staff to meat plant inspection
+Agree FSA/SDP staff deployment
+Manage resourcing
 
+Manage weekly resourcing
+Manage work done
 
+Review weekly timesheets
+Support SOR application
+
+Manage SOR application incidents
+Support rota application
+
+Manage rota application incidents
+Support meat plant inspection staff
+
+Provide on-the-job support
+Use meat plant inspection resourcing data
+
+Manage SOR accuracy
+Manage staff utilisation
+Manage charging/payment complaint
+Manage debt recovery
+Themes
+Each row in the blueprint represents a theme, such as the activity; success criteria; and the information and/or technology being used.
 
 This means we can cross-reference factors across the lifecycle of the service and keep the bigger picture in mind.
