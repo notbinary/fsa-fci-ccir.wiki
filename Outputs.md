@@ -10,30 +10,28 @@
 
 - [Definition](service-definition) (including vision, goals and objectives)
 
-- [Experience map](service-blueprint) (including **business process map** and key system touchpoints)
+- [Experience map](service-blueprint) (including business process map and key system touchpoints)
 
 - [Metrics](volume-metrics)
 
-- [Alignment](service-context) (FSA context)
+- [Alignment](service-context) within business context
 
-- [Constraints](service-constraints) (including [policy and legislation](service-definition))
+- [Constraints](service-constraints) (including [policy and legislation](service-definition#))
 
 **Users**
 
-- Segments ([SOR](sor-user-needs), [Rota](rota-user-needs)) - see also [Stakeholders](users-stakeholders) 
+- [Segments](User-needs#segments) - see also [Stakeholders](users-stakeholders) 
+- [Personas](User-needs#personas) 
+- [User stories](User-stories)
 
-- Personas ([SOR](sor-user-needs), [Rota](rota-user-needs))
+- [Journey map](User-journey)
 
-- User Stories ([SOR](sor-user-stories), [Rota](rota-user-stories))
-
-- Journey Map ([SOR](sor-user-journey), [Rota](rota-user-journey))
-
-- Pain points and opportunities landscape ([SOR](sor-pains-opportunities), [Rota](rota-pains-opportunities)) 
+- [Pain points and opportunities](Pain-points-and-opportunities) landscape 
 
 **Technology & Data**
 
-- Current architecture ([SOR](sor-technology-data), [Rota](rota-technology-data))
+- [Current architecture](Technology-architecture)
 
-- High-level data flows (internal and external ecosystems) ([SOR](sor-technology-data#data-considerations), [Rota](rota-technology-data#data-considerations))
+- [High-level data flows](Data-flows) (internal and external ecosystems)
 
 - Potential [common components](common-components)
