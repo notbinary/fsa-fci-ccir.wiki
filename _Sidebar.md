@@ -18,28 +18,28 @@
 - [Learnings and Actions](learnings-and-actions)
 - [Service Assessment](service-assessment)
 
-**Field Ops Inspection Service** 
+**FCI & CCIR** 
 
 * [Definition](service-definition)
 * [Context](service-context)
-* [Users and Stakeholders](users-and-stakeholders)
+* [Stakeholders](stakeholders)
 * [Service Blueprint](service-blueprint) 
 * [Timeline](service-timeline)
 * [Volumes and Metrics](volumes-and-metrics)
 * [Constraints](service-constraints)
 * [Success Criteria](service-success-criteria)
 * [Monitoring and Measurement](monitoring-and-measurement)
+* [Scorecard](scorecard)
 
-**Services Comparison**
+**Service Delivery**
 
 * [Macro Framework](macro-comparison) 
-* [User Journeys](user-journeys-comparison)
-* [Tooling](Tooling-comparison)
-  * [Dairy](dhi-process-and-task-flow)
-  * [Meat](uai-process-and-task-flow)
-  * [Wine](wine-process-and-task-flow)
-* [Information Requirements](Information-flow)
-* [Audit](audit-summary)
+* [User Segments](user-segments)
+* [User Journey](user-journey)
+* [Needs and Pain Points](user-personas)
+* [Tools and Technology](tools-and-technology)
+* [Information Flow](information-flow)
+* [User stories](user-stories)
 
 **Reference**
 
