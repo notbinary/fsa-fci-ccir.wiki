@@ -12,7 +12,7 @@ Below is an archive of the sessions.
 Sprint | Dates | Slides | Video | Weeknotes
 :---:|---|---|---|---
 1 | 23-27 Mar | - | - | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-FCI-CCIR-Discovery-11-Sprint-1) 
-2 | 30 Mar - 3 Apr | [Slides](https://docs.google.com/presentation/d/1pDIk0-AX4c63_hJbTlafK_ANy5PEhtsUl7rwMOzGW3c/edit?usp=sharing) | [Video]() | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-FCI-CCIR-Discovery-11-Sprint-2) 
+2 | 30 Mar - 3 Apr | [Slides](https://docs.google.com/presentation/d/1pDIk0-AX4c63_hJbTlafK_ANy5PEhtsUl7rwMOzGW3c/edit?usp=sharing) | [Video](https://vimeo.com/403653082) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-FCI-CCIR-Discovery-11-Sprint-2) 
 3 | 6-9 Apr | - | - | [Weeknotes]() 
 4 | 14-17 Apr | [Slides]() | [Video]() | [Weeknotes]() 
 5 | 20-24 Apr | [Slides]() | [Video]() | [Weeknotes]() 
