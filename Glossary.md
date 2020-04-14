@@ -1,8 +1,8 @@
 Term | Definition       | Notes
 ------- | --------------- | -----
-ADHB |  | 
+AHDB | | 
 AIMS | Association of Independent Meat Suppliers | An association representing independent businesses in the slaughtering and further processing sector 
-F | Ante Mortem Information |  
+AMI | Ante Mortem Information |  
 AVM | Area Veterinary Manager | [Service Delivery Partner](#sdp) staff with oversight of the [OV](#ov) workforce in a geographical area. 
 <a name="awo">AWO</a> | Animal Welfare Officer | Individual designated at slaughterhouse to ensure compliance with (EC) 1099/2009 Annex III and WATOK regulations. See MIG Chapter 11, p11. 
 Collection Centre |  |FBO site for pickup of livestock / animals. Location where [FCI](#fci) is handed over between [Farmer](#farmer) / [Producer](#producer) to [FBO](#fbo)/
