@@ -1,4 +1,4 @@
-Food Standards Agency, York. 18 December 2019. [Supporting presentation](https://docs.google.com/presentation/d/1auP2PJB2xgo6F2D7632JYc2esSTzyfF8WswVgr2Ic4w/edit?usp=sharing).
+Food Standards Agency, York. 14 May 2020. [Supporting presentation](https://docs.google.com/presentation/d/1auP2PJB2xgo6F2D7632JYc2esSTzyfF8WswVgr2Ic4w/edit?usp=sharing).
 
 1. [What was the initial problem you were asked to look into?](#what-was-the-initial-problem-you-were-asked-to-look-into)
 2. [Identify all of the types of users, including those who may not be able to use a digital service.](#identify-all-of-the-types-of-users-including-those-who-may-not-be-able-to-use-a-digital-service)
