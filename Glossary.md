@@ -9,10 +9,10 @@ CCIR | Collection and Communication of Inspection Results| The [FSA](#fsa) is le
 Collection Centre |  |FBO site for pickup of livestock / animals. Location where [FCI](#fci) is handed over between [Farmer](#farmer) / [Producer](#producer) to [FBO](#fbo)/
 <a name="farmer">Farmer</a> |  | See also [Producer](#producer). Typically an independent or contracted red meat provider. Responsible for tagging/marking animals and providing [FCI](#fci). <br />Should receive [CCIR](#ccir) data which can be used to improve the health and quality of their animals entering the food chain. 
 DEFRA | Department of Environment, Food & Rural Affairs|
-<a name="eandj">E&J</a> | Eville and Jones | Service Delivery Partner (current as of March 2020) 
+<a name="eandj">E&J</a> | Eville and Jones | [Service Delivery Partner](#sdp) (current as of March 2020) 
  <a name="fbo">FBO</a> | Food Business Operator |Has a responsibility to know and be able to give evidence of where the animal has come from and where it went ([FCI](#fci)).  Commonly the slaughterhouse owner, large operations will have a Livestock/Agriculture team &/or a Technical team to represent them and be responsible for the day to day and technical responsibilities.<br />[CCIR](#ccir) will relate to the animals/carcases coming through their slaughterhouse. There will be cost implications where rejected body parts are concerned & dependant on the plant implications for their farms/suppliers
- <a name="fci">FCI</a> | Food Chain Information |
-FSA | Food Standards Agency | Government agency legally responsible for delivering inspection controls.
+<a name="fci">FCI</a> | Food Chain Information |
+<a name="fsa">FSA</a> | Food Standards Agency | Government agency legally responsible for delivering inspection controls.
  <a name="fvc">FVC</a> | Field Veterinary Coordinator |FSA Technical Team, supports and coordinates [OV](#ov) in the field.
  <a name="fvl">FVL</a> | Field Veterinary Lead |FSA Technical Team, supports OV in the field. Audits [FBO](#fbo) activity to ensure legislative compliance and delivery of frontline official controls in the field.
  IRIS |  |FSA system used to record and retain [CCIR](#ccir) data.
@@ -28,7 +28,7 @@ PBI | PowerBI | Reporting platform with dedicated Azure managed SQL database, se
  PMI 4/8 | Rejected Meat Receipt |
 <a name="producer">Producer</a> |  |See also [Farmer](#farmer). Typically white meat part of an FBO white meat. Responsible for tagging/marking animals and providing [FCI](#fci).<br />Should receive [CCIR](#ccir) data which can be used to improve the health and quality of their animals entering the food chain.
  PV | Private Veterinarian |No direct involvement in capturing or recording [FCI](#fci) and [CCIR](#ccir) data. PVs are [FBO](#fbo) vets that deal with animal health and welfare incidents.
-SDP | Service Delivery Partner | Provides contract staff (e.g. contract [MHI](#mhi), [PIA](#pia) and [OV](ov)). See [Eville & Jones](#eandj). 
+<a name="sdp">SDP</a> | Service Delivery Partner | Provides contract staff (e.g. contract [MHI](#mhi), [PIA](#pia) and [OV](ov)). See [Eville & Jones](#eandj). 
  SIR | Single Information Repository |
  |  |
  |  |
