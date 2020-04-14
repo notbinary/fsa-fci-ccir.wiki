@@ -2,11 +2,13 @@ This wiki documents research and [recommendations](recommendations) for [managin
 
 Findings are based on a [discovery](methodology) project carried out by [Notbinary](team) during [March - May 2020](timeline-and-ceremonies). 
 
-The discovery [goal](scope) is to more fully understand
+The discovery [goal](scope) is to review the way data is captured and recorded for 
+- Food Chain Information (FCI) 
+- Collection and Communication of Inspection Results (CCIR)
 
-- 
+The aim is to understand opportunities to improve compliance with regulatory requirements, particularly for the accessibility and communication of sufficient, reliable and useful data within the food supply chain. 
 
-This will support ... 
+This will support the definition ad description of a minimum viable product (internal) and partnership opportunities (external) to improve compliance. 
 
 ***
 
