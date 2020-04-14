@@ -1,6 +1,6 @@
 Term | Definition       | Notes
 ------- | --------------- | -----
-AHDB | | 
+AHDB | | An association representing largee food business operators in the slaughtering and further processing sector 
 AIMS | Association of Independent Meat Suppliers | An association representing independent businesses in the slaughtering and further processing sector 
 AMI | Ante Mortem Information |  
 AVM | Area Veterinary Manager | [Service Delivery Partner](#sdp) staff with oversight of the [OV](#ov) workforce in a geographical area. 
