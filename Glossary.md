@@ -5,7 +5,7 @@ AIMS | Association of Independent Meat Suppliers | An association representing i
 F | Ante Mortem Information |  
 AVM | Area Veterinary Manager | [Service Delivery Partner](#sdp) staff with oversight of the [OV](#ov) workforce in a geographical area. 
 <a name="awo">AWO</a> | Animal Welfare Officer | Individual designated at slaughterhouse to ensure compliance with (EC) 1099/2009 Annex III and WATOK regulations. See MIG Chapter 11, p11. 
-Collection Centre |  |FBO site for pickup of livestock / animals. Location where [FCI](#fci) is handed over between [Farmer](#farmer) / [Producer](#producer) to [FBO](#fbo)/
+<a name="collection-centre">Collection Centre</a> |  |FBO site for pickup of livestock / animals. Location where [FCI](#fci) is handed over between [Farmer](#farmer) / [Producer](#producer) to [FBO](#fbo)/
 <a name="farmer">Farmer</a> |  | See also [Producer](#producer). Typically an independent or contracted red meat provider. Responsible for tagging/marking animals and providing [FCI](#fci). <br />Should receive [CCIR](#ccir) data which can be used to improve the health and quality of their animals entering the food chain. 
 DEFRA | Department of Environment, Food & Rural Affairs|
 <a name="eandj">E&J</a> | Eville and Jones | Service Delivery Partner (current as of March 2020) 
@@ -14,7 +14,8 @@ DEFRA | Department of Environment, Food & Rural Affairs|
 FSA | Food Standards Agency | Government agency legally responsible for delivering inspection controls.
  <a name="fvc">FVC</a> | Field Veterinary Coordinator |FSA Technical Team, supports and coordinates [OV](#ov) in the field.
  <a name="fvl">FVL</a> | Field Veterinary Lead |FSA Technical Team, supports OV in the field. Audits [FBO](#fbo) activity to ensure legislative compliance and delivery of frontline official controls in the field.
- IRIS |  |FSA system used to record and retain [CCIR](#ccir) data.
+ Holding of Provenance |  |The premises that an animal was last reared, and to which traceability for a batch should be possible. <br />This would typically be a farmer or producer location, rather than a [collection centre](#collection-centre) or market.
+ IRIS | Innova Replacement Information System |FSA system used to record and retain [CCIR](#ccir) data.
  ITL | Inspection Team Leader |
  MOC | Manual of Official Controls |Formal guidance for authorised officers to carry out official controls. Chapter 2.1 is concerned with [FCI](#fci) and [CCIR](#ccir).
  <a name="mhi">MHI</a> | Meat Hygiene Inspector |Frontline staff who record their inspection results ([CCIR](#ccir)) in the slaughterhouse, as required by legislation.
