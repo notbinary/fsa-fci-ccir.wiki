@@ -21,8 +21,8 @@ DEFRA | Department of Environment, Food & Rural Affairs|
 <a name="fsa">FSA</a> | Food Standards Agency | Government agency legally responsible for delivering inspection controls.
  <a name="fvc">FVC</a> | Field Veterinary Coordinator |FSA Technical Team, supports and coordinates [OV](#ov) in the field.
  <a name="fvl">FVL</a> | Field Veterinary Lead |FSA Technical Team, supports OV in the field. Audits [FBO](#fbo) activity to ensure legislative compliance and delivery of frontline official controls in the field.
- HACCP |  |Food safety management plan that each [FBO](#fbo) should have.
- <a name="holding-of-provenance">Holding of Provenance</a> |  |The premises that an animal was last reared, and to which traceability for a batch should be possible. <br />This would typically be a farmer or producer location, rather than a [collection centre](#collection-centre) or market.
+ HACCP | Hazard Analysis and Critical Control Point |Framework for food safety management plan that each [FBO](#fbo) are legally required to have. ([EU Regulation 852/2004](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2004:139:0001:0054:en:PDF))
+ <a name="holding-of-provenance">Holding of Provenance</a> |  |The premises that an animal was last reared, and to which traceability for a batch should be possible. <br />This would typically be a farmer or producer location, rather than a [collection centre](#collection-centre) or market, and may not be the original breeder.
  IRIS | Innova Replacement Information System |FSA system used to record and retain [CCIR](#ccir) data, including related FCI base data.
  ITL | Inspection Team Leader |
  <a name="mhi">MHI</a> | Meat Hygiene Inspector |Frontline staff who record their inspection results ([CCIR](#ccir)) in the slaughterhouse, as required by legislation.
@@ -41,3 +41,4 @@ PBI | PowerBI | Reporting platform with dedicated Azure managed SQL database, se
  PV | Private Veterinarian |No direct involvement in capturing or recording [FCI](#fci) and [CCIR](#ccir) data. PVs are [FBO](#fbo) vets that deal with animal health and welfare incidents.
 <a name="sdp">SDP</a> | Service Delivery Partner | Provides contract staff (e.g. contract [MHI](#mhi), [PIA](#pia) and [OV](ov)). See [Eville & Jones](#eandj). 
  SIR | Single Information Repository |
+ Traceability |  |“The ability to trace and follow a food, feed, food producing animal or substance intended to be, or expected to be incorporated into a food or feed, through all stages of production, processing and distribution.” ([FSA Guidance 178/2002](https://drive.google.com/open?id=10CEuijJadJSiywoETsf8DSVcQu7ENqgh))

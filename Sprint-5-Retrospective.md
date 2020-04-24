@@ -21,5 +21,5 @@
 
 ## Action items
 
-- [ ] 
+- [ ] SD: Keep some time clear during next week for analysis and working on assets.
 - [ ] 

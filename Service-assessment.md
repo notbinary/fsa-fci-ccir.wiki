@@ -166,11 +166,11 @@ _For example: a part of the customer journey that is causing particular pain, or
 
 #### **Something the team has learnt**
 
-
 #### **Possible gaps**
 
-
 #### **Reflections/recommendations**
+
+Lack of physicality - lightbulb moments come round the whiteboard, part of the tactile nature, that digital whiteboards don’t quite afford. 
 
 ### Assessor observations
 
