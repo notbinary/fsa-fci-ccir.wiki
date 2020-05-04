@@ -16,7 +16,7 @@ Sprint | Dates | Slides | Video | Weeknotes
 3 | 6-9 Apr | - | - | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-FCI-CCIR-Discovery-11-Sprint-3) 
 4 | 14-17 Apr | [Slides](https://docs.google.com/presentation/d/1oQ-69GEYFphYyvP0xCqPciUdR7BVfaEJpVsWe80iils/edit?usp=sharing) | [Video](https://vimeo.com/408819892/) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-FCI-CCIR-Discovery-11-Sprint-4) 
 5 | 20-24 Apr | [Slides](https://docs.google.com/presentation/d/12niPft3pqVlcWQmz7poT78Y9fCqkTdjYomq5SkNP3_E/edit?usp=sharing) | [Video](https://vimeo.com/411383895) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-FCI-CCIR-Discovery-11-Sprint-5) 
-6 | 27 Apr - 1 May | [Slides]() | [Video]() | [Weeknotes]() 
+6 | 27 Apr - 1 May | [Slides](https://drive.google.com/open?id=11a2WXC6dYmu4Oh0WuGyVixgZjfvNhy7_RdFRY8pgyfg) | [Video](https://vimeo.com/413939958) | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-FCI-CCIR-Discovery-11-Sprint-6) 
 7 | 4-8 May | - | - | [Weeknotes]() 
 Final | 11-15 May | [Slides]() | [Video]() | [Weeknotes]() 
 
