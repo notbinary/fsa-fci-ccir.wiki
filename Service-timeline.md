@@ -1,4 +1,4 @@
-- [ ] INSERT BASIC SERVICE TIMELINE GRAPHIC
+- [ ] INSERT GRAPHIC - 2020-05-11 FCI & CCIR Timeline - Basic
 
 Click to go to the source file: [FCI & CCIR - basic service timeline](https://drive.google.com/open?id=1zw7vSZuQ7j-l-O1rkE_swq4lBryHYPgT)
 
@@ -14,7 +14,7 @@ Given that the focus of this discovery is on the data and how information is col
 
 
 ***
-- [ ] INSERT FCI & CCIR TIMELINE, TRACEABILITY, REPORTING & TOUCHPOINTS GRAPHIC
+- [ ] INSERT GRAPHIC 2020-05-11 FCI & CCIR TIMELINE, TRACEABILITY, REPORTING & TOUCHPOINTS
 
 Click to go to the source file: [FCI & CCIR Service Timeline and Traceability Touchpoints](https://drive.google.com/open?id=1r2kLdw4fhQTcqN-xE-B5_SHu0gk_7UD7)
 
@@ -46,7 +46,7 @@ Once post-mortem inspection data has been collected there is a legal requirement
 ## Operating the service
 Alongside the service timeline are a number of service management activities. There is currently no one team dedicated to owning FCI and CCIR as a service; FCI and CCIR are enabled by the policies, processes and activities of Field Operations and Operations Assurance, and supported by Change & Business Implementation, FSA Legal, Veterinary Services, and FSA IT/Digital.
 
-- [ ] INSERT SERVICE & CONTINUOUS IMPROVEMENT TIMELINE GRAPHIC
+- [ ] INSERT GRAPHIC 2020-05-11 FCI & CCIR TIMELINE TRACEABILITY SERVICE & CONTINUOUS IMPROVEMENT
 
 Click to go to the source file: [FCI & CCIR as a Service Timeline](https://drive.google.com/open?id=1qTTiTwhoOEsNV-4Bq60yQGkFTnFBqTIa)
 
