@@ -34,7 +34,7 @@
 **Service Delivery**
 
 * [User Segments](user-segments)
-* [Needs and Pain Points](user-personas)
+* [Personas and User Needs](personas-and-user-needs)
 * [Tools and Technology](tools-and-technology)
 * [Interaction Flow](interaction-flow)
 * [Information Flow](information-flow)
