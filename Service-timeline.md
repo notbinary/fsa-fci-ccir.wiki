@@ -10,7 +10,7 @@ It presents the traceability lifecycle with a service design lens. This breaks a
 
 Although the scope for this discovery extends only from 'On the farm' to 'At the slaughterhouse', the timeline shows subsequent stages up to the consumer to provide context and to emphasize that FCI and CCIR are a key part of a much longer traceability journey that has multiple drivers and influencers.
 
-Given that the focus of this discovery is on the data and how information is collated and communicated, the timeline allows us to track where, when and how pieces of information are being handled and maintained and put them in the context of specific user groups, their environment, and their objectives at a given moment in time.
+Given that the focus of this discovery is on the data and how information is collated and communicated, the timeline allows us to track where, when and how pieces of information are being handled and maintained and put them in the context of specific user groups, their environment, and their objectives at a given moment in time. The timeline also helps us to identify the break points where data integrity can be lost and the consequences for end-to-end traceability.
 
 
 ***
@@ -23,10 +23,10 @@ Click to go to the source file: [FCI & CCIR Service Timeline and Traceability To
 The animal and food traceability journey starts with the primary producer. 'On the farm' is included in the scope of this discovery because FCI is completed when the producer sends their animals for slaughter, either direct to the abattoir or through a market or collection centre. The producer has a relationship with the FSA at this point, either directly by accessing FSA-published forms or via a Food Business Operator requesting FCI and additional animal health information.
 
 ### In transit
-Understanding where animals have been located over time, and where and how they have been transported, is an important part of enabling true traceability. FCI is frequently associated with other livestock movement and transportation documentation and/or completed in conjunction with it.
+Understanding where animals have been located over time, and where and how they have been transported, is an important part of enabling true traceability. FCI is frequently associated with other livestock movement and transportation documentation and/or completed in conjunction with it. For some species, FCI has been incorporated into other systems of record.
 
 ### At the market / collection centre
-Livestock can take different paths between the holding of provenance and the abattoir and the route taken can determine what happens to Food Chain Information and the integrity of the data as it is transferred between any number of keepers with differing approaches to information management.
+Livestock can take different paths between the holding of provenance and the abattoir and the route taken can determine what happens to Food Chain Information and the integrity of the data as it is transferred between any number of keepers with differing approaches to information management. Where animals pass through a livestock market, for example, it is not uncommon for original FCI data to be reviewed and replaced by a simple acceptance declaration signed by the market handler in their own documentation.
 
 ### At the slaughterhouse (on arrival)
 Food Chain Information is used to inform the acceptance of animals when they are delivered to the abattoir. FCI is requested and received by the Food Business Operator who provides it to the Official Veterinarian at the plant. The OV determines the nature of ante-mortem inspection.
