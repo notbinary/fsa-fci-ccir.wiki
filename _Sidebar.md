@@ -29,12 +29,12 @@
 * [Constraints](service-constraints)
 * [Success Criteria](service-success-criteria)
 * [Monitoring and Measurement](monitoring-and-measurement)
-* [Scorecard](scorecard)
 
 **Service Delivery**
 
 * [User Segments](user-segments)
-* [Personas and User Needs](personas-and-user-needs)
+* [Personas](personas)
+* [User Needs](user-needs)
 * [Tools and Technology](tools-and-technology)
 * [Interaction Flow](interaction-flow)
 * [Information Flow](information-flow)
