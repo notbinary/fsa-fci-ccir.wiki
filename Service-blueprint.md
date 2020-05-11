@@ -6,7 +6,7 @@ This blueprint gives an end-to-end view of everything that should be considered 
 
 The context for the blueprint is [<service context>](service-context).
 
-Each card on the blueprint contains a brief statement. These act as triggers for anyone involved in designing or running the service.
+The blueprint shows the touch points between activities that make up the service and the various components that enable those activities to happen. These act as triggers to be considered by anyone involved in designing, operating or changing the service.
 
 The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in [user segments](user-needs#user-segments), [personas](personas), and [user stories](user-stories).
 
@@ -15,17 +15,24 @@ The blueprint addresses a service-level view; the user-level experience is addre
 
 ## Service lifecycle, stages, and activities
 
-Each column in the blueprint represents a stage in the service lifecycle. They show the events that make up <service activity is done>. 
+Each row in the blueprint represents a stage or activity in the service lifecycle. They show the 'jobs to be done' that make up how Food Chain Information and Collection & Communication of Inspection Results are delivered as part of a much longer sequence of activities 'from the farm to the fork'.
 
 - [ ] List key outcomes or questions answered through service delivery.  (Service Lead)
 - [ ] Summarise additional activities that relate to key (or spotlight) service components (Service Lead)
 
 Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonies), the blueprint has been designed around the following stages and activities that make up <service summary>:
 
-- [ ] List service stages and activities (Service Lead)
+- On the farm
+- In transit
+- At the market/collection centre
+- At the slaughterhouse (On arrival)
+- At the slaughterhouse (Ante-mortem)
+- At the slaughterhouse (Post-mortem)
+- Reporting
 
-## Themes
-Each row in the blueprint represents a theme, such as the activity; success criteria; and the information and/or technology being used.
+Note that subsequent stages are not covered in depth as they do not specifically relate to FCI and CCIR, but are included to provide a more complete context for how the data that enables animal health & welfare, and food safety traceability fit into a continuous journey. 
 
-This means we can cross-reference factors across the lifecycle of the service and keep the bigger picture in mind.
+## Enabling components
+Each column in the blueprint shows an enabling component, such as the user/stakeholder, governance, and the information and/or technology being used. It also shows any metrics and the constraints that should be taken into account when designing and operating the service.
 
+This means we can cross-reference factors across the lifecycle of the service and keep the bigger picture in mind. It means we can identify priorities and ensure the right people are involved in the right way and at the right time.
