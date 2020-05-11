@@ -20,7 +20,7 @@ A retrospective is a ceremony held by an agile team at the end of each sprint to
 [![Sprint 6 Retrospective board](uploads/retro/retro-6.png)](sprint-6-retrospective)
 
 ## [Sprint 7 (4-8 May)](Sprint-7-Retrospective)
-[![Sprint 6 Retrospective board](uploads/retro/retro-6.png)](sprint-7-retrospective)
+[![Sprint 7 Retrospective board](uploads/retro/retro-7.png)](sprint-7-retrospective)
 
 ## [Full Discovery Retrospective](Discovery-Retrospective)
 [![Full Discovery Retrospective board](uploads/retro/retro-disco.png)](uploads/retro/retro-disco.png)
