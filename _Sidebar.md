@@ -48,7 +48,7 @@
 
 **Tools**
 
- - [Upload a file](https://fsa-fieldops-inspections.herokuapp.com/)
+ - [Upload a file](https://fsa-fci-ccir.herokuapp.com/upload)
 
 **Link to all Notbinary discoveries**
 
