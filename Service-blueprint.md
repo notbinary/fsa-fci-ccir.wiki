@@ -30,7 +30,7 @@ Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonie
 - At the slaughterhouse (Post-mortem)
 - Reporting
 
-Note that subsequent stages are not covered in depth as they do not specifically relate to FCI and CCIR, but are included to provide a more complete context for how the data that enables animal health & welfare, and food safety traceability fit into a continuous journey. 
+Note that subsequent stages are not covered in depth as they do not specifically relate to FCI and CCIR, but are included to provide a more complete map of how the data that enables animal health & welfare and food safety fits into a continuous traceability journey. 
 
 ## Enabling components
 Each column in the blueprint shows an enabling component, such as the user/stakeholder, governance, and the information and/or technology being used. It also shows any metrics and the constraints that should be taken into account when designing and operating the service.
