@@ -37,7 +37,7 @@ IMAGE
 ### ARAMS form
 
 ### Third party apps
-#### AgriWebb & NLMD by Shearwell Data Ltd)
+#### AgriWebb & NLMD (by Shearwell Data Ltd)
 
 ### Market document 
 
