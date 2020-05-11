@@ -26,7 +26,7 @@ The animal and food traceability journey starts with the primary producer. 'On t
 Understanding where animals have been located over time, and where and how they have been transported, is an important part of enabling true traceability. FCI is frequently associated with other livestock movement and transportation documentation and/or completed in conjunction with it.
 
 ### At the market / collection centre
-Livestock can take different paths between the holding of provenance and the abattoir and the route taken can determine what happens to Food Chain Information and the integrity of the data as it is transferred between a variety of keepers.
+Livestock can take different paths between the holding of provenance and the abattoir and the route taken can determine what happens to Food Chain Information and the integrity of the data as it is transferred between any number of keepers with differing approaches to information management.
 
 ### At the slaughterhouse (on arrival)
 Food Chain Information is used to inform the acceptance of animals when they are delivered to the abattoir. FCI is requested and received by the Food Business Operator who provides it to the Official Veterinarian at the plant. The OV determines the nature of ante-mortem inspection.
