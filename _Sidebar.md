@@ -33,11 +33,10 @@
 
 **Service Delivery**
 
-* [Macro Framework](macro-comparison) 
 * [User Segments](user-segments)
-* [User Journey](user-journey)
 * [Needs and Pain Points](user-personas)
 * [Tools and Technology](tools-and-technology)
+* [Interaction Flow](interaction-flow)
 * [Information Flow](information-flow)
 * [User stories](user-stories)
 
