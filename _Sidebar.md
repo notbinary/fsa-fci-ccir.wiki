@@ -38,7 +38,6 @@
 * [Tools and Technology](tools-and-technology)
 * [Interaction Flow](interaction-flow)
 * [Information Flow](information-flow)
-* [User stories](user-stories)
 
 **Reference**
 
