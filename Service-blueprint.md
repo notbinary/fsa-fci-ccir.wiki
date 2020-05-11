@@ -2,9 +2,7 @@
 
 Business analysts and service designers take all the things that are needed to make a service work (such as people, processes, technology) and put them in context. The service blueprint is a way of collating and summarising that information in a single page.
 
-This blueprint gives an end-to-end view of everything that should be considered to make the <service> work efficiently and effectively.
-
-The context for the blueprint is [<service context>](service-context).
+This blueprint gives an end-to-end view of everything that should be considered to make the **FSA's legislative requirement to deliver Food Chain Information and the Collection & Communication of Inspection Results** work as efficiently and effectively as possible.
 
 The blueprint shows the touch points between activities that make up the service and the various components that enable those activities to happen. These act as triggers to be considered by anyone involved in designing, operating or changing the service.
 
