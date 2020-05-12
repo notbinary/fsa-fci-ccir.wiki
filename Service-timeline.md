@@ -50,12 +50,12 @@ Alongside the service timeline are a number of service management activities. Th
 
 Click to go to the source file: [FCI & CCIR as a Service Timeline](https://drive.google.com/open?id=1qTTiTwhoOEsNV-4Bq60yQGkFTnFBqTIa)
 
-###Support - Resolving problems quickly so that people can continue to get their job done:
+### Support - Resolving problems quickly so that people can continue to get their job done:
 * Having a defined approach for managing and resolving technology incidents. This currently focusses on the IRIS system.
 * Providing practical support to help people complete tasks and share knowledge and experience. This is largely driven by local and regional teams of vets and meat hygiene inspectors, and ways of working implemented by each FBO.
 
 
-###Improve - Ensuring the service continues to be fit for purpose:
+### Improve - Ensuring the service continues to be fit for purpose:
 * Performance indicators and reports are clearly defined and have a defined purpose.
 * Data analysis is enabled with access to relevant information, and that information is reliable.
 
