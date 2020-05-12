@@ -1,3 +1,5 @@
+**WORK IN PROGRESS - TO BE COMPLETED 13/5/20**
+
 - [ ] Identify and assess management information (Service Lead)
 
 ## Continuous improvement as a way of working
@@ -10,11 +12,17 @@ Although there are legislated requirements to collate and manage FCI and CCIR, t
 
 The way responsibility for collecting and communicating inspection data is largely determined by the working environment and practices in place at the FBO plant, and the lack of any apparent need for FBOs to share with the FSA any of the reports they distribute to primary producers or last known keepers, means there is no readily available statistics to track the delivery of CCIR.
 
+The Broiler Report, where data is passed from FBOs to the Contracts & SLA Team for processing and forwarding to APHA, is the only part of inspection results communication that can be tracked and measured.
 
-Inspection data is being captured in IRIS, allowing for some measurement of inspection and condition recording volumes.
+
+
 
 
 ### Reporting
+Inspection data is being captured in IRIS, allowing for some measurement of inspection and condition recording volumes.
+
+
+
 
 ### Data analysis
 Detailed analysis currently depends on extracting information from IRIS. There is no integration or automated data transfer with PowerBI which is the preferred data analysis tool in Field Operations. 
