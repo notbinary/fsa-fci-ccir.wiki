@@ -1,18 +1,19 @@
 ## Definition 
 
+
 - [ ] Summary of why the service exists, who is involved and where it fits into organisational activity. (Service Lead)
 
 ## Mission
-- [ ] Elaboate what the service enables, key goal, and principal challenge. (Service Lead)
-
-## Vision
-- [ ] Elaborate the strategic goal for how the service is expected to operate. (Service Lead)
-
-## Goals
 For the purpose of this discovery, service delivery means the FSA can support initiatives to trace:
 * Animal health and welfare where those animals form part of the food chain.
 * The safety of food through the food production system, and in particular the meat industry.
 
+To be successful, service delivery means the FSA must overcome:
+* A geographically-dispersed user base of primary producers with a diverse range of operations.
+* Shared responsibility for handling and communicating data with food business operators with a broad scale of operations. 
+* The need to tread a fine line between facilitating and regulating official controls.
+
+## Vision
 To achieve these objectives and fulfill traceability regulations, the FSA plays a key role in:
 * **Facilitating data collection from primary producers** on the disease status of the holding of provenance.
 * **Conducting the inspections** that deliver species-specific data at the time of slaughter.
@@ -25,10 +26,23 @@ To operate FCI and CCIR, the FSA also plays a role in:
 * Operating and supporting some of the **technical tooling used to store and process inspection results**.
 * Facilitating the distribution of some, but not all, of the **communication of inspection results**.
 
-- [ ] List the successful outcomes of the service, noting where these are currently under-performed (ie, there is a defined service improvement goal, which may or may not be related to this discovery) (Service Lead)
+## Goals
+To underpin these objectives and fulfill traceability regulations, the FSA should:
+* Ensure data collection from primary producers is associated with a reciprocal return of usable data on the disease status of the holding of provenance and the impact on animals supplied from that holding.
+* Ensure the way it conducts the inspections that deliver species-specific data at the time of slaughter also maintain the integrity of that data.
+* Build constructive working relationships with food business operators to manage, share, and distribute animal health and welfare information that governs the progress of meat processing in each plant and facilitates the tracing of food safety from fork back to farm.
+
+To underpin the operation of FCI and CCIR, the FSA should:
+* Continue to be the centre of excellence for interpreting legislation and defining policies that determine how animal health & welfare and food safety information is collected and managed.
+* Work with industry and technology partners to ensure the food chain information required from primary producers is properly integrated with related processes and tools that encourage a 'right first time' approach to data capture.
+* Ensure inspection resourcing accounts for the time required to manage and maintain data in proportion to the demand at each plant and the level of technology available.
+* Continuously improve technical tooling used to store and process inspection results.
+* Have a constructive role in ensuring producers can access and leverage inspection results.
+
 
 ## Service Components 
-- [ ] Define the key service components under scrutiny in this discovery, and summarise related known context (Service Lead)
-
-
-
+The key components that will enable FCI and CCIR as a service are:
+* Understanding and differentiating the primary stakeholders, in particular: primary producers; food business operators; and the OVs and MHIs who make up inspection teams.
+* The manual and digital tooling that enables the capture, handling, sharing, and distribution of food chain information and inspection results.
+* The manual and digital processes that either facilitate or hinder the flow of food chain information and inspection results to the right people at the right time.
+* Ensuring all key components can function within the legislative and regulatory boundaries, and understanding where and how these may create challenges to the flow of FCI and CCIR data.
