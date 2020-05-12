@@ -4,21 +4,23 @@ Business analysts and service designers take all the things that are needed to m
 
 This blueprint gives an end-to-end view of everything that should be considered to make the **FSA's legislative requirement to deliver Food Chain Information and the Collection & Communication of Inspection Results** work as efficiently and effectively as possible.
 
-The blueprint shows the touch points between activities that make up the service and the various components that enable those activities to happen. These act as triggers to be considered by anyone involved in designing, operating or changing the service.
+The blueprint shows the touch points between activities that make up the service and the various components that enable those activities to happen. Touch points should be seen as triggers to be considered by anyone involved in designing, operating or changing the service.
 
 The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in [user segments](user-needs#user-segments), [personas](personas), and [user stories](user-stories).
 
-- [ ] Insert service blueprint image (Service Lead)
+- [ ] INSERT SERVICE BLUEPRINT IMAGE
+
+Click to go to the source file: INSERT LINK
 
 
 ## Service lifecycle, stages, and activities
 
-Each row in the blueprint represents a stage or activity in the service lifecycle. They show the 'jobs to be done' that make up how Food Chain Information and Collection & Communication of Inspection Results are delivered as part of a much longer sequence of activities 'from the farm to the fork'.
+Each row in the blueprint represents a stage or activity in the service lifecycle. They show the **'jobs to be done'** that make up how **Food Chain Information** and **Collection & Communication of Inspection Results** are delivered as part of a much longer sequence of activities **'from the farm to the fork'**.
 
 - [ ] List key outcomes or questions answered through service delivery.  (Service Lead)
 - [ ] Summarise additional activities that relate to key (or spotlight) service components (Service Lead)
 
-Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonies), the blueprint has been designed around the following stages and activities that make up <service summary>:
+Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonies), the blueprint has been designed around the following stages in the traceability journey:
 
 - On the farm
 - In transit
