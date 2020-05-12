@@ -1,5 +1,3 @@
-[![User needs by task flow](uploads/user-needs-by-task-flow.jpg)](uploads/user-needs-by-task-flow.jpg)
-
 ## User Needs
 
 User Needs are expressed commonly as follows: 
@@ -13,7 +11,7 @@ User Needs are expressed commonly as follows:
 
 ## User Needs by Key User Groups
 
-The above mapping illustrates needs for the 4 Key User Group.
+The above mapping illustrates user needs and key pain points for the 4 Key User Groups.
 
 _FSA:_
 * Official Veterinarians (OV's)
@@ -26,8 +24,6 @@ _Non-FSA:_
 # From here is placeholder copy - to be revised
 
 Link example [stakeholder mapping](users-and-stakeholder#user-segments)
-
-
 
 ## Item 1
 
