@@ -56,6 +56,6 @@ Click to open the source file: [FCI & CCIR as a Service](https://drive.google.co
 
 
 ### Improve - Ensuring the service continues to be fit for purpose:
-* Performance indicators and reports are clearly defined and have a defined purpose.
-* Data analysis is enabled with access to relevant information, and that information is reliable.
+* Performance indicators and reports are clearly defined and have a defined purpose - Metrics that demonstrate how well the FSA is performing against FCI and CCIR objectives are currently very difficult to define. There is no clear ownership of FCI and CCIR as a defined set of actions with the inspection activities falling under the broader need to deliver field operations.
+* Data analysis is enabled with access to relevant information, and that information is reliable - Similarly, data analysis around the delivery of FCI and CCIR is limited partly by technology tooling that is not set up to make data transfer and re-use particularly easy, and also by the distributed nature of FCI and CCIR data collection and the onus on FBOs to define and implement many of the ways of working.
 
