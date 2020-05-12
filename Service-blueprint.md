@@ -32,11 +32,11 @@ To achieve these objectives and fulfill traceability regulations, the FSA plays 
 * Working closely with food business operators to **manage, share, and distribute animal health and welfare information** that governs the progress of meat processing in each plant and **facilitates the tracing of food safety** from fork back to farm.
 
 To operate FCI and CCIR, the FSA also plays a role in:
-* Interpreting legislation and defining the policies that determine how animal health & welfare and food safety information is collected and managed.
-* Delivering model forms that outline the food chain information required from primary producers.
-* Determining and coordinating the inspection staff required at each plant, using Service Delivery Partner agreements to manage demand.
-* Operating and supporting some of the technical tooling used to store and process inspection results.
-* Facilitating the distribution of some, but not all, of the communication of inspection results.
+* **Interpreting legislation** and **defining policies** that determine how animal health & welfare and food safety information is collected and managed.
+* Delivering model forms that **outline the food chain information** required from primary producers.
+* Determining and **coordinating the inspection staff required at each plant**, using Service Delivery Partner agreements to manage demand.
+* Operating and supporting some of the **technical tooling used to store and process inspection results**.
+* Facilitating the distribution of some, but not all, of the **communication of inspection results**.
 
 
 Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonies), the blueprint has been designed around the following stages in the traceability journey:
