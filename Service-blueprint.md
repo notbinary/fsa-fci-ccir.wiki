@@ -49,7 +49,7 @@ Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonie
 - At the slaughterhouse (Post-mortem)
 - Reporting
 
-**Note.** Subsequent stages are are included to provide a more complete map of how the data that enables animal health & welfare and food safety fits into a continuous traceability journey, but are not covered in depth as they do not specifically relate to FCI and CCIR. 
+**Note.** Subsequent stages are are included in the blueprint to provide a more complete map of how the data that enables animal health & welfare and food safety fits into a continuous traceability journey, but are not covered in depth as they do not specifically relate to FCI and CCIR. 
 
 Activities that relate to operating the service are also included as 'jobs to be done'. These tend to run in parallel to the main service delivery.
 
