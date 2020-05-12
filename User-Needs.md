@@ -11,7 +11,7 @@ User Needs are expressed commonly as follows:
 
 ## User Needs by Key User Groups
 
-The above mapping illustrates user needs and key pain points for the 4 Key User Groups.
+The above mapping illustrates user needs and key pain points for the 4 Key User Groups, and where they occur along the FCI-CCIR task flow.
 
 _FSA:_
 * Official Veterinarians (OV's)
