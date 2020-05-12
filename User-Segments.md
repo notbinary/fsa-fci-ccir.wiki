@@ -12,4 +12,4 @@ These are the main candidates for user research. Research observations are synth
 [![User segments](uploads/user-segments-map.jpg)](uploads/user-segments-map.jpg)
 
 ## Roles to Data Flow
-[![User segments](uploads/user-segments-map.jpg)](uploads/roles-to-data-flow.jpg)
+[![User segments](uploads/roles-to-data-flow.jpg)](uploads/roles-to-data-flow.jpg)
