@@ -2,6 +2,7 @@
 
 
 [ ] INSERT FCI & CCIR Service Value Chain image
+
 Click to open the source file: [FCI & CCIR in the Service Value Chain](https://drive.google.com/open?id=1xjPrsDvxkrkoee4go_s-DqkODZ2-QZlO)
 
 - [ ] Summarise service scope and where the service fits into the organisation's programme of business activities (Service Lead)
