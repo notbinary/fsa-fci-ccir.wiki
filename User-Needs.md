@@ -1,3 +1,5 @@
+[![User needs by task flow](uploads/user-needs-by-task-flow.jpg)](uploads/user-needs-by-task-flow.jpg)
+
 ## User Segments
 
 - [ ] Summarise priority user role groups identified for research, based on [stakeholder mapping](users-and-stakeholder#user-segments). (User Research Lead)
