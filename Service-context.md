@@ -9,8 +9,6 @@ Click to open the source file: [FCI and CCIR in the Service Value Chain](https:/
 
 For the purpose of this discovery, we have concentrated on the five key activities delivered by FSA Operations that create its service value chain (as defined by Deloitte for the Operations Transformation Programme in 2019). These are activities where the FSA delivers value to stakeholders in terms of facilitating legal compliance, regulating the food industry, and enabling confidence in the food we buy and eat.
 
-FCI and CCIR are an instrumental part of delivering the Official Controls Regulation where the FSA is the competent authority.
-
 The service value chain activities are:
 * Approvals
 * Inspections
@@ -34,6 +32,8 @@ The food production/traceability journey has been divided into stages aligned wi
 * Reporting
 
 These stages are described in more detail in the Timeline section.
+
+FCI and CCIR are an instrumental part of delivering the Official Controls Regulation that govern food safety and where the FSA is the competent authority.
 
 ### FSA and other organisations
 The FSA is one of a number of authorities and other bodies involved in the meat industry. It works with a number of different authorities, such as the Department for Environment, Food & Rural Affairs (Defra), the Animal & Plant Health Agency (APHA), the Agriculture & Horticulture Development Board (AHDB), and others, in collating, sharing, managing, and communicating information across the broad range of stakeholders from individual primary producers to large-scale food industry players. The Stakeholders section provides more detail on who the FSA engages with in delivering FCI and CCIR.
