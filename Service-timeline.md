@@ -1,6 +1,6 @@
 - [ ] INSERT GRAPHIC - 2020-05-11 FCI & CCIR Timeline - Basic
 
-Click to go to the source file: [FCI & CCIR - basic service timeline](https://drive.google.com/open?id=1zw7vSZuQ7j-l-O1rkE_swq4lBryHYPgT)
+Click to open the source file: [FCI & CCIR - basic service timeline](https://drive.google.com/open?id=1zw7vSZuQ7j-l-O1rkE_swq4lBryHYPgT)
 
 ## Understand the service timeline
 
