@@ -5,12 +5,84 @@
 
 Click to open the source file: [FCI and CCIR in the Service Value Chain](https://drive.google.com/open?id=1xjPrsDvxkrkoee4go_s-DqkODZ2-QZlO)
 
-- [ ] Summarise service scope and where the service fits into the organisation's programme of business activities (Service Lead)
-- [ ] Summarise the operational structure, including high-level customer, staffing and transactional volumes of key service outputs (Service Lead)
+### FCI & CCIR in the Service Value Chain
 
-### Previous audits and reviews
+For the purpose of this discovery, we have concentrated on the five key activities delivered by FSA Operations that create its service value chain (as defined by Deloitte for the Operations Transformation Programme in 2019). These are activities where the FSA delivers value to stakeholders in terms of facilitating legal compliance, regulating the food industry, and enabling confidence in the food we buy and eat.
+
+FCI and CCIR are an instrumental part of delivering the Official Controls Regulation where the FSA is the competent authority.
+
+The service value chain activities are:
+* Approvals
+* Inspections
+* Sampling & Testing
+* Audit
+* Enforcement
+
+**Food Chain Information (FCI)** and **Collection & Communication of Inspection Results (CCIR)** are part of the **Inspections** activities. These Inspection activities help define the scope of this discovery.
+
+FCI and CCIR are focussed on the meat industry. The processes and procedures covered by this discovery therefore concentrate on the journey animals take from the holding of provenance (e.g. a farm) to the abattoir, and track the various pieces of information that document that part of the journey within the end-to-end 'farm to fork' traceability.
+
+It is worth stating that FCI and CCIR in themselves are not the key deliverables. They are enabling components that should make it easier to trace animal health & welfare and food safety. They are a means of capturing and communicating data in areas where the FSA is the competent authority. If capturing and communicating is done effectively and efficiently, the return journey - to trace where food has come from - should be made far easier.
+
+The food production/traceability journey has been divided into stages aligned with where livestock or food product are at a given point. The scope of this discovery covers seven stages:
+* On the farm
+* In transit
+* At the market/collection centre
+* At the slaughterhouse (on arrival)
+* At the slaughterhouse (ante-mortem)
+* At the slaughterhouse (post-mortem)
+* Reporting
+
+These stages are described in more detail in the Timeline section.
+
+### FSA and other organisations
+The FSA is one of a number of authorities and other bodies involved in the meat industry. It works with a number of different authorities, such as the Department for Environment, Food & Rural Affairs (Defra), the Animal & Plant Health Agency (APHA), the Agriculture & Horticulture Development Board (AHDB), and others, in collating, sharing, managing, and communicating information across the broad range of stakeholders from individual primary producers to large-scale food industry players. The Stakeholders section provides more detail on who the FSA engages with in delivering FCI and CCIR.
+
+### Organisation structure supporting FCI and CCIR
+FCI and CCIR involves stakeholders who are both creators and consumers of data at different points in time.
+The principle stakeholders are:
+* Primary producers
+* Food Business Operators with a licence to operate slaughterhouses.
+* Official Veterinarians (OV) and Meat Hygiene Inspectors (MHI)/Poultry Inspection Assistants (PIA).
+
+These roles were the focus of primary research in this discovery.
+
+The wider internal stakeholder group includes:
+* FSA Field Operations
+* FSA Operations Assurance
+* FSA Digital/FSA IT
+* FSA Finance
+* FSA Legal
+
+The wider external stakeholder group includes:
+* ADHB
+* APHA
+* Defra
+* Third party assurance schemes
 
 
+### Scale of the service in basic numbers
+* In the UK, there are approximately 70,000 keepers with at least one species.
+* The FSA counts 280 approved slaughterhouses in 2020.
+* Thee FSA and its Service Delivery Partner employ approximately 900 OVs and MHIs to conduct inspections and collect inspection data.
+* In England & Wales, 2,432,139 inspection data records were generated for the period April 2019 to March 2020.
+
+The Volumes & Metrics page provides more details on the number of registered farms and slaughterhouses, and the throughput of animals for human consumption.
+
+
+### Previous audits and ongoing initiatives
+The inspections process and delivery of FCI and CCIR has been the subject of numerous reviews and initiatives in recent years. These include:
+
+* **An Evaluation of Food Chain Information (FCI) and Collection and Communication of Inspection Results (CCIR)** by the Meat and Livestock Commercial Services Limited (a subsidiary of ADHB) in February 2013.
+* **Improved FCI and CCIR Report** which reported in September 2015.
+* **CCIR Blockchain Pilot** with IBM in 2018-19.
+* **FCI & CCIR Audit Assurance Report** which reported in January 2020.
+* **Livestock Information Programme** led by ADHB with Defra which is ongoing as of May 2020.
+* **FSA Operations Transformation Programme** which is ongoing as of May 2020.
+
+The current service operates in the context where:
+* data such as FCI and CCIR is under scrutiny from external stakeholders in relation to developing a far-reaching livestock information management plan for the UK.
+* the policies and ways of working are under scrutiny from internal stakeholders in relation to defining the FSA of the 2020s and beyond.
 
 ***
 
