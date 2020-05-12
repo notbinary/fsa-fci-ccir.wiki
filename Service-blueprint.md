@@ -6,7 +6,7 @@ This blueprint gives an end-to-end view of everything that should be considered 
 
 The blueprint shows the touch points between activities that make up the service and the various components that enable those activities to happen. Touch points should be seen as triggers to be considered by anyone involved in designing, operating or changing the service.
 
-The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in [user segments](user-needs#user-segments), [personas](personas), and [user stories](user-stories).
+The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in [user segments](user-segments), [personas](personas), and [user needs](user-needs).
 
 - [ ] INSERT SERVICE BLUEPRINT IMAGE
 
