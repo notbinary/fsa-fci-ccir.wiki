@@ -27,7 +27,7 @@ The FSA can shift some of the barriers to more efficient and collaborative worki
 * Efficiently manage the demands for inspection staff required at each plant and the effort required for data management.
 * Improve the perceived value of FCI by reconnecting the information collected from producers with the information they receive about the health and welfare of their stock.
 * Build on its centre of excellence in legal interpretation and policy definition that drives animal health & welfare and food safety in a constructive and proactive way.
-* Provide and support processes and tooling that are fit for purpose and fit for use, and that .
+* Provide and support processes and tooling that are fit for purpose and fit for use.
 
 
  
