@@ -9,4 +9,4 @@ These are the main candidates for user research. Research observations are synth
 
 [Personas](personas) for priority user segments are further elaborated with [user needs](user-needs). 
 
-[![User segments](uploads/user-segments.jpg)](uploads/user-segments.jpg)
+[![User segments](uploads/user-segments-map.jpg)](uploads/user-segments-map.jpg)
