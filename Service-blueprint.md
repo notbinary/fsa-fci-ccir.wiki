@@ -6,18 +6,34 @@ This blueprint gives an end-to-end view of everything that should be considered 
 
 The blueprint shows the touch points between activities that make up the service and the various components that enable those activities to happen. Touch points should be seen as triggers to be considered by anyone involved in designing, operating or changing the service.
 
-The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in [user segments](user-segments), [personas](personas), and [user needs](user-needs).
+The blueprint addresses a service-level view; the user-level experience is addressed elsewhere in [user segments](user-needs#user-segments), [personas](personas), and [user stories](user-stories).
+
+***
+
 
 - [ ] INSERT SERVICE BLUEPRINT IMAGE
 
-Click to go to the source file: INSERT LINK
+Click to open the source file:
+* Google Sheet: https://drive.google.com/open?id=1fZtoO5XwiRXRWqVu9PxRIqlIddudCojbYemQ-G0vxmk
+* MS Excel:
 
 
 ## Service lifecycle, stages, and activities
 
 Each row in the blueprint represents a stage or activity in the service lifecycle. They show the **'jobs to be done'** that make up how **Food Chain Information** and **Collection & Communication of Inspection Results** are delivered as part of a much longer sequence of activities **'from the farm to the fork'**.
 
+For the purpose of this discovery, service delivery means the FSA can support initiatives to trace:
+
+* Animal health and welfare where those animals form part of the food chain.
+* The safety of food through the food production system, and in particular the meat industry.
+
+To achieve these objectives and fulfill traceability regulations, the FSA plays a key role in:
+* Facilitating data collection from primary producers on the disease status of the holding of provenance
+*  and the collection of Food Chain Information
+
 - [ ] List key outcomes or questions answered through service delivery.  (Service Lead)
+
+
 - [ ] Summarise additional activities that relate to key (or spotlight) service components (Service Lead)
 
 Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonies), the blueprint has been designed around the following stages in the traceability journey:
@@ -30,7 +46,7 @@ Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonie
 - At the slaughterhouse (Post-mortem)
 - Reporting
 
-Note that subsequent stages are not covered in depth as they do not specifically relate to FCI and CCIR, but are included to provide a more complete map of how the data that enables animal health & welfare and food safety fits into a continuous traceability journey. 
+**Note.** Subsequent stages are are included to provide a more complete map of how the data that enables animal health & welfare and food safety fits into a continuous traceability journey, but are not covered in depth as they do not specifically relate to FCI and CCIR. 
 
 ## Enabling components
 Each column in the blueprint shows an enabling component, such as the user/stakeholder, governance, and the information and/or technology being used. It also shows any metrics and the constraints that should be taken into account when designing and operating the service.
