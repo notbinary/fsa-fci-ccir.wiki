@@ -1,7 +1,11 @@
 ## Definition 
 
+Food Chain Information (FCI) and Collection & Communication of Inspection Results (CCIR) are enabling components that should make it easier to track animal health & welfare and food safety. They are a means of capturing and communicating data in areas where the FSA is the competent authority. If capturing and communicating is done effectively and efficiently, the return journey - to trace where food has come from - should be made far easier.
 
-- [ ] Summary of why the service exists, who is involved and where it fits into organisational activity. (Service Lead)
+FCI and CCIR in this context are specifically focussed on the meat industry. For the FSA, the delivery of FCI and CCIR largely falls within its Field Operations and Operations Assurance areas.
+
+The service depends primarily on the cooperation of primary producers of animals intended for human consumption; food business operators with approval to run slaughterhouses; and FSA-deployed vets and meat hygiene inspectors. Outside these delivery-focussed stakeholders stands a wider ring of other: FSA centres of excellence, such as FSA Compliance & Legal; other government departments and non-government agencies, such as Defra, APHA and local authorities; third party assurance schemes, such as Red Tractor; and industry bodies.
+
 
 ## Mission
 For the purpose of this discovery, service delivery means the FSA can support initiatives to trace:
