@@ -9,6 +9,8 @@ User Needs are expressed commonly as follows:
 
 * (and sometimes, because...) 
 
+[![User needs by task flow](uploads/user-needs-by-task-flow.jpg)](uploads/user-needs-by-task-flow.jpg)
+
 ## User Needs by Key User Groups
 
 The above mapping illustrates needs for the 4 Key User Group.
