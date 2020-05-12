@@ -9,7 +9,7 @@
 
 ## Governance overview
 
-###Legislation
+### Legislation
 
 Food Chain Information (FCI) and the Collection & Communication of Inspection Results (CCIR) are legislated as part of much broader initiatives to manage risks to human health from food and to safeguard and improve the health and welfare of livestock intended for human consumption.
 
@@ -22,14 +22,16 @@ The [Legislation Tracking Matrix](https://drive.google.com/open?id=1aBmnyWnX6F6-
 
 
 
-###Operational governance and guidance
+### Operational governance and guidance
 Delivery of FCI and CCIR at a day-to-day implementation level is largely governed by:
 * Manual for Official Controls (MOC)
 * Meat Industry Guide (MIG).
+* Third party assurance schemes
 
 At the time of this discovery, both of these documents are owned and controlled by the FSA. However, responsibility for the Meat Industry Guide is intended to be transferred to industry in due course.
 
 **Manual for Official Controls**
+
 This discovery has focussed on the following chapters of the MOC:
 * [2.1 FCI and CCIR](https://drive.google.com/open?id=18GJKuA5aVlSEX9bAZkA_eJHltS6RhkeT) and associated annexes.
 * [2.2 Ante-mortem inspection](https://drive.google.com/open?id=1ZABpKl6Iqee0FwerJbOvMyWQZuPfF9xe) and associated annexes and forms.
@@ -38,14 +40,25 @@ This discovery has focussed on the following chapters of the MOC:
 
 
 **Meat Industry Guide**
+
 This discovery has focussed on the following chapters of the MIG:
 * [11 Acceptance & Slaughter of Animals](https://drive.google.com/open?id=1dLtOALQeIG8n1lt9CDTCV_K55jQnrnXC)
 * [16 Food Traceability](https://drive.google.com/open?id=1Ubi633tU2LUtVl0dEARV8D_S4xkReQwM)
 
 **Note.** Links to PDFs of the version used for research in this discovery.
 
+**Third party assurance schemes**
+Third party assurance schemes, such as Red Tractor and the AHDB's Pig Health scheme, provide targeted, typically species-specific, initiatives to improve the health and wellbeing of animals and/or the safety of food. They play an important part in enabling primary producers to address particular issues in the food chain, and in developing consumer confidence in the food they buy.
+
+The details of each of these schemes is beyond the scope of this discovery. However, they are noted here because they operate in the same space as FCI and CCIR, and typically come with their own set of criteria that may influence how a producer or food business operator carries out their processes and procedures. 
+
+In some cases, the level of information required to achieve assurance is sufficient to supplant the need to collect standalone FCI in particular, or may drive an FBO to collect a level of inspection result detail above and beyond the level stipulated by the FSA. This can have an impact on what information is then shared and communicated with relevant stakeholders and how it is received.
 
 
-- [ ] Identify key service components that have defined governance constraints  (Service Lead)
-- [ ] Summarise legal or similar status of service outputs (Service Lead)
+### Defined governance constraints and status of service outputs
+While FCI and CCIR are legislated for, and regulations are in place for specific activities and controlling specified conditions, the methods for collecting and managing data are not prescribed. The key constraint is clarifying who the competent authority is at a given stage in the traceability journey and understanding their policy and process for meeting the legal minimum.
+
+Responsibility for FCI and CCIR does not simply lie with the FSA as the competent authority. The law is clear that the Food Business Operator in particular plays a critical role in handling and communicating the data. The FSA therefore treads a fine line between facilitating and regulating the activities that deliver FCI and CCIR.
+
+In practice, this has meant that over time, the way FCI and CCIR have been delivered has largely been determined by individual FBOs and local practices. From a service design and analysis perspective this, combined with a lack of prescriptive good practice, all creates something of a challenge in determining the status of any outputs. That said, there is defined information that must be collected for each species and type of processing, and this provides a baseline for the outputs in whatever format it is delivered.
 
