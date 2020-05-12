@@ -1,8 +1,13 @@
 ## Operational context
 
+
+[ ] INSERT FCI & CCIR Service Value Chain image
+Click to open the source file: [FCI & CCIR in the Service Value Chain](https://drive.google.com/open?id=1xjPrsDvxkrkoee4go_s-DqkODZ2-QZlO)
+
 - [ ] Summarise service scope and where the service fits into the organisation's programme of business activities (Service Lead)
 - [ ] Summarise the operational structure, including high-level customer, staffing and transactional volumes of key service outputs (Service Lead)
 
+### Previous audits and reviews
 
 
 
@@ -28,7 +33,7 @@ Delivery of FCI and CCIR at a day-to-day implementation level is largely governe
 * Meat Industry Guide (MIG).
 * Third party assurance schemes
 
-At the time of this discovery, both of these documents are owned and controlled by the FSA. However, responsibility for the Meat Industry Guide is intended to be transferred to industry in due course.
+At the time of this discovery, the MOC and MIG are owned and controlled by the FSA. However, responsibility for the Meat Industry Guide is intended to be transferred to industry in due course.
 
 **Manual for Official Controls**
 
@@ -48,6 +53,7 @@ This discovery has focussed on the following chapters of the MIG:
 **Note.** Links to PDFs of the version used for research in this discovery.
 
 **Third party assurance schemes**
+
 Third party assurance schemes, such as Red Tractor and the AHDB's Pig Health scheme, provide targeted, typically species-specific, initiatives to improve the health and wellbeing of animals and/or the safety of food. They play an important part in enabling primary producers to address particular issues in the food chain, and in developing consumer confidence in the food they buy.
 
 The details of each of these schemes is beyond the scope of this discovery. However, they are noted here because they operate in the same space as FCI and CCIR, and typically come with their own set of criteria that may influence how a producer or food business operator carries out their processes and procedures. 
