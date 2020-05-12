@@ -18,23 +18,26 @@ Click to open the source file:
 * MS Excel:
 
 
-## Service lifecycle, stages, and activities
+## Service lifecycle, stages, and 'jobs to be done'
 
-Each row in the blueprint represents a stage or activity in the service lifecycle. They show the **'jobs to be done'** that make up how **Food Chain Information** and **Collection & Communication of Inspection Results** are delivered as part of a much longer sequence of activities **'from the farm to the fork'**.
+Each row in the blueprint represents a stage or activity in the service lifecycle. They show the **'jobs to be done'**, the activities that make up how **Food Chain Information** and **Collection & Communication of Inspection Results** are delivered as part of a much longer sequence of activities **'from the farm to the fork'**.
 
 For the purpose of this discovery, service delivery means the FSA can support initiatives to trace:
-
 * Animal health and welfare where those animals form part of the food chain.
 * The safety of food through the food production system, and in particular the meat industry.
 
 To achieve these objectives and fulfill traceability regulations, the FSA plays a key role in:
-* Facilitating data collection from primary producers on the disease status of the holding of provenance
-*  and the collection of Food Chain Information
+* **Facilitating data collection from primary producers** on the disease status of the holding of provenance.
+* **Conducting the inspections** that deliver species-specific data at the time of slaughter.
+* Working closely with food business operators to **manage, share, and distribute animal health and welfare information** that governs the progress of meat processing in each plant and **facilitates the tracing of food safety** from fork back to farm.
 
-- [ ] List key outcomes or questions answered through service delivery.  (Service Lead)
+To operate FCI and CCIR, the FSA also plays a role in:
+* Interpreting legislation and defining the policies that determine how animal health & welfare and food safety information is collected and managed.
+* Delivering model forms that outline the food chain information required from primary producers.
+* Determining and coordinating the inspection staff required at each plant, using Service Delivery Partner agreements to manage demand.
+* Operating and supporting some of the technical tooling used to store and process inspection results.
+* Facilitating the distribution of some, but not all, of the communication of inspection results.
 
-
-- [ ] Summarise additional activities that relate to key (or spotlight) service components (Service Lead)
 
 Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonies), the blueprint has been designed around the following stages in the traceability journey:
 
@@ -47,6 +50,8 @@ Based on research and analysis in [<discovery timeframe>](timeline-and-ceremonie
 - Reporting
 
 **Note.** Subsequent stages are are included to provide a more complete map of how the data that enables animal health & welfare and food safety fits into a continuous traceability journey, but are not covered in depth as they do not specifically relate to FCI and CCIR. 
+
+Activities that relate to operating the service are also included as 'jobs to be done'. These tend to run in parallel to the main service delivery.
 
 ## Enabling components
 Each column in the blueprint shows an enabling component, such as the user/stakeholder, governance, and the information and/or technology being used. It also shows any metrics and the constraints that should be taken into account when designing and operating the service.
