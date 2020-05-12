@@ -1,6 +1,6 @@
 - [ ] INSERT GRAPHIC - 2020-05-11 FCI & CCIR Timeline - Basic
 
-Click to go to the source file: [FCI & CCIR - basic service timeline](https://drive.google.com/open?id=1zw7vSZuQ7j-l-O1rkE_swq4lBryHYPgT)
+Click to open the source file: [Basic FCI & CCIR Service Timeline](https://drive.google.com/open?id=1aPd_Jrj_pZgNs2FSAHXXogvuRIwPzwZx)
 
 ## Understand the service timeline
 
@@ -16,7 +16,7 @@ Given that the focus of this discovery is on the data and how information is col
 ***
 - [ ] INSERT GRAPHIC 2020-05-11 FCI & CCIR TIMELINE, TRACEABILITY, REPORTING & TOUCHPOINTS
 
-Click to go to the source file: [FCI & CCIR Service Timeline and Traceability Touchpoints](https://drive.google.com/open?id=1r2kLdw4fhQTcqN-xE-B5_SHu0gk_7UD7)
+Click to open the source file: [FCI & CCIR Service Timeline and Traceability Touchpoints](https://drive.google.com/open?id=1AF0zzqF-YsWVbOHEEu8Ww0-7HJLgmryO)
 
 
 ### On the farm
@@ -48,14 +48,14 @@ Alongside the service timeline are a number of service management activities. Th
 
 - [ ] INSERT GRAPHIC 2020-05-11 FCI & CCIR TIMELINE TRACEABILITY SERVICE & CONTINUOUS IMPROVEMENT
 
-Click to go to the source file: [FCI & CCIR as a Service Timeline](https://drive.google.com/open?id=1qTTiTwhoOEsNV-4Bq60yQGkFTnFBqTIa)
+Click to open the source file: [FCI & CCIR as a Service](https://drive.google.com/open?id=1gwkaed0HAYhDv545KV5QRsIdbZ36igsO)
 
-###Support - Resolving problems quickly so that people can continue to get their job done:
+### Support - Resolving problems quickly so that people can continue to get their job done:
 * Having a defined approach for managing and resolving technology incidents. This currently focusses on the IRIS system.
 * Providing practical support to help people complete tasks and share knowledge and experience. This is largely driven by local and regional teams of vets and meat hygiene inspectors, and ways of working implemented by each FBO.
 
 
-###Improve - Ensuring the service continues to be fit for purpose:
-* Performance indicators and reports are clearly defined and have a defined purpose.
-* Data analysis is enabled with access to relevant information, and that information is reliable.
+### Improve - Ensuring the service continues to be fit for purpose:
+* Performance indicators and reports are clearly defined and have a defined purpose - Metrics that demonstrate how well the FSA is performing against FCI and CCIR objectives are currently very difficult to define. There is no clear ownership of FCI and CCIR as a defined set of actions with the inspection activities falling under the broader need to deliver field operations.
+* Data analysis is enabled with access to relevant information, and that information is reliable - Similarly, data analysis around the delivery of FCI and CCIR is limited partly by technology tooling that is not set up to make data transfer and re-use particularly easy, and also by the distributed nature of FCI and CCIR data collection and the onus on FBOs to define and implement many of the ways of working.
 
