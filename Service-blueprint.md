@@ -14,8 +14,8 @@ The blueprint addresses a service-level view; the user-level experience is addre
 - [ ] INSERT SERVICE BLUEPRINT IMAGE
 
 Click to open the source file:
-* Google Sheet: https://drive.google.com/open?id=1fZtoO5XwiRXRWqVu9PxRIqlIddudCojbYemQ-G0vxmk
-* MS Excel:
+* [Google Sheet format](https://drive.google.com/open?id=1fZtoO5XwiRXRWqVu9PxRIqlIddudCojbYemQ-G0vxmk)
+* MS Excel format (TO BE ADDED WHEN FINALISED WEDNESDAY 13/5/20)
 
 
 ## Service lifecycle, stages, and 'jobs to be done'
