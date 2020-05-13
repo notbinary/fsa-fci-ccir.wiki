@@ -12,11 +12,12 @@ The FSA can support initiatives within and outside the organisation to trace:
 * Animal health and welfare where those animals form part of the food chain, such as ongoing trend surveillance programmes.
 * The safety of food through the food production system, and in particular the meat industry.
 
+
 FCI and CCIR can be delivered, achieving at least the legislated minimum, and can overcome:
 * A geographically-dispersed user base of primary producers with a diverse range of operations.
-* Shared responsibility for handling and communicating data with food business operators with a broad scale of operations.
-* The current double-handling and manual data transfer.
-* The tendency to push data out rather than enable user pull.
+* Shared responsibility for handling and communicating data with food business operators who operate at varying scale across a broad spread of business models.
+* The current double-handling of information and frequent manual transfer of data.
+* The tendency to push information out rather than enable user pull of data.
 * The need to tread a fine line between facilitating and regulating official controls.
 
 
