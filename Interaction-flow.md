@@ -22,7 +22,7 @@ Images are available for download in a variety of sizes:
 ## Batch screen
 ### Data integrity
 **Pain**
-Mixed batch is being used incorrectly and over 90% of throughput on IRIS is marked as mixed batch. This is down to a number of factors mainly because user can speed up filling in IRIS by using this shortcut.
+* Mixed batch is being used incorrectly and over 90% of throughput on IRIS is marked as mixed batch. This is down to a number of factors mainly because user can speed up filling in IRIS by using this shortcut.
 
 **Opportunity**
 * All digital system: Automate some data such as dates and numbers based on previously completed information. This could be based off the "Batch ID/Load" + Approval number + date i.e. we know a batch of X species arrived on XX/XX/20XX date for XYZ plant.
