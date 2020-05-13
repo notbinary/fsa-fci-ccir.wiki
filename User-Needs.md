@@ -14,11 +14,12 @@ _Non-FSA:_
 
 User Needs are expressed commonly as follows: 
 * As a ...[User group]
-* I need ...
-* So that ...
+* I need ... [Access, support, tools, visibility etc.]
+* So that ...[Goal to be met]
 
 (and sometimes...) 
-* because...
+* when...[in these conditions]
+* because...[unique motive or pain]
 
 *** 
 ## As an Official Veterinarian...
