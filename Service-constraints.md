@@ -31,8 +31,8 @@ Constraint        | Description
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
-| Text. |
-| Text |
+| While user research has confirmed a real value and demand for inspection results data to assist with farm management and animal health improvements, there simply is no process or tracking in place to confirm how many primary producers are receiving inspection results data from their FBO. |
+| Although user research suggests that inspections results that might indicate the presence of a reportable disease or other major issue do generate responsive and timely action, the regulations do not stipulate any timescales for the communication of inspection results. <br>There is no metric to measure how often or how quickly primary producers receive information about the health and welfare of the animals sent for slaughter. |
 
 
 Constraint        | Description  
@@ -41,8 +41,9 @@ Constraint        | Description
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
-| Text. |
-| Text |
+| The traceability journey involves multiple consumers of the data at various points. The consumer at each point needs to be considered when designing the format and style of information being made available so that it can be easily taken on board and used as required. |
+| The FSA's lack of visibility of the information provided by FBOs to producers makes it difficult to drive standards or measure usability of the inspection results data it has captured.  |
+| The proliferation of FSA forms and alternative, FBO-devised ways of capturing FCI again makes it difficult to drive standards and consistency and to track whether information is fit for purpose and fit for use. Monitoring, such as it is, is largely dependent on anecdotal evidence and local responses.|
 
 
 Constraint        | Description  
@@ -51,8 +52,8 @@ Constraint        | Description
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
-| Text. |
-| Text |
+| Traceability data is being captured and stored in a number of different systems and locations with ownership split between the FSA and FBOs at different points in the journey. <br>There is also no one system of record; and no one piece of data is constant through the whole 'farm to fork' process meaning traceability is typically a complex process of piecing together food and animal history. |
+| The fragmented way data is collated also means there are ownership, technology and access management dependencies at each stage of the traceability journey. |
 
 
 Constraint        | Description  
@@ -61,18 +62,18 @@ Constraint        | Description
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
-| Text. |
-| Text |
+| On the surface, inspection results are being stored and can be reused via the IRIS system; FCI is managed inconsistently and the information that leaves the holding of provenance can easily become 'lost en route' depending on the path animals take to the abattoir and particularly where that involves passing through a livestock market. <br>However inspection results captured in IRIS and the information that producers may receive are not the same thing and there is no effective tracking in place to understand how inspection results are reprocessed by FBOs to meet their own requirements (e.g. providing the level of food provenance detail demanded by retailers and consumers). <br>Elements of raw data are available but there is a lack of coordination with meeting the legal obligation to keep producers informed.|
 
 
 Constraint        | Description  
 --- |  --- 
-**Tooling that enables data capture**| Data may be captured at any number of points in a process, and by any number of people and/or systems. Data capture tools should be fit for purpose and fit for use.
+**Tooling that enables data capture**| Data is being captured at a number of points in the process, and by any number of people and/or systems. Data capture tools should be fit for purpose and fit for use.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
-| Text. |
-| Text |
+| FCI is collected in an almost indeterminate number of ways. Although the FSA has produced model FCI forms and explained what information is required for each species, these are not prescriptive (and the regulations allow for data collection in paper and/or digital formats). <br>The way FCI is collected is either determined by the FBO and/or where third party assurance schemes provide alternative data collection tools and portals.  |
+| From the FSA's perspective, IRIS is the key tool for managing CCIR data. However it features predominantly towards the end of the FCI/CCIR journey and a wealth of paper-based methods, external digital systems, and part-manual/part-digital processes are involved to move animal health & welfare and food safety data from farm to slaughterhouse. <br>There are frequent opportunities for breakpoints in the data journey, particularly where data transfer between digital systems is performed by manual data entry.|
+| Data integrity is also undermined by the potential for different stakeholders to add, change, or remove pieces of information along the chain, not with any wrong intent, but simply because they have a different objective at that point in time. This makes true traceability all the more difficult to achieve.|
 
 
 Constraint        | Description  
@@ -101,8 +102,9 @@ Constraint        | Description
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
-| Text. |
+| The FCI/CCIR journey is made potentially more complex by the legislated distribution of responsibilities which mean collecting and communicating information is shared between the FSA and FBOs. Although this is functioning at an every day level and data is being collected and processed, the dis |
 | Text |
+
 
 Constraint        | Description  
 --- |  --- 
@@ -110,8 +112,10 @@ Constraint        | Description
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
-| Legislation cannot be changed in the short-term and is not a viable way of driving continuous improvement. Policy and process change that require the revision of government regulations and significantly extended timescales for implementation. |
-| Policy and business rule revisions at the FSA level could, and are, undertaken where required. These must be interpreted and communicated to FCI and CCIR stakeholders and those involved in meat plant inspections in a way that avoids ambiguity and misunderstanding. |
+| Legislation cannot be changed in the short-term and is not a viable way of driving incremental change or continuous improvement. Policy and process change that require the revision of government regulations create significantly extended timescales for implementation. | 
+| The current political context following the UK's departure from the European Union in January 2020 creates the potential for changes to legislation once agriculture returns to UK jurisdiction at the end of the transition period in December. Equally, there is scrutiny of farming standards as part of increased focus on new and existing export markets. The political and economic landscape in the wake of the Coronavirus pandemic which was ongoing at the time of this discovery is a further known unknown that mean it makes more sense to focus on areas that can more easily be changed. |
+| There is scope within the existing regulations to revise policy and business rule revisions at the FSA level. Policy change could be used to facilitate better uptake of new ways of working, to re-cast the FSA's relationships with the FCI and CCIR stakeholders, and to drive greater consistency in data management. |
+| There is also scope to leverage the FSA's internal centres of excellence and knowledge in legislation and policy in the areas of animal health & welfare and food safety traceability. |
 
 
 
