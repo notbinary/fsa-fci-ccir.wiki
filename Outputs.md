@@ -4,7 +4,7 @@
 
 - [Prioritised recommendations](recommendations)
 
-- [Discovery pack](/)
+- [Discovery pack](home)
 
 **Service**
 
