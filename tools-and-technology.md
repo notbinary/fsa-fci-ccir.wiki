@@ -1,4 +1,4 @@
-[WIP] Each tool is presented in the following format. Under each main heading are the tools that accompany that part of the process.
+Each tool is presented in the following format. Under each main heading are the tools that accompany that part of the process.
 
 # WHERE IN THE PROCESS
 ## JOB TO BE DONE
