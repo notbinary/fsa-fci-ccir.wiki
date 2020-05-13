@@ -10,7 +10,7 @@ Continuous improvement is a critical part of ensuring a service remains fit for 
 ### KPIs and Metrics
 Although there are legislated requirements to collate and manage FCI and CCIR, there are no apparent key performance indicators in place to determine whether those obligations are being met and to what extent.
 
-The way responsibility for collecting and communicating inspection data is largely determined by the working environment and practices in place at the FBO plant, and the lack of any apparent need for FBOs to share with the FSA any of the reports they distribute to primary producers or last known keepers, means there is no readily available statistics to track the delivery of CCIR.
+The way responsibility for collecting and communicating inspection data is largely determined by the working environment and practices in place at the FBO plant, and the lack of any apparent need for FBOs to share with the FSA any of the reports they distribute to primary producers or last known keepers, means there are no readily available statistics to track the delivery of CCIR.
 
 The Broiler Report, where data is passed from FBOs to the Contracts & SLA Team for processing and forwarding to APHA, is the only part of inspection results communication that can be tracked and measured.
 
