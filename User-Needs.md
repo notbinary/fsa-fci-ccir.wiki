@@ -14,7 +14,7 @@ _Non-FSA:_
 
 User Needs are expressed commonly as follows: 
 * As a ...[User group]
-* I need ... [Access, support, tools, visibility etc.]
+* I need ... [Access, support, tools, etc.]
 * So that ...[Goal to be met]
 
 (and sometimes...) 
