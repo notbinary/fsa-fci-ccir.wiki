@@ -17,6 +17,7 @@ The above mapping illustrates user needs and key pain points for the 4 Key User 
 _FSA:_
 * Official Veterinarians (OV's) [INSERT SKIP LINK]
 * Meat Hygiene Inspectors (MHI's) [INSERT SKIP LINK]
+[Meat Hygiene Inspectors (MHI's)](#meat-hygiene-inspectors-(MHI's))
 https://github.com/notbinary/fsa-fci-ccir/wiki/User-Needs#as-a-meat-hygiene-inspector
 
 _Non-FSA:_
