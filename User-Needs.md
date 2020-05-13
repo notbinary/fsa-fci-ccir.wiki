@@ -47,19 +47,22 @@ _At Post Mortem (PM) Checks_
 ### I need...
 
 - [ ] To communicate abnormal AM results to meat hygiene inspectors working on the line, so that they are prepared to process high volumes of rejections, contamination or to detain certain carcasses. 
-   > `PAIN POINT:` Text goes here. 
-- [ ] To 
-- [ ] To 
-- [ ] To 
+   > `PAIN POINT:` A busy abattoir with lorries arriving regularly gives the OV few opportunities to leave the lairage to attend the line to speak to MHI's or inspect detentions (avg. 2-3 times a shift). Ov's must also change overalls for hygiene reasons. 
+- [ ] Oversight of the work of MHI’s conducting post mortem inspections, so that I can be satisfied that official controls are being met, because I am legally responsible for all FSA inspection work at my site. 
+- [ ] To inspect and 'sign-off' any detained carcasses, with their appropriate identifying batch, producer or ID intact, so that any decision can be recorded later against the correct producer in IRIS.
 ***
 _At Data Entry_
 ### I need...
 
-- [ ] To have ....
-- [ ] To access...
-- [ ] To communicate...
-- [ ] To communicate ... 
-   > `PAIN POINT:` Text goes here. 
+- [ ] To protect time away from the lairage during my shift for the input of Ante Mortem and Post Mortem inspection results to IRIS, so that the FBO and FSA have a complete record of AM & PM checks in a timely fashion and I don't need to take work home.
+   > `PAIN POINT:` In a busy abattoir with lorries arriving regularly, the OV has little opportunity to leave the lairage to conduct office paperwork until the end of their shift / start of the next.
+- [ ] To trust that the PM data recorded from the MHI's and collected and provided to me later by the FBO is accurate and free of mistakes, omissions or manipulation.
+   > `PAIN POINT:` Condition tallies are often handled by FBO's and supplied later to the OV for input to IRIS. Data can suffer input errors, have been incorrectly transposed, or been actively tampered with. Some FSA teams use the office Daybook to record a back up reference.
+- [ ] To quickly, easily or automatically enter AM & PM data into IRIS so that I can reduce OV time needed for paperwork and deliver timely FSA data to the FBO (and producer).
+- [ ] To easily and efficiently enter data into IRIS where there are multiple farmers animals processed per shift so that it is feasible to report CCIR back to individual farmers. 
+   > `PAIN POINT:` Iris usability encourages the much quicker use of data entry by ‘daily batch’ entry, resulting in a loss of true traceability and making the data meaningless to farmers. 
+- [ ] IRIS input fields to match the CCIR as I receive it (from MHI’s or FBO), so that I don’t have to make manual calculations or conversions and save time entering data and reduce input errors. 
+   > `PAIN POINT:` Where FBO capture systems are relied on (e.g. hellenic) PM data is handed to MHI's in printouts. These tables / reports often vary in layout from the fields, rows and totals in IRIS and may require 'adding up'.
 ***
 _At communicating CCIR to Farms_
 ### I need...
