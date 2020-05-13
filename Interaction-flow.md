@@ -1,6 +1,6 @@
 The interaction flow is an "as-is" look at how IRIS works for an OV inputting FCI and CCIR information. In addition to the user journey,it highlights pain points and opportunities within the interface and overall user experience.
 
-[![IRIS interaction flow diagram.](uploads/iris/IRIS_user_flow_Med.jpg)](uploads/iris/IRIS_user_flow_med.jpg)
+[![IRIS interaction flow diagram.](uploads/iris/IRIS_user_flow_Med.jpg)](uploads/iris/IRIS_user_flow_Med.jpg)
 
 
 Images are available for download in a variety of sizes:
