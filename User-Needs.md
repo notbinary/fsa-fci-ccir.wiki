@@ -1,4 +1,15 @@
 ## User Needs
+### User Needs by Key User Groups
+The following mapping illustrates user needs and key pain points for the 4 Key User Groups, and where they occur along the FCI-CCIR task flow.
+
+_FSA:_
+* [Official Veterinarians (OV's)](#as-an-official-veterinarian)
+* [Meat Hygiene Inspectors (MHI's)](#as-a-meat-hygiene-inspector)
+_Non-FSA:_
+* [Food Business Operators (FBO's) (or Abattoirs)](#as-a-food-business-operator)
+* [Farmers / Primary Producers](#as-a-farmer--primary-producer)
+
+[![User needs by task flow](uploads/user-needs-by-task-flow.jpg)](uploads/user-needs-by-task-flow.jpg)
 
 User Needs are expressed commonly as follows: 
 * As a ...[User group]
@@ -7,19 +18,6 @@ User Needs are expressed commonly as follows:
 
 (and sometimes...) 
 * because...
-
-[![User needs by task flow](uploads/user-needs-by-task-flow.jpg)](uploads/user-needs-by-task-flow.jpg)
-
-## User Needs by Key User Groups
-
-The above mapping illustrates user needs and key pain points for the 4 Key User Groups, and where they occur along the FCI-CCIR task flow.
-
-_FSA:_
-* [Official Veterinarians (OV's)](#as-an-official-veterinarian)
-* [Meat Hygiene Inspectors (MHI's)](#as-a-meat-hygiene-inspector)
-_Non-FSA:_
-* [Food Business Operators (FBO's) (or Abattoirs)](#as-a-food-business-operator)
-* [Farmers / Primary Producers](#as-a-farmer--primary-producer)
 
 *** 
 ## As an Official Veterinarian...
