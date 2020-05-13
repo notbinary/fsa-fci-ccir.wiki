@@ -11,9 +11,25 @@ Outputs include [personas](#about-personas) and user journey maps.
 
 ## Research Methods
 
-### Identifying users
+## Identifying users 
 
-- [ ] Summarise how users were identified and segments prioritised (User Research Lead)
+### Identifying Audience Segments
+In the 1st week of discovery, the project team met to identify and hypothesise all the different user groups potentially connected to FCI - CCIR. 
+Primary, secondary and stakeholder audiences were identified [INSERT LINK] and segments prioritised for user research. 
+In the first half of this session we considered the following to identify user groups:
+* What types of contexts they work in (relevant variability)?
+* What the national picture is / location of the work?
+* What variances occur by species?
+* What variances in relationships between user groups exist (e.g. Producer-FBO size and commercials)?
+
+### Identifying Research Interview Targets
+In the second half of the session we continued to prioritise user groups for research based on 
+* What they can tell us about (reasonable insights to issues of interest)?
+* What is their proximity to FCI-CCIR data tasks (creating / handling / consuming)?
+* What is their likely availability?
+* Who can inform us (act as proxies) for other important but hard to reach audiences?
+* Who wears more than one hat / can inform us in multiple topics?
+* Who is a first hand witness vs. removed from daily reality?
 
 ### Methods used
 
