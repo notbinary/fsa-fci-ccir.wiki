@@ -5,7 +5,8 @@ User Needs are expressed commonly as follows:
 * I need ...
 * So that ...
 
-* (and sometimes, because...) 
+(and sometimes...) 
+* because...
 
 [![User needs by task flow](uploads/user-needs-by-task-flow.jpg)](uploads/user-needs-by-task-flow.jpg)
 
@@ -14,22 +15,31 @@ User Needs are expressed commonly as follows:
 The above mapping illustrates user needs and key pain points for the 4 Key User Groups, and where they occur along the FCI-CCIR task flow.
 
 _FSA:_
-* Official Veterinarians (OV's)
-* Meat Hygiene Inspectors (MHI's)
+* Official Veterinarians (OV's) [INSERT SKIP LINK]
+* Meat Hygiene Inspectors (MHI's) [INSERT SKIP LINK]
 
 _Non-FSA:_
-* Food Business Operators (FBO's) (or Abattoirs)
-* Farmers / Primary Producers
+* Food Business Operators (FBO's) (or Abattoirs) [INSERT SKIP LINK]
+* Farmers / Primary Producers [INSERT SKIP LINK]
 
 ## As an Official Veterinarian...
 ### I need...
-
 _On Arrival_
 - [ ] To be provided with complete FCI information by the FBO, so that I can conduct my ante mortem checks and uphold movement, welfare and food safety laws.
 - [ ] To be able to request additional FCI or related information from the farmer/producer via the FBO, so that incomplete or questionable items are clarified or investigated. 
 - [ ] To review producer FCI declarations containing drug withdrawal and animal fitness details so that I can assess (pre-AM checks) suitability for slaughter and food chain. 
 - [ ] To make the abattoir aware of any animal(s) at risk of destruction due to late or missing FCI, so that they can obtain this from the producer and avoid costly disposal of the animal(s).
-- PAIN POINT - Animals with missing FCI must be temporarily housed in the lairage or slaughtered and the meat detained. This creates a welfare, operational and data management overhead for the OV and FBO. 
+   > `PAIN POINT:` Animals with missing FCI must be temporarily housed in the lairage or slaughtered and the meat detained. This creates a welfare, operational and data management overhead for the OV and FBO. 
+
+***
+### I need...
+_Ante Mortem (AM) Checks_
+- [ ] To identify the correct animals as submitted in FCI or movement documents so that the correct information is recorded against carcasses (traceability).
+- [ ] To identify any welfare issues arising at the primary producer or at the abattoir so that enforcement can be applied.
+- [ ] To identify any animal condition or apparent disease that may affect food safety or meat quality so that unsafe meat is removed from production.
+- [ ] To record antemortem inspection notes against the correct consignment of animals (producer and unload time) so that I can input the correct data later in IRIS.
+- [ ] A consistent and convenient way to record my notes, observations and complete official AM record forms in the Lairage environment
+- [ ] To display/communicate my antemortem decision (signature) to abattoir staff, so that animals cleared for slaughter can be processed.
 
 # From here is placeholder copy - to be revised
 
