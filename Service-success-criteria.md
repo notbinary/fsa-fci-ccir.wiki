@@ -4,6 +4,7 @@
 Success criteria are the outcomes of a process or task that enable a 'job to be done', and that meets the stakeholder's expectations and objectives.
 
 The service blueprint includes the success criteria for the 'jobs to be done' at each stage of FCI and CCIR journey.
+
 Service-level success criteria address the broader potential outcomes of improving the service.
 
 ## Identified service success criteria
