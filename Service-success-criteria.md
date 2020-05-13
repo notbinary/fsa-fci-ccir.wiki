@@ -21,15 +21,14 @@ FCI and CCIR can be delivered, achieving at least the legislated minimum, and ca
 * The need to tread a fine line between facilitating and regulating official controls.
 
 
-The FSA can shift some of the barriers to more efficient and collaborative working in a complex space, and:
+The FSA can shift some of the barriers to more efficient and collaborative working in a complex legislative and operational space:
 * Facilitate, rather than hinder, data collection from primary producers and ensure the defined minimum information on on the disease status of the holding of provenance is collected.
 * Conduct the inspections that remove unfit meat from the food chain while delivering species-specific data at the time of slaughter.
 * Improve the working relationship with food business operators to manage, share, and distribute animal health and welfare information that governs the progress of meat processing in each plant and facilitates the tracing of food safety from fork back to farm.
 * Efficiently manage the demands for inspection staff required at each plant and the effort required for data management.
 * Improve the perceived value of FCI by reconnecting the information collected from producers with the information they receive about the health and welfare of their stock.
-* Build on its centre of excellence in legal interpretation and policy definition that drives animal health & welfare and food safety in a constructive and proactive way.
+* Build on its centres of excellence in legal interpretation and policy definition to drive animal health & welfare and food safety in a constructive and proactive way.
 * Provide and support processes and tooling that are fit for purpose and fit for use.
-
 
  
 
