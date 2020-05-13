@@ -12,14 +12,16 @@ Constraints could be:
 * **Known knowns** - Things we know will have an impact and can clearly define.
 * **Known unknowns** - Things we know will have an impact but can't clearly define at the moment.
 
+
+
 ## Identified service constraints
 [![Service value chain](uploads/service/20200513_FCI_and_CCIR_Tracing_service_constraints.png)](uploads/service/20200513_FCI_and_CCIR_Tracing_service_constraints.png)
 
 Click to open the source file: [Tracing FCI and CCIR service constraints](https://drive.google.com/open?id=1tyQUCWQ2J9hvNPcKYK-TAi8RBxvzFUqD)
 
-Stage        | Activity           | Constraint    
---- | --- | --- 
-**Manage legislation, policy & business rules**| Define <organisation> policy & procedures | Policy and process change may require the revision of government regulations and significantly extended timescales for implementation. 
+Constraint        | Description  
+--- |  --- 
+**Policies & strategies that enable traceability**| TEXT HERE Policy and process change may require the revision of government regulations and significantly extended timescales for implementation. 
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
