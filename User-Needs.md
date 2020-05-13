@@ -17,6 +17,7 @@ The above mapping illustrates user needs and key pain points for the 4 Key User 
 _FSA:_
 * Official Veterinarians (OV's) [INSERT SKIP LINK]
 * Meat Hygiene Inspectors (MHI's) [INSERT SKIP LINK]
+https://github.com/notbinary/fsa-fci-ccir/wiki/User-Needs#as-a-meat-hygiene-inspector
 
 _Non-FSA:_
 * Food Business Operators (FBO's) (or Abattoirs) [INSERT SKIP LINK]
@@ -84,19 +85,18 @@ _On Arrival_
 ***
 _At Ante Mortem (AM) Checks_
 ### I need...
-- [ ] To have ....
-- [ ] To access...
-- [ ] To communicate...
-- [ ] To communicate ... 
-   > `PAIN POINT:` Text goes here. 
+- [ ] To be made aware (by the OV) if a consignment with a suspected high rate of disease is arriving on the line, so that I can be prepared to identify and process high volumes of rejections without slowing down the line.
+   > `PAIN POINT:` A busy OV may or may not be able to communicate AM results or suspected high disease rates to the MHI ahead of that batch's arrival on the line since this data is stored offline on clipboards (AM1-4) until later that day.
+- [ ] Consistent conditions lists by species and where possible consistent recording methods, so that work I do in one plant is comparable and easily repeatable in another site.
+   > `PAIN POINT:` FSA conditions lists have undergone revisions but roll outs were inconsistent and local variations persist. FBO's can also configure hellenic input screens differently to each other. Some items may have a dedicated clicker in one plant but captured in 'other' in another. 
 ***
 _At Post Mortem (PM) Checks_
 ### I need...
 
-- [ ] To have ....
-- [ ] To access...
-- [ ] To communicate...
-- [ ] To communicate ... 
+- [ ] To be aware where one batch of animals ends and another begins, so that I can maintain a corresponding record of condition tallies against the correct consignment or animal.
+- [ ] To identify and act on the conditions I observe quickly so that I remove risky material from human consumption as a priority.
+- [ ] To maintain a line of sight (or otherwise correlate) any carcass to its offal or head at any time so that I can maintain complete disease record to the right animal (cattle and pigs only).
+- [ ] To a quick and simple way to record conditions, so that the act of recording does not compromise or compete with removing unsafe meat. 
    > `PAIN POINT:` Text goes here. 
 ***
 _At Data Entry_
