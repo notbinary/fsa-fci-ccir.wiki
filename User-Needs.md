@@ -21,17 +21,19 @@ _Non-FSA:_
 * Food Business Operators (FBO's) (or Abattoirs)
 * Farmers / Primary Producers
 
-# From here is placeholder copy - to be revised
-
-Link example [stakeholder mapping](users-and-stakeholder#user-segments)
-
 ## As an Official Veterinarian...
 ### I need...
 
-- [ ] To have ....
-- [ ] To access...
-- [ ] To communicate...
+_On Arrival_
+- [ ] To be provided with complete FCI information by the FBO, so that I can conduct my ante mortem checks and uphold movement, welfare and food safety laws.
+- [ ] To be able to request additional FCI or related information from the farmer/producer via the FBO, so that incomplete or questionable items are clarified or investigated. 
+- [ ] To review producer FCI declarations containing drug withdrawal and animal fitness details so that I can assess (pre-AM checks) suitability for slaughter and food chain. 
+- [ ] To make the abattoir aware of any animal(s) at risk of destruction due to late or missing FCI, so that they can obtain this from the producer and avoid costly disposal of the animal(s).
+- PAIN POINT - Animals with missing FCI must be temporarily housed in the lairage or slaughtered and the meat detained. This creates a welfare, operational and data management overhead for the OV and FBO. 
 
+# From here is placeholder copy - to be revised
+
+Link example [stakeholder mapping](users-and-stakeholder#user-segments)
 
 ## As a Meat Hygiene Inspector...
 ### I need...
