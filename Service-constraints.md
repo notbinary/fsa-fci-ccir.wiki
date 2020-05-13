@@ -27,7 +27,7 @@ To deliver a successful service, the objective would then be to turn the directi
 
 Constraint        | Description  
 --- |  --- 
-**Data that enables food standards**| TEXT HERE
+**Data that enables food standards**| Accurate, authentic, and timely data is a key tool in delivering initiatives to protect and improve animal health & welfare and food safety.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
@@ -37,7 +37,7 @@ Constraint        | Description
 
 Constraint        | Description  
 --- |  --- 
-**Data that can be consumed**| TEXT HERE
+**Data that can be consumed**| Data has no real value if it can't be associated with creating better understanding, and/or informing better decisions. To allow that it must be usable in a way that is accessible to one or more defined audiences.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
@@ -47,7 +47,7 @@ Constraint        | Description
 
 Constraint        | Description  
 --- |  --- 
-**Data that can be accessed**| TEXT HERE
+**Data that can be accessed**| Data has reduced value if it can't be accessed in a way that is relevant and readily available to one or more defined audiences.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
@@ -57,7 +57,7 @@ Constraint        | Description
 
 Constraint        | Description  
 --- |  --- 
-**Data that can be stored and reused**| TEXT HERE
+**Data that can be stored and reused**| Data is the raw material that combines to create information. Data has enhanced value if it can be maintained and can be repurposed to serve multiple information needs.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
@@ -67,7 +67,7 @@ Constraint        | Description
 
 Constraint        | Description  
 --- |  --- 
-**Tooling that enables data capture**| TEXT HERE
+**Tooling that enables data capture**| Data may be captured at any number of points in a process, and by any number of people and/or systems. Data capture tools should be fit for purpose and fit for use.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
@@ -77,7 +77,7 @@ Constraint        | Description
 
 Constraint        | Description  
 --- |  --- 
-**Tooling that enables data creation**| TEXT HERE
+**Tooling that enables data creation**| Data may be created at any number of points in a process, and by any number of people and/or systems, and in any number of formats. Data creation tools should be fit for purpose and fit for use. They should be proportionate to the job to be done.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
@@ -87,7 +87,7 @@ Constraint        | Description
 
 Constraint        | Description  
 --- |  --- 
-**Procedures that enable information gathering**| TEXT HERE
+**Procedures that enable information gathering**| Consistency in the way processes are completed allows for greater re-use and less time realigning and reinterpreting the outputs. Well-designed processes take variables, such as differences in working environment, knowledge, and skill levels, into account.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
@@ -97,7 +97,7 @@ Constraint        | Description
 
 Constraint        | Description  
 --- |  --- 
-**Processes that enable legislative compliance**| TEXT HERE
+**Processes that enable legislative compliance**| Well-defined processes should facilitate the adoption of good practice and behaviours that mean compliance with regulations happens more as a matter of course than by having to enforce ways of working or chase up breaches.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
@@ -106,12 +106,12 @@ Constraint        | Description
 
 Constraint        | Description  
 --- |  --- 
-**Policies & strategies that enable traceability**| TEXT HERE Policy and process change may require the revision of government regulations and significantly extended timescales for implementation. 
+**Policies & strategies that enable traceability**|  Processes and procedures should enable initiatives that deliver on specific policies and broader strategies in the organisation. Maintaining this relationship flow from high-level strategy to everyday activity helps to lower barriers and enable focus on delivering traceability. 
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
-| Legislation cannot be changed in the short-term and is not a viable way of driving continuous improvement. |
-| Policy and business rule revisions at the FSA level could, and are, undertaken where required. These must be interpreted and communicated to field operations and those involved in meat plant inspections in a way that avoids ambiguity and misunderstanding. |
+| Legislation cannot be changed in the short-term and is not a viable way of driving continuous improvement. Policy and process change that require the revision of government regulations and significantly extended timescales for implementation. |
+| Policy and business rule revisions at the FSA level could, and are, undertaken where required. These must be interpreted and communicated to FCI and CCIR stakeholders and those involved in meat plant inspections in a way that avoids ambiguity and misunderstanding. |
 
 
 
