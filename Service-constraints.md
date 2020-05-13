@@ -13,6 +13,10 @@ Constraints could be:
 * **Known unknowns** - Things we know will have an impact but can't clearly define at the moment.
 
 ## Identified service constraints
+- [INSERT TRACING SERVICE CONSTRAINTS IMAGE]
+
+Click to open the source file: [Tracing FCI and CCIR service constraints](https://drive.google.com/open?id=1tyQUCWQ2J9hvNPcKYK-TAi8RBxvzFUqD)
+
 Stage        | Activity           | Constraint    
 --- | --- | --- 
 **Manage legislation, policy & business rules**| Define <organisation> policy & procedures | Policy and process change may require the revision of government regulations and significantly extended timescales for implementation. 
