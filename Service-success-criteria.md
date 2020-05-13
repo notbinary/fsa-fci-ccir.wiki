@@ -31,5 +31,9 @@ The FSA can shift some of the barriers to more efficient and collaborative worki
 * Build on its centres of excellence in legal interpretation and policy definition to drive animal health & welfare and food safety in a constructive and proactive way.
 * Provide and support processes and tooling that are fit for purpose and fit for use.
 
+The FSA can clearly articulate the purpose and value of FCI and CCIR, and:
+* Ensure it can deliver its legislative obligations while playing a constructive and collaborative role in any future Livestock Information Service.
+* Leverage the opportunities presented by the Operations Transformation Programme to re-imagine ways of delivery, and engagement with a complex mix of stakeholders.
+
  
 
