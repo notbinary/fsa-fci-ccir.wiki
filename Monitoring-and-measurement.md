@@ -27,6 +27,8 @@ Inspection data is being captured in IRIS, allowing for some measurement of insp
 ### Data analysis
 Detailed analysis currently depends on extracting information from IRIS. There is no integration or automated data transfer with PowerBI which is the preferred data analysis tool in Field Operations. 
 
+Reporting on timesheets and charging data, which is managed via PowerBI, is run regularly to support charging processes. Although charging is out of the scope of this discovery, it does provide some insight into completed inspection work and the deployment of inspection staff. However, time spent on administration and data handling is not chargeable to the FBO and is typically recorded as non-working time.
+
 
 ## Future ways of working
 
