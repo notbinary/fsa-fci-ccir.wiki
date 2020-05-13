@@ -28,19 +28,21 @@ To deliver a successful service, the objective would then be to turn the directi
 
 ### Service constraints and analysis
 
-Constraint        | Description  
+Constraint        | **Data that enables food standards**  
 --- |  --- 
-**Data that enables food standards**| Accurate, authentic, and timely data is a key tool in delivering initiatives to protect and improve animal health & welfare and food safety.
+Description| Accurate, authentic, and timely data is a key tool in delivering initiatives to protect and improve animal health & welfare and food safety.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
 | While user research has confirmed a real value and demand for inspection results data to assist with farm management and animal health improvements, there simply is no process or tracking in place to confirm how many primary producers are receiving inspection results data from their FBO. |
 | Although user research suggests that inspections results that might indicate the presence of a reportable disease or other major issue do generate responsive and timely action, the regulations do not stipulate any timescales for the communication of inspection results. <br><br>There is no metric to measure how often or how quickly primary producers receive information about the health and welfare of the animals sent for slaughter. |
 
+***
 
-Constraint        | Description  
+
+Constraint        | **Data that can be consumed**  
 --- |  --- 
-**Data that can be consumed**| Data has no real value if it can't be associated with creating better understanding, and/or informing better decisions. To allow that it must be usable in a way that is accessible to one or more defined audiences.
+Description| Data has no real value if it can't be associated with creating better understanding, and/or informing better decisions. To allow that it must be usable in a way that is accessible to one or more defined audiences.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
@@ -49,9 +51,12 @@ Constraint        | Description
 | The proliferation of FSA forms and alternative, FBO-devised ways of capturing FCI again makes it difficult to drive standards and consistency and to track whether information is fit for purpose and fit for use. Monitoring, such as it is, is largely dependent on anecdotal evidence and local responses.|
 
 
-Constraint        | Description  
+***
+
+
+Constraint        | **Data that can be accessed**  
 --- |  --- 
-**Data that can be accessed**| Data has reduced value if it can't be accessed in a way that is relevant and readily available to one or more defined audiences.
+Description| Data has reduced value if it can't be accessed in a way that is relevant and readily available to one or more defined audiences.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
@@ -59,18 +64,23 @@ Constraint        | Description
 | The fragmented way data is collated also means there are ownership, technology and access management dependencies at each stage of the traceability journey. |
 
 
-Constraint        | Description  
+***
+
+
+Constraint        | **Data that can be stored and reused*  
 --- |  --- 
-**Data that can be stored and reused**| Data is the raw material that combines to create information. Data has enhanced value if it can be maintained and can be repurposed to serve multiple information needs.
+Description| Data is the raw material that combines to create information. Data has enhanced value if it can be maintained and can be repurposed to serve multiple information needs.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
 | On the surface, inspection results are being stored and can be reused via the IRIS system; FCI is managed inconsistently and the information that leaves the holding of provenance can easily become 'lost en route' depending on the path animals take to the abattoir and particularly where that involves passing through a livestock market. <br><br>However inspection results captured in IRIS and the information that producers may receive are not the same thing and there is no effective tracking in place to understand how inspection results are reprocessed by FBOs to meet their own requirements (e.g. providing the level of food provenance detail demanded by retailers and consumers). <br><br>Elements of raw data are available but there is a lack of coordination with meeting the legal obligation to keep producers informed.|
 
+***
 
-Constraint        | Description  
+
+Constraint        | **Tooling that enables data capture**  
 --- |  --- 
-**Tooling that enables data capture**| Data is being captured at a number of points in the process, and by any number of people and/or systems. Data capture tools should be fit for purpose and fit for use.
+Description| Data is being captured at a number of points in the process, and by any number of people and/or systems. Data capture tools should be fit for purpose and fit for use.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
@@ -79,19 +89,24 @@ Constraint        | Description
 | Data integrity is also undermined by the potential for different stakeholders to add, change, or remove pieces of information along the chain, not with any wrong intent, but simply because they have a different objective at that point in time. This makes true traceability all the more difficult to achieve.|
 
 
-Constraint        | Description  
+***
+
+
+Constraint        | **Tooling that enables data creation**  
 --- |  --- 
-**Tooling that enables data creation**| Data may be created at any number of points in a process, and by any number of people and/or systems, and in any number of formats. Data creation tools should be fit for purpose and fit for use. They should be proportionate to the job to be done.
+Description| Data may be created at any number of points in a process, and by any number of people and/or systems, and in any number of formats. Data creation tools should be fit for purpose and fit for use. They should be proportionate to the job to be done.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
 | The FCI/CCIR journey is made potentially more complex by the legislated distribution of responsibilities which mean collecting and communicating information is shared between the FSA and FBOs. <br><br>Although this is functioning at an every day level and data is being collected and processed, it appears to only happening at a very localised level and is entirely dependent on the tools (both manual and digital) in place at each slaughterhouse and the approach taken to collect information from primary producers.| |
 | There does not appear to be any one constant factor in place through the traceability journey, including any one data element that progresses intact from farm to fork. The journey from farm to fork can be a combination of any number of stakeholders, geographic locations, pieces of information, processes and operating procedures, and manual or digital tools. To increase the success of traceability, data needs to be seen as the constant factor; tools need to be scaleable to be relevant, and consistent wherever practical.|
 
+***
 
-Constraint        | Description  
+
+Constraint        | **Procedures that enable information gathering**  
 --- |  --- 
-**Procedures that enable information gathering**| Consistency in the way processes are completed allows for greater re-use and less time realigning and reinterpreting the outputs. Well-designed processes take variables, such as differences in working environment, knowledge, and skill levels, into account.
+Description| Consistency in the way processes are completed allows for greater re-use and less time realigning and reinterpreting the outputs. Well-designed processes take variables, such as differences in working environment, knowledge, and skill levels, into account.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
@@ -99,18 +114,21 @@ Constraint        | Description
 |There does not appear to be any one constant factor in place through the traceability journey, including any one data element that progresses intact from farm to fork. The journey from farm to fork can be a combination of any number of stakeholders, geographic locations, pieces of information, processes and operating procedures, and manual or digital tools. To increase the success of traceability, data needs to be seen as the constant factor; processes and operating procedures need to be scaleable to be relevant, and consistent wherever practical.  
 
 
-Constraint        | Description  
+Constraint        | **Processes that enable legislative compliance**  
 --- |  --- 
-**Processes that enable legislative compliance**| Well-defined processes should facilitate the adoption of good practice and behaviours that mean compliance with regulations happens more as a matter of course than by having to enforce ways of working or chase up breaches.
+Description| Well-defined processes should facilitate the adoption of good practice and behaviours that mean compliance with regulations happens more as a matter of course than by having to enforce ways of working or chase up breaches.
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
 | The FCI/CCIR journey is made potentially more complex by the legislated distribution of responsibilities which mean collecting and communicating information is shared between the FSA and FBOs. <br><br>Although this is functioning at an every day level and data is being collected and processed, it appears to only happening at a very localised level and is entirely dependent on the processes in place at each slaughterhouse. <br><br>This is where the FSA is in the position of treading a fine line between facilitating compliance and regulating those who need to comply. Our research suggests that the perception of the FSA on the ground can frequently be that of being there to regulate rather than to enable. This may be somewhat unfair given that all stakeholders stand to benefit from improved compliance and better animal health & welfare and food safety. |
 
 
-Constraint        | Description  
+***
+
+
+Constraint        | **Policies & strategies that enable traceability**  
 --- |  --- 
-**Policies & strategies that enable traceability**|  Processes and procedures should enable initiatives that deliver on specific policies and broader strategies in the organisation. Maintaining this relationship flow from high-level strategy to everyday activity helps to lower barriers and enable focus on delivering traceability. 
+Description|  Processes and procedures should enable initiatives that deliver on specific policies and broader strategies in the organisation. Maintaining this relationship flow from high-level strategy to everyday activity helps to lower barriers and enable focus on delivering traceability. 
 
 | Service Analysis                                             |
 | ------------------------------------------------------------ |
