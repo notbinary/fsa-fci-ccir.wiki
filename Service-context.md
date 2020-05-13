@@ -124,7 +124,7 @@ This discovery has focussed on the following chapters of the MIG:
 * [11 Acceptance & Slaughter of Animals](https://drive.google.com/open?id=1dLtOALQeIG8n1lt9CDTCV_K55jQnrnXC)
 * [16 Food Traceability](https://drive.google.com/open?id=1Ubi633tU2LUtVl0dEARV8D_S4xkReQwM)
 
-**Note.** Links go to PDFs of the version used for research in this discovery.
+**Note.** Links go to PDFs of the version used for research in this discovery (March-May 2020).
 
 **Third party assurance schemes**
 
