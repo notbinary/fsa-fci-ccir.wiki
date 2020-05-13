@@ -18,8 +18,8 @@ User Needs are expressed commonly as follows:
 * So that ...[Goal to be met]
 
 (and sometimes...) 
-* when...[in these conditions]
-* because...[unique motive or pain]
+* When...[In specified conditions]
+* Because...[Specific motive or pain]
 
 *** 
 ## As an Official Veterinarian...
