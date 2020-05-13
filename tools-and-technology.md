@@ -216,13 +216,29 @@ Used in back-office FSA thin client in-plant.
   * Making the system available on tablets and mobile devices could improve the entering of data by OVs.
 
 ### Hellenic
-
+Hellenic has a direct link into IRIS for the purposes of CCIR. Findings recorded on the line by MHIs will be fed into IRIS. We heard that "when it works, it's great". A sentiment that has been echoed about the use of Hellenic on the line too. We also heard that the feed had gone down a few years ago meaning that some of the data may have been lost/incorrectly entered. This would certainly have caused more work for the OVs during data entry. From interviews it seems the issue was not discovered immediately, and once it had been Hellenic did not have an incentive (financial or pressure from the FBO) to fix it.
 
 # Feeding back to source
 ## FBO
 ### CSV via email
+Used by: **FSA (creator)/FBO (consumer)**
+Each night IRIS sends the FBO the completed FCI/CCIR results in a CSV format. This is a SQL scheduled job. This is how the data is returned to the FBO.
+#### Pains
+* It is then down to the FBO to return results to the farmers/producers. Our research suggests that this is not happening very often.
+
+#### Opportunities
+* This has proven that feedback can be automated. This method could be extended to bring farmers/producers directly into the feedback loop by allowing third-party applications to build connections to IRIS via an API.
 
 ## Farmer/Producer
 ### Fax or email over missing data
+Used by **Farmers/Producers (creators)/OVs(consumer)**
+If the farmer/producer hands in an incompleted or incorrect FCI, the OV will not allow the batch to be slaughtered. And a request for this updated will be given to the origin of the livestock for this missing or correct information. This will be returned via email or fax to the OV.
 
 ### Verbal feedback
+Used by: **Farmers/Producers/OVs**
+As the farmer does not usually receive feedback from the FBO, in some instances they will ask the OV for feedback if animals were not slaughtered. This will occur when the farmer/producer is delivering animals in the plant's lairage or in the FSA office.
+#### Pains
+* The farmers/producers are not receiving information from the FBO or the FSA directly.
+#### Opportunities
+* There is demand from farmers and producers to receive this information.
+
