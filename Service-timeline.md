@@ -14,6 +14,7 @@ Given that the focus of this discovery is on the data and how information is col
 
 ***
 
+## Linking the service timeline to traceability
 
 [![Timeline, traceability, reporting and touchpoints](uploads/service/20200511_fci_and_ccir_timeline_traceability_reporting_and_touchpoints.png)](uploads/service/20200511_fci_and_ccir_timeline_traceability_reporting_and_touchpoints.png)
 
