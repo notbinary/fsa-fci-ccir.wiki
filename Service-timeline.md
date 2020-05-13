@@ -1,5 +1,7 @@
 - [ ] INSERT GRAPHIC - 2020-05-11 FCI & CCIR Timeline - Basic
 
+![uploads/service/20200511_fci_and_ccir_basic_timeline.png](uploads/service/20200511_fci_and_ccir_basic_timeline.png)
+
 Click to open the source file: [Basic FCI & CCIR Service Timeline](https://drive.google.com/open?id=1aPd_Jrj_pZgNs2FSAHXXogvuRIwPzwZx)
 
 ## Understand the service timeline
@@ -11,7 +13,6 @@ It presents the traceability lifecycle with a service design lens. This breaks a
 Although the scope for this discovery extends only from 'On the farm' to 'At the slaughterhouse', the timeline shows subsequent stages up to the consumer to provide context and to emphasize that FCI and CCIR are a key part of a much longer traceability journey that has multiple drivers and influencers.
 
 Given that the focus of this discovery is on the data and how information is collated and communicated, the timeline allows us to track where, when and how pieces of information are being handled and maintained and put them in the context of specific user groups, their environment, and their objectives at a given moment in time. The timeline also helps us to identify the break points where data integrity can be lost and the consequences for end-to-end traceability.
-
 
 ***
 - [ ] INSERT GRAPHIC 2020-05-11 FCI & CCIR TIMELINE, TRACEABILITY, REPORTING & TOUCHPOINTS
@@ -38,7 +39,6 @@ Post-mortem inspection (typically conducted by Meat Hygiene Inspectors or Poultr
 
 ### Reporting
 Once post-mortem inspection data has been collected there is a legal requirement to communicate it. The operation of the reporting stage is difficult to define due to it being largely determined by local practices at the FBO level and the maturity of how data is both collected and shared between inspection teams and the FBO.
-
 
 ***
 

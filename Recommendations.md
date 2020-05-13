@@ -5,14 +5,14 @@ These recommendations should be considered in light of the approaches set out by
 
 ## Recommendation 1
 
-- ***Headline action***
+**Headline action**
 
   1. Action
-  2. Acion
+  2. Action
 
   ### Goals 
 
-  *"Headline goal* 
+  *Headline goal* 
 
   * Note 
 
@@ -33,14 +33,14 @@ These recommendations should be considered in light of the approaches set out by
 
 ## Recommendation 2
 
-***Headline action***
+**Headline action**
 
 1. Action
-2. Acion
+2. Action
 
 ### Goals 
 
-*"Headline goal* 
+*Headline goal* 
 
 * Note 
 
@@ -61,14 +61,14 @@ These recommendations should be considered in light of the approaches set out by
 
 ## Recommendation 3
 
-***Headline action***
+**Headline action**
 
 1. Action
-2. Acion
+2. Action
 
 ### Goals 
 
-*"Headline goal* 
+*Headline goal* 
 
 * Note 
 
