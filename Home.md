@@ -8,7 +8,7 @@ The discovery [goal](scope) is to review the way data is captured and recorded f
 
 The aim is to understand opportunities to improve compliance with regulatory requirements, particularly for the accessibility and communication of sufficient, reliable and useful data within the food supply chain. 
 
-This will support the definition ad description of a minimum viable product (internal) and partnership opportunities (external) to improve compliance. 
+This will support the definition and description of a minimum viable product (internal) and partnership opportunities (external) to improve compliance. 
 
 ***
 
