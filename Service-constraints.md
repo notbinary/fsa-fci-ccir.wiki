@@ -25,6 +25,9 @@ This approach helps us to link the disparate factors from people, technology, pr
 
 To deliver a successful service, the objective would then be to turn the direction of the constraints flow; to work on incremental changes around each constraint and to track service improvement over time.
 
+
+### Service constraints
+
 Constraint        | Description  
 --- |  --- 
 **Data that enables food standards**| Accurate, authentic, and timely data is a key tool in delivering initiatives to protect and improve animal health & welfare and food safety.
