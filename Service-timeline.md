@@ -18,7 +18,6 @@ Given that the focus of this discovery is on the data and how information is col
 
 Click to open the source file: [FCI & CCIR Service Timeline and Traceability Touchpoints](https://drive.google.com/open?id=1AF0zzqF-YsWVbOHEEu8Ww0-7HJLgmryO)
 
-
 ### On the farm
 The animal and food traceability journey starts with the primary producer. 'On the farm' is included in the scope of this discovery because FCI is completed when the producer sends their animals for slaughter, either direct to the abattoir or through a market or collection centre. The producer has a relationship with the FSA at this point, either directly by accessing FSA-published forms or via a Food Business Operator requesting FCI and additional animal health information.
 
