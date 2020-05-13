@@ -1,7 +1,6 @@
 ## Operational context
 
-
-[ ] INSERT FCI & CCIR Service Value Chain image
+[![Service value chain](uploads/service/20200512_fci_and_ccir_service_value_chain.png)](uploads/service/20200512_fci_and_ccir_service_value_chain.png)
 
 Click to open the source file: [FCI and CCIR in the Service Value Chain](https://drive.google.com/open?id=1xjPrsDvxkrkoee4go_s-DqkODZ2-QZlO)
 

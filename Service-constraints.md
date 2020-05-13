@@ -13,7 +13,7 @@ Constraints could be:
 * **Known unknowns** - Things we know will have an impact but can't clearly define at the moment.
 
 ## Identified service constraints
-- [INSERT TRACING SERVICE CONSTRAINTS IMAGE]
+[![Service value chain](uploads/service/20200513_FCI_and_CCIR_Tracing_service_constraints.png)](uploads/service/20200513_FCI_and_CCIR_Tracing_service_constraints.png)
 
 Click to open the source file: [Tracing FCI and CCIR service constraints](https://drive.google.com/open?id=1tyQUCWQ2J9hvNPcKYK-TAi8RBxvzFUqD)
 
