@@ -67,7 +67,7 @@ Description| Data has reduced value if it can't be accessed in a way that is rel
 ***
 
 
-Constraint        | **Data that can be stored and reused*  
+Constraint        | **Data that can be stored and reused**
 --- |  --- 
 Description| Data is the raw material that combines to create information. Data has enhanced value if it can be maintained and can be repurposed to serve multiple information needs.
 
