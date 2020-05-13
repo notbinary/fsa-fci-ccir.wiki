@@ -15,10 +15,9 @@ User Needs are expressed commonly as follows:
 The above mapping illustrates user needs and key pain points for the 4 Key User Groups, and where they occur along the FCI-CCIR task flow.
 
 _FSA:_
-* Official Veterinarians (OV's) [INSERT SKIP LINK]
-* Meat Hygiene Inspectors (MHI's) [INSERT SKIP LINK]
-[Meat Hygiene Inspectors (MHI's)](#meat-hygiene-inspectors-(MHI's))
-https://github.com/notbinary/fsa-fci-ccir/wiki/User-Needs#as-a-meat-hygiene-inspector
+* [Official Veterinarians (OV's)](#as-an-official-veterinarian)
+* [Meat Hygiene Inspectors (MHI's)](#as-a-meat-hygiene-inspector)
+
 
 _Non-FSA:_
 * Food Business Operators (FBO's) (or Abattoirs) [INSERT SKIP LINK]
