@@ -1,5 +1,3 @@
-WORK IN PROGRESS. TO BE COMPLETED 13/5/20
-
 ## Service stakeholders 
 
 The complex nature of FCI and CCIR and the way responsibility for data resides with internal and external stakeholders at different points in the journey from farm to fork means that it makes more sense to identify **primary** and **secondary stakeholders**.
@@ -11,9 +9,6 @@ The service stakeholders identified for this discovery have been sub-divided alo
 
 For each stakeholder, the mapping describes their role and influence on the service, and their objective or interest in ensuring the service operates successfully.
 
-- [ ] Insert stakeholder mapping image 
-- [ ] Link to mapping document
-
 ### Primary stakeholders
 
 | Stakeholder            | Role                                                                                              | Influence/Objective                                                                                                                                                                                                                                                                                                                 |
@@ -23,11 +18,24 @@ For each stakeholder, the mapping describes their role and influence on the serv
 | Official Veterinarian  | Conducts arrival and ante-mortem inspections. <br>Approves or rejects meat for human consumption. | **Influence:** Determines the progress of the food production process.<br>**Influence:** Key channel for communication between the FSA and FBO.<br>**Objective:** Use FCI data to determine food safety processes and outcomes.<br>**Objective:** Use CCIR data to approve food for human consumption and ensure safety of the food chain.          |
 | Meat Hygiene Inspector | Conducts post-mortem inspections.<br>Supports the OV as required.                                 | **Influence:** Determines the quality and consistency of CCIR data.<br>**Objective:** Ensure unfit meat does not enter the food chain.                                                                                                                                                                                                      |
 
-### Secondary stakeholders
+### Secondary stakeholders (Internal)
+| Stakeholder              | Role                                                                  | Influence/Objective                                                                                                                                                                                                          |
+|--------------------------|-----------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| FSA Field Operations     | Owns the inspection service.                                          | Manages the inspection service on the ground.<br>Implements operations business change.                                                                                                                                      |
+| FSA Operations Assurance | Supports operations.<br>Manages the engagement with external parties. | Manages the communication of the Broiler Report to APHA.<br>Manages the relationship with the Service Delivery Partner.<br><br>Manages business planning activities.                                                         |
+| FSA Legal                | Legislative expertise.                                                | Provides governance and policy direction to manage compliance.                                                                                                                                                               |
+| FSA IT / FSA Digital     | Owns the technology infrastructure.                                   | Manages and supports the technology that supports inspections.                                                                                                                                                               |
+| FSA Revenue & Accounting | Owns the charging process.                                            | Captures and uses inspection timesheet data to charge FBOs for services.<br>Captures data that tracks resources and time spent on inspection activities.<br>Captures data that indicates the costs of operating inspections. |
 
-| Stakeholder | Role | Influence / Objective |
-| --- | --- |--- |
-|             |      |                       |
-|             |      |                       |
-|             |      |                       |
+### Secondary stakeholders (External)
+| Stakeholder                   | Role                                                                                     | Influence/Objective                                                                                                                                                                                  |
+|-------------------------------|------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| APHA                          | Animal & Plant Health Agency                                                             | Key stakeholder in managing animal health and welfare.<br>Consumer of CCIR data.<br>Engaged in the Livestock Information Service programme.                                                          |
+| AHDB                          | Agriculture & Horticulture Development Board                                             | Key stakeholder in managing assurance schemes, such as Pig Health.<br><br>Consumer of CCIR data.<br>Leading the Livestock Information Service programme for Defra.                                   |
+| Defra                         | Department for the Environment, Food & Rural Affairs.                                    | Owns legislation and regulations in England and Wales that govern parts of the traceability journey.<br>Engages FSA to conduct inspections on its behalf.                                            |
+| UK devolved administrations   | Scottish Government and FSS;<br>Welsh Parliament;<br>Northern Ireland Assembly and DAERA | Responsible for devolved agriculture policy, either partly or in full.<br>Operates in the same space as the FSA and needs to coordinate efforts on occasion.                                         |
+| Third party assurance schemes | Owns the charging process.                                                               | Provides additional or alternative criteria to collecting and communicating animal health & welfare and food traceability data.<br>May provide alternative tools for collecting and processing data. |
+| NFU                           | National Farmers Union                                                                   | Represents primary producers and the farming industry.                                                                                                                                               |
+
+
 
