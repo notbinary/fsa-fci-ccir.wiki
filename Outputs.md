@@ -10,7 +10,7 @@
 
 - [Definition](service-definition) (including vision, goals and objectives)
 - [Service blueprint](service-blueprint) 
-- [Metrics](volume-metrics)
+- [Metrics](volume-and-metrics)
 - [Alignment](service-context) within business context
 - [Constraints](service-constraints) (including [[policy and legislation]](service-definition#))
 - [Legislation Matrix](https://drive.google.com/open?id=1aBmnyWnX6F6-W1fwgLWLwbgzJMiaymL3KbN78aUG8o4)
