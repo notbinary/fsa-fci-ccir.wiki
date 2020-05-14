@@ -28,10 +28,10 @@ Inspection data is being captured in IRIS, allowing for some measurement of insp
 
 Detailed analysis currently depends on extracting information from IRIS. There is no integration or automated data transfer with PowerBI which is the preferred data analysis tool in Field Operations and elsewhere across the FSA. 
 
-### Delivery time and effort
-Reporting on timesheets and charging data, which is delivered via PowerBI, is run regularly to support charging processes. 
+### Delivery time, effort and cost
+Reporting on timesheets and charging data, which is captured in the Timesheeting system, processed via the Charging system, and reported on via PowerBI, is run regularly to support charging processes. 
 
-Although charging is out of the scope of this discovery, it does provide some insight into completed inspection work and the deployment of inspection staff. However, time spent on administration and data handling is not chargeable to the FBO and is typically recorded as non-working time. It is difficult therefore to put a true cost on the effort of collecting and communicating FCI and CCIR data, and the time and resources spent on data management activities. 
+Although charging is out of the scope of this discovery, it does provide some insight into completed inspection work and the deployment of inspection staff. It is also the only clear way of putting any kind of cost on running inspections as a service. However, time spent on administration and data handling is not chargeable to the FBO and is typically recorded as non-working time. It is difficult therefore to put a true cost on the effort of collecting and communicating FCI and CCIR data, and the time and resources spent on data management activities. 
 
 ### Business planning, surveillance and trend-spotting
 The current data does not effectively support business planning, animal health and welfare surveillance initiatives, and the identification of local, regional or national trends. 
