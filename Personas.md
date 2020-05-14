@@ -19,7 +19,7 @@ _External to FSA Personas_
 
 Roles, context goals and pain points for primary user segments are outlined below.
 
-## Official Veterinarian - Ivan
+## Ivan - Official Veterinarian (OV)
    `"Food safety, welfare, disease - it all stops with me."`
 ### Role & Responsibility
 - [ ] Receiving and checking FCI from Farmer (via FBO).
@@ -40,7 +40,7 @@ Roles, context goals and pain points for primary user segments are outlined belo
 - [ ] IRIS data entry - painfully slow by producer batch, precious little time for for data entry.
 - [ ] FBO hostility at times, objecting to my decisions and I have to be authoritative.
 
-## Meat Hygiene Inspector - Clare
+## Clare - Meat Hygiene Inspector (MHI)
    `"My job is physical and fast paced. I have to be focussed"`
 ### Role & Responsibility
 - [ ] Conduct post mortem inspections.
@@ -62,7 +62,7 @@ Roles, context goals and pain points for primary user segments are outlined belo
 - [ ] Having to convert FBO PM data reports to align with IRIS input fields.
 - [ ] Suspect tampering/errors in FBO PM data.
 
-## FBO Abattoir Manager - Neil
+## Neil - Abattoir Manager (FBO)
    `"We're here to run our business, not the FSA's business."`
 ### Role & Responsibility
 - [ ] Maintain efficient slaughter operations (line speed, staffing, hygiene, admin, etc.)
@@ -83,7 +83,7 @@ Roles, context goals and pain points for primary user segments are outlined belo
 - [ ] Data in FSA report isn't attributable to a producer (recorded by day totals) so I can't use it to charge the right farmer for rejections.
 - [ ] Paying for expensive FSA staff to do manual data entry.
 
-## Farmer (Cattle & Sheep) - Jeff
+## Jeff - Farmer (Cattle & Sheep)
    `"Farming is not a desk job. I need more feedback, not red tape."`
 ### Role & Responsibility
 - [ ] Responsible for welfare and health of animal at farm and in transit.
@@ -93,37 +93,35 @@ Roles, context goals and pain points for primary user segments are outlined belo
 - [ ] Observe drug treatment withdrawal limits.
 - [ ] Declare disease or movement restrictions.
 ### Context & Technology
-- [ ] Content
-- [ ] Content
-- [ ] Content
-- [ ] Content
+- [ ] Physical outdoor job, away from office PC, no printer, smartphone increasingly used.
+- [ ] Familiar with DEFRA movement forms (but never seen a MOC / MIG).
+- [ ] Self professed luddite but growing interest in apps and online tools to manage farm admin and reduce paperwork.
 ### Primary Goals
-- [ ] Content
-- [ ] Content
-- [ ] Content
+- [ ] Turn a profit (carcass weight & grade) amid a competitive market.
+- [ ] Fulfil my legal obligations when selling for slaughter (avoid fines or detained carcasses).
+- [ ] Monitor my herds' health (assess my rearing practices on productivity).
 ### Pain Points
-- [ ] Content
-- [ ] Content
-- [ ] Content
-- [ ] Content
+- [ ] Non-standard forms - The financial consequences of me missing / ticking the wrong FCI box can be huge.
+- [ ] It's a rare bonus if I get a 'health report' back. Even rarer for it to be useful. I get nothing from markets at all.
+- [ ] Distrustful of FBOs trying to pass on bogus charges and costs that are not my doing.
 
-## Ops Manager Poultry Producer-Processor - Saskia
+
+## Saskia - Ops Manager (Large Poultry Plant)
    `"I need better quality data, quicker and more of it."`
 ### Role & Responsibility
-- [ ] Content
-- [ ] Content
-- [ ] Content
-- [ ] Content
+- [ ] Centrally gather data from agri-managers at rearing sheds daily (inc. health & FCI)
+- [ ] Devise optimal weekly kill plans (managing bird age, condition, drug withdrawal periods).
+- [ ] Monitor slaughter data in near real time, feedback to producer and react quickly to pivot production plan.
 ### Context & Technology
-- [ ] Content
-- [ ] Content
-- [ ] Content
-- [ ] Content
+- [ ] Highly data driven, office based, expert spreadsheet literacy.
+- [ ] Access to own full lifecycle of data, (from hatchery to slaughter).
+- [ ] Produce large printed FCI and kill plan packs for FSA (mismatched maturity)
+- [ ] Provide and maintain hellenic digital terminals for MHI's to enter PM data.
 ### Primary Goals
-- [ ] Content
-- [ ] Content
-- [ ] Content
+- [ ] Maintain tight traceability - reduce potential scale and cost of product recalls.
+- [ ] Monitoring large data sets for the smallest of productivity gains (rearing and health).
+- [ ] Meet/exceed quality and welfare agreements for assurance schemes and retail clients.
 ### Pain Points
-- [ ] Content
-- [ ] Content
-- [ ] Content
+- [ ] FSA's digital immaturity, holding us back from fully digitising our methods and tools.
+- [ ] Slow turnaround of data, we have to collect our own in parallel to remain reactive to supply quality or welfare issues.
+- [ ] Condition ID and/or recording inconsistencies between FSA teams - training issue.
