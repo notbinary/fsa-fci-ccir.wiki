@@ -11,6 +11,7 @@ _Non-FSA:_
 * [Farmers / Primary Producers](#as-a-farmer--primary-producer)
 
 [![User needs by task flow](uploads/user-needs-by-task-flow.jpg)](uploads/user-needs-by-task-flow.jpg)
+[Download as PDF](uploads/user-needs-by-task-flow.pdf)
 
 User Needs are expressed commonly as follows: 
 * As a ...[User group]
