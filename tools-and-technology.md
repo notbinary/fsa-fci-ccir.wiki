@@ -42,6 +42,8 @@ The content of the model documents used by third parties to include the FCI requ
 * Branding FSA branding to the forms will make them look more official and professional.
 * Communicating to producers/farmers, and FBOs that the FCI is an important document would improve relations with these stakeholders and could lead to more reliable data.
 
+***
+
 ### ARAMS (Animal Reporting and Movement Service) form
 Used by: **Farmers/Producers/FBOs**
 The ARAMS form is a third party form that must also be completed by farmers/producers for the purposes of movement tracking. This is a professional looking form that is clearly laid out. The FCI is marked specifically on the form and is a series of declarations to be signed and dated by the person completing. It contains the same information as the other FCI forms. The full form content can be found alongside the FCI model documents in the FCI (Forms Comparison page)[Forms-Comparison].
@@ -56,6 +58,7 @@ The ARAMS form is a third party form that must also be completed by farmers/prod
 * Use of an API for FCI completion could feed directly into ARAMS and back to IRIS.
 * The style and stardardised elements and layout of the form could be used as a starting point to stardardising any FSA forms.
 
+***
 
 ### Third party apps
 #### AgriWebb & NLMD (by Shearwell Data Ltd)
@@ -69,15 +72,20 @@ NLMD is used for movement and online records.
 ### Pains
 * No integration with FSA systems, users may be duplicating work if they are also completing a paper FCI form.
 * As far as our research shows, there is little to no dialogue between these companies (these are two of the larger farming app developers).
+
 ### Opportunities
 * Integration with IRIS/FSA system could make this easier for users to complete and there provide more accurate data.
 * Opportunity to leverage the bigger software providers - by pushing FCI and providing a method of integration for providers, they could use this as a selling point and increase the digitisation of FCI data (using an API).
   * An API would be the way to go with this, as third-parties could build the integrations and users can continue to use the apps and software they currently use.
 
+***
+
 ### Market document 
 Used by: **Farmers/Producers**
 A third-party document based on the model documents. However, the format and design can be completely different. In the example we were given the market document was little more than a plain paper with information printed on it.
+
 ![Market form](uploads/tools/form_Market.jpg)
+
 #### Pains
 * Inconsistent format means that OVs have to search for the pertinent information, it is not easily available at a glance and therefore will add seconds to data entry. These seconds could build up into a significant amount of time over the course of a day and week.
 * Inconsistent format allows for data to be missed from the form whether the current form or updated forms. 
@@ -85,6 +93,8 @@ A third-party document based on the model documents. However, the format and des
 
 ### Opportunities
 * Encourage in the first instance, markets to adopt standardised FSA forms.
+
+***
 
 # Arrival at plant
 ## Confirm incoming livestock
@@ -103,6 +113,8 @@ A card (usually a laminated sheet) in front of each pen that is completed by the
 
 ![An example pen card form](uploads/tools/pen_card.jpg)
 
+***
+
 ## Communicate findings to inspectors on the line
 ### FCI
 Used by: **OV**
@@ -115,6 +127,8 @@ The FCI is used to check the incoming animals against that stated, ensure all an
 Used by: **OV/MHI** 
 We heard anecdotely that some OVs will communicate certain findings down the line to inspectors, sometimes by shouting sometimes by texting. This will be specific information for inspectors to keep an eye out for.
 
+***
+
 # Ante-Mortem Inspection
 ### Ante-Mortem inspection record sheet & clipboard
 FSA form, completed by the OV, transferred to the back office for entry into IRIS. We heard this could be a legacy instrument. There is not a requirement to complete this form, it is used as an aide memoire for OVs.
@@ -126,6 +140,8 @@ As with the above ante-mortem inspection recording sheets, the OV will use a var
 #### Pains
 * None standard notebooks.
 * There is an obvious risk to data integrity here that we are relying on an individual to remember specifics of what they saw during a long shift and seeing potentially thousands of beasts.
+
+***
 
 # Post-Mortem Inspection
 ## Collect data
@@ -146,14 +162,20 @@ A very rudimentary board with clickers attached (a hand tally counter bolted to 
 * Digitally connect to feed into IRIS
 * Work with FBOs to give standard set of options, making implementation more straightforward and transferable between plants.
 
+***
+
 ### Chinagraph pencil and laminated sheet
 Used by: **MHI**
 The chinagraph pencil and laminated sheets are used by insepctors on the line to record any findings. They are used because of the in-plant conditions and will not degrade or become unusable like paper would.
+
 #### Pains
 * User must leave position on the line, depending on the set-up of their station, in order to fill this in.
 * FBOs can come around and collect data and wipe clean - increasing handovers and degrigateing the data integrity.
+
 #### Opportunities
 * Tried and tested technology for use in-plant, on the line.
+
+***
 
 ### Terminals with third-party software (Hellenic)
 Used by: **MHI/FBO**
@@ -177,11 +199,15 @@ We heard only positive things during our interviews with OVs and MHIs.
 * By working closely with Hellenic, the FSA may be able to influence the data that is collected.
 * While only two FBOs use Hellenic, they have a very high throughput, and so digital data collection could be trialled in these plants to prove whether or not the data integrity is improved.
 
+***
+
 ### Clipboard + FSA printed forms
 Used by: **MHI**
 The clipboard and printed forms will be near to the line. The MHI will have to step away from their station in order to complete this. It is an analogue solution and the forms may be legacy (this was suggested to us during a user interview).
 #### Pains
 * With many other methods of on-the-line data collection, this data can be collected by the FBO staff, handled and handed back as a printed out spreadsheet for entry to IRIS by the OV. This could impact the data integrity.
+
+***
 
 ### Whiteboard
 Used by: **MHI**
@@ -190,28 +216,37 @@ Much like the other analogue systems found on the line, the white board is used 
 * FBO can collect data and then wipe it before the data is recorded by FSA or entered. Data can be lost, and we heard in some cases that it can be entered from memory after the fact - impacting the data integrity.
 * FSA does not control the boards.
 
+***
+
 # Recording data
 ## Moving the data from line to back-office
 ### Paper form and clipboard & clicker boards to whiteboards
 As stated earlier, the data can be collected by FBO staff for entry into their systems before it is handed back to the FSA staff. This is not good as the data integrity can suffer. It is then uncontrolled and is open to tampering and unnecessary human error. If the OV collects the data directly from the line there are still extra hand-offs created. Data can become corrupted and therefore unreliable when copying down by hand and moving to different formats. This may not be a reliable method of moving data.
+
 #### Pains
 * FBO handling data unnecessarily.
 * No standard way of working.
+
 #### Opportunities
 * Introduce standard operating procedures in relation to the collection and transport of data between the line and back office. A Standardised approach to this would encourage good working practices for FSA staff.
 * Encourage FBOs not to handle this data before the FSA has had it.
+
+***
 
 ### Spreadsheet
 Used by: **OV (supplied by FBO)**
 Data goes from one of the above methods into an FBO system. The data is then printed out by the FBO and handed back to the OV for entry into IRIS.
 
-![An example of a spreadsheet supplied to OVs from the FBO of line data captured](uploads/tools/fbo_ccir_spreadsheet.jpg)
+![An example of a spreadsheet supplied to OVs from the FBO of line data captured](uploads/tools/fbo_ccir_spreadsheet_headers.jpg)
 
 #### Pains
 * The format of the spreadsheets is in a format that does not easily correlate to IRIS. This makes the OV's job more difficult.
 
 #### Opportunity
 * By taking control of the data, the integrity and reliability of it could be improved.
+
+***
+
 ## Entering data into FSA (IRIS) system
 ### IRIS
 Used by: **OV, FSA staff**
@@ -230,8 +265,12 @@ Used in back-office FSA thin client in-plant.
   * Minor improvements to the UI could make for a better experience
   * Making the system available on tablets and mobile devices could improve the entering of data by OVs.
 
+***
+
 ### Hellenic
 Hellenic has a direct link into IRIS for the purposes of CCIR. Findings recorded on the line by MHIs will be fed into IRIS. We heard that "when it works, it's great". A sentiment that has been echoed about the use of Hellenic on the line too. We also heard that the feed had gone down a few years ago meaning that some of the data may have been lost/incorrectly entered. This would certainly have caused more work for the OVs during data entry. From interviews it seems the issue was not discovered immediately, and once it had been Hellenic did not have an incentive (financial or pressure from the FBO) to fix it.
+
+***
 
 # Feeding back to source
 ## FBO
@@ -244,10 +283,14 @@ Each night IRIS sends the FBO the completed FCI/CCIR results in a CSV format. Th
 #### Opportunities
 * This has proven that feedback can be automated. This method could be extended to bring farmers/producers directly into the feedback loop by allowing third-party applications to build connections to IRIS via an API.
 
+***
+
 ## Farmer/Producer
 ### Fax or email over missing data
 Used by **Farmers/Producers (creators)/OVs(consumer)**
 If the farmer/producer hands in an incompleted or incorrect FCI, the OV will not allow the batch to be slaughtered. And a request for this updated will be given to the origin of the livestock for this missing or correct information. This will be returned via email or fax to the OV.
+
+***
 
 ### Verbal feedback
 Used by: **Farmers/Producers/OVs**
