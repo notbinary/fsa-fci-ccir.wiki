@@ -63,7 +63,7 @@ Team        | Metric           | Finding  |
 |               | March          | 144,654,608   |        85,991,440       |  85,031,812 |
 
 ### Number of broiler reports
-The Broiler Directive requires specific reporting on poultry to be collected and distributed. This is the only inspection data that is passed back from the FBO via OVs to the FSA. It is then prepared and forward to APHA by the FSA Operations Assurance (Contracts & SLA Team).
+The Broiler Directive requires specific reporting on poultry to be collected and distributed. This is the only inspection data where the FSA has a direct role in communicating it to the relevant stakeholder; in this case, the data is passed back to FSA Operations Assurance (Contracts & SLA Team) who forward it as a report to APHA.
 
 | Year | Month    | No. of reports |
 |------|----------|----------------|
