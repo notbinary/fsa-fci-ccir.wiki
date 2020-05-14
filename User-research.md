@@ -1,3 +1,5 @@
+# Research Approach 
+
 User research is conducted to understand
 
 - How key roles interact with the service
@@ -8,8 +10,6 @@ User research is conducted to understand
 - Opportunities to improve the service
 
 Outputs include [personas](#about-personas) and user journey maps.
-
-## Research Methods 
 
 ## Identifying users 
 
@@ -31,7 +31,7 @@ In the second half of the session we continued to prioritise user groups for res
 * Who wears more than one hat / can inform us in multiple topics?
 * Who is a first hand witness vs. removed from daily reality?
 
-### Methods used
+## Research Methods
 The primary research for this discovery occurred during the early days of April 2020 Covid Lockdown. This provided some opportunities and challenges for reaching target user groups.
 
 Our primary method was:
@@ -40,15 +40,25 @@ Our primary method was:
 
 We were unable to conduct:
 - [ ] Contextual Observation (shadowing)
-- [ ] Reach some external user groups who were engaged with the Covid-19 effort or affected by self isolating staff shortages e.g. farmer & FBO representatives.
- 
-LINK TO SCRIPTS LOCATION
+- [ ] Sufficient direct interviews with external users (Farmers or FBO's)
 
+We found it difficult to recruit external user groups who were busily engaged with the Covid-19 effort or affected by self isolating staff shortages e.g. farmer & FBO representatives. Due to the smaller number of interviews conducted with these groups, and the fact they were with proxies, we would therefore advise that evidence to validate the OV & MHI personas and user needs is greater than that for the Farmer and FBO personas, who may benefit from additional targeted research in any future phases of this work.
+ 
 ### Research Schedule
 
 - [ ] Week 3: Official Veterinarians (E&J furloughed) - 3 OV's, 1 Area Veterinary manager
 - [ ] Week 4: Meat Hygiene Inspectors (FSA self isolating) - 3 experienced, 1 trainee (range across species)
-- [ ] Week 5: Farming & FBO industry representatives (NFU, AHDB, BMPA, AIMS) - target 2 interviews per user segment.
+- [ ] Week 5*: Farming & FBO industry representatives (NFU, AHDB, BMPA, AIMS) - target 2 interviews per user segment.
+
+Due to delays in recruitment in week 5* these interviews mostly took place in week 6.
+
+### Research Scripts
+Discussion guides for interviews with each audience were drafted and can be referenced below;
+* MHI's
+* OV's
+* NFU
+* AHDB
+* BMPA & Large Poultry plant
 
 ## About Personas
 
