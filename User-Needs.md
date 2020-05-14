@@ -122,7 +122,7 @@ _At Ante Mortem (AM) Checks_
 - [ ] a minimum of animal/producer ID to accompany the animal along the line so that I collect data against the right animal or producer.
 - [ ] The flexibility to send animals not originating from the same producer into the slaughter line on the same shift. (e.g. create mixed batches) so that I meet my buyers needs and manage production.
    > `PAIN POINT:`Some FBO's need to procure carcasses to variable retail orders, these may not exactly match farmer shipments or market purchased animal numbers. Half the animals from one batch might be slaughtered one day and the remainder the next to manage production spikes.
-
+***
 _At Post Mortem (PM) Checks_
 ### I need...
 
