@@ -15,7 +15,7 @@ Outputs include [personas](#about-personas) and user journey maps.
 
 ### Identifying Audience Segments
 In the 1st week of discovery, the project team met to identify and hypothesise all the different user groups potentially connected to FCI - CCIR. 
-Primary, secondary and stakeholder audiences were identified [INSERT LINK] and segments prioritised for user research. 
+Primary, secondary and stakeholder audiences were identified and [User Segments](user-segments) prioritised for user research. 
 In the first half of this session we considered the following to identify user groups:
 * What types of contexts they work in (relevant variability)?
 * What the national picture is / location of the work?
