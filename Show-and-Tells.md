@@ -9,6 +9,8 @@ Anyone involved with or who uses FCI and CCIR data is welcome to join the video 
 
 Below is an archive of the sessions. 
 
+![](uploads/showtell-summary.png)
+
 Sprint | Dates | Slides | Video | Weeknotes
 :---:|---|---|---|---
 1 | 23-27 Mar | - | - | [Weeknotes](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-FCI-CCIR-Discovery-11-Sprint-1) 
