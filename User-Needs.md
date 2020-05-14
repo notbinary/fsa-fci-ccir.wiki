@@ -174,13 +174,14 @@ _At Data Entry_
 ***
 _At communicating CCIR to Farms_
 ### I need...
-## CONTENT PENDING FROM THIS POINT - meanwhile see PDF image detail link above to access content
-- [ ] To have ....
-- [ ] To access...
-- [ ] To communicate...
-- [ ] To communicate ... 
-   > `PAIN POINT:` Text goes here.
+
+- [ ] To receive a CCIR report detailing health conditions and price itemised deductions from my animals, so that I can achieve better productivity through correcting animal health and welfare issues. 
+   > `PAIN POINT:` It’s estimated a large proportion of producers (as much as 80% for sheep) never receive CCIR, whether through omission by the abattoir, failure by the FSA to share data or due to selling livestock at market.
+- [ ] Usable reports in clear, recognisable terminology with benchmark indicators (e.g. severity, prevalence in national herd) so that I can easily assess how serious the issue is and how best to act.
+   > `PAIN POINT:` Allegedly the usability of the standalone FSA CCIR report is poor and they are not in accessible language (e.g. veterinary terms) and lack sufficient context to make them useful or easy to act on (e.g. national prevalence of the condition or typical revenue loss per animal).
+- [ ] To receive a CCIR report from a trusted independent authority (FSA), so that I can feel confident that the abattoir is not acting fraudulently when making deductions and that payment is fair. 
+   > `PAIN POINT:` Though relationships vary, abattoirs are occasionally suspected by farmers and FSA staff of acting improperly by manipulating data to pass along costs to the farmer e.g. machine damage incurred at plant disguised as rejected meat.
+- [ ] To speak to an FSA rep about the conditions report so that I can: verify its content, understand more about rejection reasons, learn how to improve the health of my animals and avoid future losses.
 *** 
 
-## PAGE END PLACEHOLDER 
-*** 
+
