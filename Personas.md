@@ -1,4 +1,5 @@
 ![Uploaded file](uploads/personas-fci-ccir-2.jpg)
+[Or Download as PDF](uploads/personas-fci-ccir-3.pdf)
 
 Data collected through in-depth user interviews was used to compile representative [user personas](user-research#about-personas). 
 These capture essential information about these users, their roles, needs, goals, and specific pain points with FCI and CCIR service.
