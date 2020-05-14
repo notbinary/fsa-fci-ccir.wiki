@@ -53,12 +53,12 @@ We found it difficult to recruit external user groups who were busily engaged wi
 Due to delays in recruitment in week 5* these interviews mostly took place in week 6.
 
 ### Research Scripts
-Discussion guides for interviews with each audience were drafted and can be referenced below;
-* MHI's
-* OV's
-* NFU
-* AHDB
-* BMPA & Large Poultry plant
+Discussion guides were developed, tailored for interviews with each audience type;
+* Questions for [MHI's](https://docs.google.com/document/d/1_E42FU1kljyo8q0E5HL2D5BcO9FNUqmDLNBIdfn2aY4/edit#heading=h.g2zarfgbvgba)
+* Questions for [AVM's & OV's](https://docs.google.com/document/d/1mw-FOYxcca1WzkHCqMssgPL1KFgFzFDxLpRmtbQUfDQ/edit#heading=h.art7vk5ebmzh)
+
+* Questions for [Farmers - NFU](https://docs.google.com/document/d/1cucKR4Js5h3-fstVQrfXsl2WrM9zUeOuWQmRCD8oy4E/edit#heading=h.art7vk5ebmzh), [AHDB](https://docs.google.com/document/d/1DP65WGbWE1aavSJmPIqd9HHYCdO5zz4RBhHU3SmKdrw/edit#heading=h.art7vk5ebmzh)
+* Questions for [FBO's - BMPA & a Large Poultry plant] (https://docs.google.com/document/d/1mgtZ8vSHr6iaGr3n3ZB7xK5HbfcoNrG2LwmWiRJ3x0E/edit#heading=h.art7vk5ebmzh)
 
 ## About Personas
 
