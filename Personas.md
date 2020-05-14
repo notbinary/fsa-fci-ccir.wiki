@@ -1,3 +1,5 @@
+![Uploaded file](uploads/personas-fci-ccir-2.jpg)
+
 Data collected through <interviews and other research methods> was used to compile representative [user personas](user-research#about-personas). 
 
 These capture essential information about these users, their roles, needs, goals, and specific pain points in the <key service user role>.
