@@ -14,6 +14,8 @@ The delivery strategy will require different approaches depending on the FSA’s
 
 These recommendations should be considered in light of the suggested [service success criteria](service-success-criteria). 
 
+
+
 ## Define, apply and own standards
 
   ### Goals 
@@ -38,7 +40,7 @@ These recommendations should be considered in light of the suggested [service su
 * **Standards**
   * service delivery expectations
   * analogue and digital interfaces
-  * data models / APIs**
+  * data models / APIs
 * **Patterns**
   * user experience frameworks
   * proportionate options
@@ -78,18 +80,13 @@ These recommendations should be considered in light of the suggested [service su
 
 ## Communicate value proposition
 
-**Headline action**
-
-1. Action
-2. Action
-
 ### Goals 
 
-*trusted authority* 
+*“trusted authority”*
 
-* improve the optics
-* enable collaboration
-* drive adoption of standards
+* improve the optics of the FSA
+* enable supply chain collaboration
+* drive adoption of [standards]((#define-apply-and-own-standards))
 
 ### Constraints 
 
@@ -106,7 +103,7 @@ These recommendations should be considered in light of the suggested [service su
 - **Develop stakeholder engagement strategy**
   - clarify and articulate FSA role
   - define FSA value proposition
-  - build (on) evidence base
+  - build (on) [evidence base](#build-service-management-capability)
   - reach out openly and consistently
 - **Reclaim position within traceability ecosystem**
   - reboot Partnership Working Group as a safe space
