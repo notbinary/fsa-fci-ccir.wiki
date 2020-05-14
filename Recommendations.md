@@ -1,37 +1,82 @@
-These recommendations should be considered in light of the approaches set out by [discovery learnings](learnings-and-actions) and suggested [technology strategy](technology-recommendations): 
-1. [Recommendation 1](#recommendation-1)
-2. [Recommendation 2](#recommendation-2)
-3. [Recommendation 3](#recommendation-3)
+We recommend the following priorities to sustain improved compliance:
 
-## Recommendation 1
+1. [Define, apply and own standards](#define-apply-and-own-standards)
+2. [Build service management capability](#build-service-management-capability)
+3. [Communicate value proposition](#communicate-value-proposition)
 
-**Headline action**
+The delivery strategy will require different approaches depending on the FSA’s sphere of control, dependency and influence. Key principles to bear in mind are: 
 
-  1. Action
-  2. Action
+- **Fix what you own:** within the FSA’s control and mandate
+
+- **Collaborate proactively:** lead where the FSA has authority and interest
+
+- **Enable others:** facilitate adoption and engagement
+
+These recommendations should be considered in light of the suggested [service success criteria](service-success-criteria). 
+
+## Define, apply and own standards
 
   ### Goals 
 
-  *Headline goal* 
+  *“establish and uphold standards”* 
 
-  * Note 
-
-  * Note
+  * enable interoperability across systems and services
+  * drive consistency across sites and teams 
 
   ### Constraints 
 
-  * Constraint
+  * variable local environments
 
-  * Constraint
+  * one size won’t fit all
+
+### Constraints 
+
+  * legislation is not prescriptive
 
   ### Priorities
 
-  **First action** to 
+* **Standards**
+  * service delivery expectations
+  * analogue and digital interfaces
+  * data models / APIs**
+* **Patterns**
+  * user experience frameworks
+  * proportionate options
+* **Common vocabulary**
+  * consistent and accessible language
+  * used predictably in user-facing and backend systems
 
-  * objective
-  * objective
+## Build service management capability
 
-## Recommendation 2
+### Goals 
+
+*“demonstrable competence”*
+
+* verify regulatory compliance
+* identify risk points
+* transparency 
+
+### Constraints 
+
+* asset vs service ownership
+* existing data model
+* internal technology infrastructure
+
+### Priorities
+
+- **Condition feedback reporting**
+  - coverage 
+  - timeliness
+- **KPIs for compliance**
+  - verifying food chain information
+  - feeding back condition data
+- **Metrics for effectiveness**
+  - data journey breakpoints 
+  - process vulnerabilities
+  - expected vs actual behaviours
+  - adoption by stakeholders
+
+## Communicate value proposition
 
 **Headline action**
 
@@ -40,49 +85,29 @@ These recommendations should be considered in light of the approaches set out by
 
 ### Goals 
 
-*Headline goal* 
+*trusted authority* 
 
-* Note 
-
-* Note
-
-### Constraints 
-
-* Constraint
-
-* Constraint
-
-### Priorities
-
-**First action** to 
-
-* objective
-* objective
-
-## Recommendation 3
-
-**Headline action**
-
-1. Action
-2. Action
-
-### Goals 
-
-*Headline goal* 
-
-* Note 
-
-* Note
+* improve the optics
+* enable collaboration
+* drive adoption of standards
 
 ### Constraints 
 
-* Constraint
+* presence and visibility of FSA
+* disjointed value chain
+* different drivers and outcomes
 
-* Constraint
+### Constraints 
+
+* common critical inputs
 
 ### Priorities
 
-**First action** to 
-
-* objective
-* objective
+- **Develop stakeholder engagement strategy**
+  - clarify and articulate FSA role
+  - define FSA value proposition
+  - build (on) evidence base
+  - reach out openly and consistently
+- **Reclaim position within traceability ecosystem**
+  - reboot Partnership Working Group as a safe space
+  - proactively influence LIP from an informed position
