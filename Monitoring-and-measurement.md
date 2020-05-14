@@ -15,7 +15,10 @@ It is simply not possible to find readily-available information that demonstrate
 The Broiler Report, where data is passed from FBOs to the Contracts & SLA Team for processing and forwarding to APHA, is the only part of inspection results communication that can be tracked and measured.
 
 There are number of potential causes for the lack of monitoring and measurement:
-* As the [Service Context](https://github.com/notbinary/fsa-fci-ccir/wiki/service-context) and 
+* As the [Service Context](https://github.com/notbinary/fsa-fci-ccir/wiki/service-context) and [Timeline](https://github.com/notbinary/fsa-fci-ccir/wiki/service-timeline) sections show, FCI and CCIR are caught between two parallel but distinct tracks of work. For operations, FCI and CCIR enable food production processes to move forward. They fulfill a functional need for critical data that allows a person to do a job as part of a sequence of jobs to be done. At a more strategic level, FCI and CCIR unlock traceability of animal health & welfare and food safety. The operational and strategic objectives do cross over at various points in the farm to fork journey, but there is not a robust connection between the data being collected for food production and the same data being needed to facilitate traceability. 
+
+This is why breakpoints in the data journey are currently tolerated at best or overlooked completely.
+
 * The way responsibility for collecting and communicating inspection data is largely determined by the working environment and practices in place at the FBO plant, and the lack of any apparent need for FBOs to share with the FSA any of the reports they distribute to primary producers or last known keepers, means there are no readily available statistics to track the delivery of CCIR.
 
 
