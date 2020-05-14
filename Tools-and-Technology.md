@@ -1,9 +1,44 @@
 Each tool is presented in the following format. Under each main heading are the tools that accompany that part of the process.
 
 # Contents
-* [Where in the process](#where-in-the-process)
+- [Before arrival at plant](#before-arrival-at-plant)
   * [Complete FCI](#complete-fci)
+    + [FCI Model Document (FSA/Third-party)](#fci-model-document--fsa-third-party-)
+    + [ARAMS (Animal Reporting and Movement Service) form](#arams--animal-reporting-and-movement-service--form)
+    + [Third party apps](#third-party-apps)
+    + [Market document](#market-document)
+- [Arrival at plant](#arrival-at-plant)
+  * [Confirm incoming livestock](#confirm-incoming-livestock)
+    + [Kill plan](#kill-plan)
+    + [Pen card](#pen-card)
+  * [Communicate findings to inspectors on the line](#communicate-findings-to-inspectors-on-the-line)
+    + [FCI](#fci)
+    + [Text/instant message](#text-instant-message)
+- [Ante-Mortem Inspection](#ante-mortem-inspection)
+    + [Ante-Mortem inspection record sheet & clipboard](#ante-mortem-inspection-record-sheet---clipboard)
+    + [Notebooks and memory](#notebooks-and-memory)
+- [Post-Mortem Inspection](#post-mortem-inspection)
+  * [Collect data](#collect-data)
+    + [Clicker board](#clicker-board)
+    + [Chinagraph pencil and laminated sheet](#chinagraph-pencil-and-laminated-sheet)
+    + [Terminals with third-party software (Hellenic)](#terminals-with-third-party-software--hellenic-)
+    + [Clipboard + FSA printed forms](#clipboard---fsa-printed-forms)
+    + [Whiteboard](#whiteboard)
+- [Recording data](#recording-data)
+  * [Moving the data from line to back-office](#moving-the-data-from-line-to-back-office)
+    + [Paper form and clipboard & clicker boards to whiteboards](#paper-form-and-clipboard---clicker-boards-to-whiteboards)
+    + [Spreadsheet](#spreadsheet)
+  * [Entering data into FSA (IRIS) system](#entering-data-into-fsa--iris--system)
+    + [IRIS](#iris)
+    + [Hellenic](#hellenic)
+- [Feeding back to source](#feeding-back-to-source)
+  * [FBO](#fbo)
+    + [CSV via email](#csv-via-email)
+  * [Farmer/Producer](#farmer-producer)
+    + [Fax or email over missing data](#fax-or-email-over-missing-data)
+    + [Verbal feedback](#verbal-feedback)
 
+***
 
 # WHERE IN THE PROCESS
 ## JOB TO BE DONE
