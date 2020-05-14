@@ -32,11 +32,11 @@ The content of the model documents used by third parties to include the FCI requ
 
 [![All of the model documents and the ARAMS form, printed out and displayed next to each other.](uploads/tools/form_comparison.jpeg)](Forms-Comparison)
 
-### Pains
+#### Pains
 * The design is different between forms/species - the layout is different
 * Language is different for similar/the same questions, across different forms.  
 
-### Opportunities
+#### Opportunities
 * Standardising the design could improve the usability and therefore make easier for OVs to find and enter information across sites/species/forms.
 * Using the same language will present a common form of communication to users. Forms could be kept in-step if needed to change.
 * Branding FSA branding to the forms will make them look more official and professional.
@@ -53,7 +53,7 @@ The ARAMS form is a third party form that must also be completed by farmers/prod
 #### Pains
 * We do not know the extent of communication between the FSA and the Animal Reporting and Movement Service. Therefore we cannot be certain that any changes to FCI will be reflected in the ARAMS form.
 
-### Opportunities
+#### Opportunities
 * Co-operation with ARAMS could improve links to industry and ensure up-to-date forms are always used.
 * Use of an API for FCI completion could feed directly into ARAMS and back to IRIS.
 * The style and stardardised elements and layout of the form could be used as a starting point to stardardising any FSA forms.
@@ -69,7 +69,7 @@ NLMD is used for movement and online records.
 [AgriWebb website](https://www.agriwebb.com/uk/features/individual-livestock-identification/)
 [NLMD App website](https://lt.nlmd.co.uk/Default.aspx)
 
-### Pains
+#### Pains
 * No integration with FSA systems, users may be duplicating work if they are also completing a paper FCI form.
 * As far as our research shows, there is little to no dialogue between these companies (these are two of the larger farming app developers).
 
@@ -91,7 +91,7 @@ A third-party document based on the model documents. However, the format and des
 * Inconsistent format allows for data to be missed from the form whether the current form or updated forms. 
 * Because the FSA do not own these forms and have little input, there is no version control. Important data could be missing.
 
-### Opportunities
+#### Opportunities
 * Encourage in the first instance, markets to adopt standardised FSA forms.
 
 ***
@@ -120,6 +120,7 @@ A card (usually a laminated sheet) in front of each pen that is completed by the
 Used by: **OV**
 The haulier will provide the OV (via the FBO in some cases) with a completed FCI. If it is not completed correctly the OV can stop the slaughter from starting. It must be completed fully and correctly before slaughter can begin, though the OV will usually accept a completed FCI in whatever form it comes in. In most cases it is most likely to be printed).
 The FCI is used to check the incoming animals against that stated, ensure all animals are fit for entry to the food chain and that they are allowed to be slaughtered.
+
 #### Pains
 * As stated above, the format can vary massively, this can make data entry inefficient and affect the reliability of the data.
 
@@ -137,6 +138,7 @@ FSA form, completed by the OV, transferred to the back office for entry into IRI
 
 ### Notebooks and memory
 As with the above ante-mortem inspection recording sheets, the OV will use a variety of tools to record their findings for ante-mortem.
+
 #### Pains
 * None standard notebooks.
 * There is an obvious risk to data integrity here that we are relying on an individual to remember specifics of what they saw during a long shift and seeing potentially thousands of beasts.
@@ -204,6 +206,7 @@ We heard only positive things during our interviews with OVs and MHIs.
 ### Clipboard + FSA printed forms
 Used by: **MHI**
 The clipboard and printed forms will be near to the line. The MHI will have to step away from their station in order to complete this. It is an analogue solution and the forms may be legacy (this was suggested to us during a user interview).
+
 #### Pains
 * With many other methods of on-the-line data collection, this data can be collected by the FBO staff, handled and handed back as a printed out spreadsheet for entry to IRIS by the OV. This could impact the data integrity.
 
@@ -212,6 +215,7 @@ The clipboard and printed forms will be near to the line. The MHI will have to s
 ### Whiteboard
 Used by: **MHI**
 Much like the other analogue systems found on the line, the white board is used by the MHI to mark down any findings during a batch. This is then transferred to paper either by FSA staff or the FBO, in which case it is then handled and passed back to the OV for data entry.
+
 #### Pains
 * FBO can collect data and then wipe it before the data is recorded by FSA or entered. Data can be lost, and we heard in some cases that it can be entered from memory after the fact - impacting the data integrity.
 * FSA does not control the boards.
@@ -295,8 +299,10 @@ If the farmer/producer hands in an incompleted or incorrect FCI, the OV will not
 ### Verbal feedback
 Used by: **Farmers/Producers/OVs**
 As the farmer does not usually receive feedback from the FBO, in some instances they will ask the OV for feedback if animals were not slaughtered. This will occur when the farmer/producer is delivering animals in the plant's lairage or in the FSA office.
+
 #### Pains
 * The farmers/producers are not receiving information from the FBO or the FSA directly.
+
 #### Opportunities
 * There is demand from farmers and producers to receive this information.
 
