@@ -9,13 +9,13 @@ OV & MHI Personas are informed by 8 ( x4 each) 1:1 interviews directly with thos
 Farmer, FBO and larger producer Personas were informed by feedback from representative bodies (proxies) and smaller samples. Some of these interviews were in small interview groups of 3 as opposed to 1:1. We also used OV & MHI perspectives and desk research to further inform and round out our picture of these harder to reach user groups.
 
 _Internal FSA Personas_
-* Official Veterinarian - [Ivan](#official-veterinarian---ivan) 
-* Meat Hygiene Inspector - Clare
+* Official Veterinarian - [Ivan](#ivan---official-veterinarian-ov) 
+* Meat Hygiene Inspector - [Clare](#clare---meat-hygiene-inspector-mhi)
 
 _External to FSA Personas_
-* FBO Abattoir Manager - Neil 
-* Farmer (Cattle & Sheep) - Jeff
-* Ops Manager Poultry Producer-Processor - Saskia
+* FBO Abattoir Manager - [Neil](#neil---abattoir-manager-fbo)
+* Farmer (Cattle & Sheep) - [Jeff](#jeff---farmer-cattle--sheep)
+* Ops Manager Poultry Producer-Processor - [Saskia](#saskia---ops-manager-large-poultry-plant)
 
 Roles, context goals and pain points for primary user segments are outlined below.
 
