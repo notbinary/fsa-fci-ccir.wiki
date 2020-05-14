@@ -14,7 +14,7 @@ The most readily available data is inspection results captured in IRIS. Again, t
 
 CCIR data does provide a detailed picture of the workload and amount of information that should, or could, be provided to primary producers and other stakeholders in the food production and animal welfare space.
 
-Volumes## 
+## Volumes
 The following tables provide a snapshot of the farm to slaughterhouse journey in key statistics:
 
 ### Scale of operations
