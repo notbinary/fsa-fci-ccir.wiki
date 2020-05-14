@@ -31,25 +31,24 @@ In the second half of the session we continued to prioritise user groups for res
 * Who wears more than one hat / can inform us in multiple topics?
 * Who is a first hand witness vs. removed from daily reality?
 
-### Methods used - Placeholder, pending
+### Methods used
+The primary research for this discovery occurred during the early days of April 2020 Covid Lockdown. This provided some opportunities and challenges for reaching target user groups.
 
-- [ ] List research methods chosen and used for the discovery, including benefits and tradeoffs (User Research Lead)
-- [ ] Link to research scripts and discussion guide (User Research Lead)
+Our primary method was:
+- [ ] Remote 1 to 1 interviews over Google Meet 
+- [ ] Ranging from 1hr-1.5hr long
 
-*For example:*
+We were unable to conduct:
+- [ ] Contextual Observation (shadowing)
+- [ ] Reach some external user groups who were engaged with the Covid-19 effort or affected by self isolating staff shortages e.g. farmer & FBO representatives.
+ 
+LINK TO SCRIPTS LOCATION
 
-- 1 on 1 remote interviews
-- user surveys
-- observations
+### Research Schedule
 
-### Research Schedule - Placeholder, pending
-
-- [ ] Outline schedule of research sessions (User Research Lead)
-
-## User consent - Placeholder, pending
-
-- [ ] Summary of research ethics postition and consent requirements (User Research Lead)
-- [ ] Link to consent form template (User Research Lead)
+- [ ] Week 3: Official Veterinarians (E&J furloughed) - 3 OV's, 1 Area Veterinary manager
+- [ ] Week 4: Meat Hygiene Inspectors (FSA self isolating) - 3 experienced, 1 trainee (range across species)
+- [ ] Week 5: Farming & FBO industry representatives (NFU, AHDB, BMPA, AIMS) - target 2 interviews per user segment.
 
 ## About Personas
 
