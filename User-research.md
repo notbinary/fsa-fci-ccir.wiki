@@ -9,7 +9,7 @@ User research is conducted to understand
 
 Outputs include [personas](#about-personas) and user journey maps.
 
-## Research Methods
+## Research Methods 
 
 ## Identifying users 
 
@@ -31,7 +31,7 @@ In the second half of the session we continued to prioritise user groups for res
 * Who wears more than one hat / can inform us in multiple topics?
 * Who is a first hand witness vs. removed from daily reality?
 
-### Methods used
+### Methods used - Placeholder, pending
 
 - [ ] List research methods chosen and used for the discovery, including benefits and tradeoffs (User Research Lead)
 - [ ] Link to research scripts and discussion guide (User Research Lead)
@@ -42,11 +42,11 @@ In the second half of the session we continued to prioritise user groups for res
 - user surveys
 - observations
 
-### Research Schedule
+### Research Schedule - Placeholder, pending
 
 - [ ] Outline schedule of research sessions (User Research Lead)
 
-## User consent
+## User consent - Placeholder, pending
 
 - [ ] Summary of research ethics postition and consent requirements (User Research Lead)
 - [ ] Link to consent form template (User Research Lead)
