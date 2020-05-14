@@ -2,7 +2,7 @@ Each tool is presented in the following format. Under each main heading are the 
 
 # Contents
 * [Where in the process](#where-in-the-process)
-* * [Complete FCI](#complete-fci)
+  * [Complete FCI](#complete-fci)
 
 # WHERE IN THE PROCESS
 ## JOB TO BE DONE
