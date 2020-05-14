@@ -5,7 +5,7 @@ These are the main candidates for user research.
 
 Secondary user roles encompass occasional supporting casts or adjacent actors who are important to consider alongside the core user groups.
 
-Research observations are synthesised into Personas.
+Research observations from Primary user interviews are synthesised into Personas here.
 
 [Personas](personas) for priority user segments are further elaborated with [user needs](user-needs). 
 
