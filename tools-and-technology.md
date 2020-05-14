@@ -22,15 +22,15 @@ IMAGE
 ## Complete FCI
 ### FCI Model Document (FSA/Third-party)
 Used by: **Farmers/Producers**
-These forms make up the FCI for individual species. Some of the questions go into IRIS when creating a new FCI (FCI Header), however not all of them are entered (refer to (IRIS user flow)[TODO]).
+These forms make up the FCI for individual species. Some of the questions go into IRIS when creating a new FCI (FCI Header), however not all of them are entered (refer to (IRIS user flow)[interaction-flow]).
 
-Documents are available from the MIG. Similar questions are asked for every species, however the wording and layout is different. A full comparisson of FCI forms available can be found at (FCI Forms page)[TODO].
+Documents are available from the MIG. Similar questions are asked for every species, however the wording and layout is different. A full comparisson of FCI forms available can be found on the FCI (Forms Comparison page)[Forms-Comparison].
 
-The document does not contain any official FSA branding. 
+None of the model documents contain any official FSA branding. 
 
 The content of the model documents used by third parties to include the FCI requirements including the ARAMS movement form and third-party apps.
 
-IMAGE
+[![All of the model documents and the ARAMS form, printed out and displayed next to each other.](uploads/tools/form_comparison.jpeg)](Forms-Comparison)
 
 ### Pains
 * The design is different between forms/species - the layout is different
@@ -44,9 +44,9 @@ IMAGE
 
 ### ARAMS (Animal Reporting and Movement Service) form
 Used by: **Farmers/Producers/FBOs**
-The ARAMS form is a third party form that must also be completed by farmers/producers for the purposes of movement tracking. This is a professional looking form that is clearly laid out. The FCI is marked specifically on the form and is a series of declarations to be signed and dated by the person completing. It contains the same information as the other FCI forms. The full form content can be found alongside the FCI model documents in the (forms spreadsheet)[LINK TODO].
+The ARAMS form is a third party form that must also be completed by farmers/producers for the purposes of movement tracking. This is a professional looking form that is clearly laid out. The FCI is marked specifically on the form and is a series of declarations to be signed and dated by the person completing. It contains the same information as the other FCI forms. The full form content can be found alongside the FCI model documents in the FCI (Forms Comparison page)[Forms-Comparison].
 
-IMAGE
+![The ARAMS-1 Form.](uploads/tools/form_ARAMS.jpg)
 
 #### Pains
 * We do not know the extent of communication between the FSA and the Animal Reporting and Movement Service. Therefore we cannot be certain that any changes to FCI will be reflected in the ARAMS form.
@@ -63,6 +63,9 @@ Used by: **Farmers/Producers**
 Third party farming apps that include ARAMS forms and therefore, FCI information.
 NLMD is used for movement and online records.
 
+[AgriWebb website](https://www.agriwebb.com/uk/features/individual-livestock-identification/)
+[NLMD App website](https://lt.nlmd.co.uk/Default.aspx)
+
 ### Pains
 * No integration with FSA systems, users may be duplicating work if they are also completing a paper FCI form.
 * As far as our research shows, there is little to no dialogue between these companies (these are two of the larger farming app developers).
@@ -74,6 +77,7 @@ NLMD is used for movement and online records.
 ### Market document 
 Used by: **Farmers/Producers**
 A third-party document based on the model documents. However, the format and design can be completely different. In the example we were given the market document was little more than a plain paper with information printed on it.
+![Market form](uploads/tools/form_Market.jpg)
 #### Pains
 * Inconsistent format means that OVs have to search for the pertinent information, it is not easily available at a glance and therefore will add seconds to data entry. These seconds could build up into a significant amount of time over the course of a day and week.
 * Inconsistent format allows for data to be missed from the form whether the current form or updated forms. 
@@ -97,6 +101,8 @@ The OV will usually get to see a kill plan on the day of slaughter (but up to a 
 Used by: **OV (Completed by FBO)**
 A card (usually a laminated sheet) in front of each pen that is completed by the FBO. It contains the intake of animals and can aid the OV when comparing actual numbers of animal against the FCI and kill plan.
 
+![An example pen card form](uploads/tools/pen_card.jpg)
+
 ## Communicate findings to inspectors on the line
 ### FCI
 Used by: **OV**
@@ -113,14 +119,13 @@ We heard anecdotely that some OVs will communicate certain findings down the lin
 ### Ante-Mortem inspection record sheet & clipboard
 FSA form, completed by the OV, transferred to the back office for entry into IRIS. We heard this could be a legacy instrument. There is not a requirement to complete this form, it is used as an aide memoire for OVs.
 
+![An example of clipboards on the line in plant](uploads/tools/DataCollection_clipboard.jpg)
+
 ### Notebooks and memory
 As with the above ante-mortem inspection recording sheets, the OV will use a variety of tools to record their findings for ante-mortem.
 #### Pains
 * None standard notebooks.
 * There is an obvious risk to data integrity here that we are relying on an individual to remember specifics of what they saw during a long shift and seeing potentially thousands of beasts.
-
-### Welfare recording sheet
-TODO
 
 # Post-Mortem Inspection
 ## Collect data
@@ -128,7 +133,8 @@ TODO
 Used by: **MHI**
 A very rudimentary board with clickers attached (a hand tally counter bolted to a metal sheet). A sheet with common problems will be nearby to show which clicker relates to which problem. Only a limited number of problems can be recorded due to the space need and so this then falls on the inspector to remember any problems outside of the available clickers (though as they are not likely to be common it is more likely that the inspector will remember this).
 
-[TODO PHOTO]
+![An example of the type of clickers used in plants](uploads/tools/clicker_board1.jpg)
+![An example of a clicker boards as used in plant](uploads/tools/clicker_boards2.jpg)
 
 #### Pains
 * Prone to rust and breaks often. When breakages do occur, we heard that clickers are not replaced in a timely manner.
@@ -156,6 +162,10 @@ Terminal system that is owned and opporated by the FBO. Feeds directly into IRIS
 The terminal is on the line. The MHI hits the large, coloured buttons on the screen when they find a problem with the animal - offal, carcasse, or other area. Batches are automatically set on the system, meaning this is one less thing for the MHI to think about.
 
 We heard only positive things during our interviews with OVs and MHIs.
+
+![Hellenic as it appears for users on the line](uploads/tools/hellenic1.jpg)
+![A photos of Hellenic screens as they appear for users on the line](uploads/tools/hellenic2.jpg)
+
 #### Pains
 * A bug that was not fixed for several months meant that data had been lost and was also transferred by the FBO to a CSV for input by OV later on.
 * No incentive on the part of Hellenic to fix issues and/or integrate with FSA software.
@@ -194,6 +204,9 @@ As stated earlier, the data can be collected by FBO staff for entry into their s
 ### Spreadsheet
 Used by: **OV (supplied by FBO)**
 Data goes from one of the above methods into an FBO system. The data is then printed out by the FBO and handed back to the OV for entry into IRIS.
+
+![An example of a spreadsheet supplied to OVs from the FBO of line data captured](uploads/tools/fbo_ccir_spreadsheet.jpg)
+
 #### Pains
 * The format of the spreadsheets is in a format that does not easily correlate to IRIS. This makes the OV's job more difficult.
 
@@ -204,6 +217,8 @@ Data goes from one of the above methods into an FBO system. The data is then pri
 Used by: **OV, FSA staff**
 FSA owed system. OV manually enters FCI and (unless Hellenic is used) CCIR data from the given method.
 Used in back-office FSA thin client in-plant. 
+
+* [IRIS Interaction Flow](Interaction-flow)
 
 #### Pains
 * Usability and accessability issues
