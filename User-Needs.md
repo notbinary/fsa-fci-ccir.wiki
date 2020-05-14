@@ -74,15 +74,7 @@ _At communicating CCIR to Farms_
    > `PAIN POINT:` Farmers may seek clarification on CCIR from the FSA OV. They may ask the FBO but may also mistrust them or prefer to reach the OV directly. Farmers often seek the OV out when next at the abattoir.
 *** 
 ## As a Meat Hygiene Inspector...
-_On Arrival_
-### I need...
 
-- [ ] To have ....
-- [ ] To access...
-- [ ] To communicate...
-- [ ] To communicate ... 
-   > `PAIN POINT:` Text goes here. 
-***
 _At Ante Mortem (AM) Checks_
 ### I need...
 - [ ] To be made aware (by the OV) if a consignment with a suspected high rate of disease is arriving on the line, so that I can be prepared to identify and process high volumes of rejections without slowing down the line.
@@ -99,6 +91,7 @@ _At Post Mortem (PM) Checks_
 - [ ] To a quick and simple way to record conditions, so that the act of recording does not compromise or compete with removing unsafe meat. 
    > `PAIN POINT:` Text goes here. 
 ***
+## CONTENT PENDING FROM THIS POINT - meanwhile see PDF image detail link above to access content  
 _At Data Entry_
 ### I need...
 
@@ -217,7 +210,5 @@ _At communicating CCIR to Farms_
    > `PAIN POINT:` Text goes here.
 *** 
 
-# PAGE END PLACEHOLDER - Delete all content / link templates after this point
-
-Link example [stakeholder mapping](users-and-stakeholder#user-segments)
+## PAGE END PLACEHOLDER 
 *** 
