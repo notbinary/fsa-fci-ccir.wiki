@@ -1,14 +1,28 @@
 ![Uploaded file](uploads/personas-fci-ccir-2.jpg)
 
-Data collected through <interviews and other research methods> was used to compile representative [user personas](user-research#about-personas). 
+Data collected through in-depth user interviews was used to compile representative [user personas](user-research#about-personas). 
+These capture essential information about these users, their roles, needs, goals, and specific pain points with FCI and CCIR service.
 
-These capture essential information about these users, their roles, needs, goals, and specific pain points in the <key service user role>.
+OV & MHI Personas are informed by 8 ( x4 each) 1:1 interviews directly with those user groups.
 
-- [ ] List personas and sub-personas grouped user segment role, linking to persona sections below. (User Research Lead)
+Farmer, FBO and larger producer Personas were informed by feedback from representative bodies (proxies) and smaller samples. Some of these interviews were in small interview groups of 3 as opposed to 1:1. We also used OV & MHI perspectives and desk research to further inform and round out our picture of these harder to reach user groups.
+_Internal FSA Personas_
+* Official Veterinarian - Ivan (add skip linking to persona sections below)
+`"Food safety, welfare, disease - it all stops with me."`
+* Meat Hygiene Inspector - Clare
+`"My job is physical and fast paced. I have to be focussed"`
 
-Needs and goals for primary segment user personas are outlined below. Additional user segments are detailed separately, along with [further elaboration](personas) on primary segments.
+_External to FSA Personas_
+* FBO Abattoir Manager - Neil 
+`"We're here to run our business, not the FSA's business."`
+* Farmer (Cattle & Sheep) - Jeff
+`"Farming is not a desk job. I need more feedback, not red tape."`
+* Ops Manager Poultry Producer-Processor - Saskia
+`"I need better quality data, quicker and more of it."`
 
-## Persona 1
+Roles, Context goals and pain points for primary segment user personas are outlined below.
+
+## FBO Abattoir Manager - Neil
 
 - [ ] Summary of persona, context and goal (User Research Lead)
 - [ ] Add persona map image  (User Research Lead)
