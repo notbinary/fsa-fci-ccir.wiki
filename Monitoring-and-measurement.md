@@ -51,11 +51,11 @@ Implementing key performance indicators and metrics is one of the main recommend
 
 At a service level, five guiding principles have been outlined for tracking outcomes and overcoming the challenges identified today:
 
-* Core information facilitates traceability - Moving from a situation today where there are multiple breakpoints in the data journey to a position where data is a constant from farm to fork.
-* Digital where it’s right; real-time where possible - Moving from a situation today where there is a proliferation of manual data management tools & processes to a position where there is simplified data access; and managed barriers to entry.
-* Data is available, usable, auditable - Moving from a situation today where data ownership is confused and complicated to a position where data can be pulled at the moment of need, not pushed if available.
-* Standardised, scalable solutions, and always fit for use - Moving from a situation today where tools, data and working practices work against each other to a position where data is controlled; and methods are right-sized and proportionate.
-* Facilitate good practice to drive compliance - Moving from a situation today where compliance is obscured by huge variance in local ways of working to a position where solutions encourage balance between facilitating and regulating.
+* **Core information facilitates traceability** - Moving from a situation today where there are multiple breakpoints in the data journey to a position where data is a constant from farm to fork.
+* **Digital where it’s right; real-time where possible** - Moving from a situation today where there is a proliferation of manual data management tools & processes to a position where there is simplified data access; and managed barriers to entry.
+* **Data is available, usable, auditable** - Moving from a situation today where data ownership is confused and complicated to a position where data can be pulled at the moment of need, not pushed if available.
+* **Standardised, scalable solutions, and always fit for use** - Moving from a situation today where tools, data and working practices work against each other to a position where data is controlled; and methods are right-sized and proportionate.
+* **Facilitate good practice to drive compliance** - Moving from a situation today where compliance is obscured by huge variance in local ways of working to a position where solutions encourage balance between facilitating and regulating.
 
 
 [Guiding principles for measuring service success](https://drive.google.com/open?id=1YoxYIlVIrzd1OCSzShDInRP84ks7W3qo)
