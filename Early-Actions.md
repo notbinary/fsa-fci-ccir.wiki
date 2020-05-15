@@ -36,5 +36,5 @@ The following are possible initial actions to make progress towards the strategi
 
 ## Communicate value proposition
 
-- [ ] Explore out business model canvas for traceability and health condition information
+- [ ] Explore business model canvas for traceability and health condition information
 - [ ] Review Terms of Reference and membership of Partnership Working Group
