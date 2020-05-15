@@ -12,12 +12,9 @@ The delivery strategy will require different approaches depending on the FSA’s
 
 - **Enable others:** facilitate adoption and engagement
 
-These recommendations should be considered in light of 
+These recommendations should be considered in light of [service success criteria](service-success-criteria). 
 
-1. [service success criteria](service-success-criteria) 
-2. [possible early actions](early-actions)
-
-
+See [early actions](early-actions) for suggested ways to get started. 
 
 ## Define, apply and own standards
 
