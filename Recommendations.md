@@ -6,7 +6,7 @@ We recommend the following priorities to sustain improved compliance:
 
 The delivery strategy will require different approaches depending on the FSA’s sphere of control, dependency and influence. Key principles to bear in mind are: 
 
-- **Fix what you own:** within the FSA’s control and mandate
+- **Fix what you own:** within the FSA’s control and mandate. See [early actions](early-actions) for suggested ways to get started. 
 
 - **Collaborate proactively:** lead where the FSA has authority and interest
 
@@ -14,7 +14,6 @@ The delivery strategy will require different approaches depending on the FSA’s
 
 These recommendations should be considered in light of [service success criteria](service-success-criteria). 
 
-See [early actions](early-actions) for suggested ways to get started. 
 
 ## Define, apply and own standards
 
