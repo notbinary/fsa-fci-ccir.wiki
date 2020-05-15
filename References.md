@@ -33,10 +33,6 @@
 |                                                              |                                                              |               |
 
 ## Related Research & Projects
-| Reference                                                    | Notes                                                        | Source                    |
-| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------- |
-|           |       |        |
-|           |       |        |
-|           |       |        |
-|           |       |        |
+
+See [related initiatives](#previous-audits-and-ongoing-initiatives)
 
