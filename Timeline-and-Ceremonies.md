@@ -2,7 +2,7 @@
 
 Stage | Duration | Start | End | Sprint Cycles
 ---|---|---|---|---
-Discovery | 8 weeks | 23 Mar 2020 | 15 May 2020 | Weekly
+Discovery | 8 weeks | 23 Mar 2020 | 14 May 2020 | Weekly
 
 ## Ceremonies
 
