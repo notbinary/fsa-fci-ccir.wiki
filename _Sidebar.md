@@ -13,6 +13,7 @@
 
 - [Scope](scope)
 - [Recommendations](recommendations)
+- [Early Actions](early-actions)
 - [Service Assessment](service-assessment)
 
 **FCI & CCIR** 
