@@ -24,6 +24,7 @@ The following are possible initial actions to make progress towards the strategi
   - standardise vocabulary across forms, data model and systems 
   - audience test with producers, markets and FBOs
 - [ ] Roll out OV and MHI training on data lifecycle and value 
+- [ ] Standardise and roll out on-the-line condition reporting techniques
 - [ ] Talk to other government departments about lessons learned from provisioning official data submission methods for businesses with different scale of operations (eg, HMRC for Making Tax Digital). 
 
 ## Build service management capability
