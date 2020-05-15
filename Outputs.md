@@ -1,9 +1,6 @@
 **Delivery**
 
-- [Key themes](themes)
-
 - [Prioritised recommendations](recommendations)
-
 - [Discovery pack](home)
 
 **Service**
