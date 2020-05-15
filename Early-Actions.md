@@ -33,7 +33,7 @@ The following are possible initial actions to make progress towards the strategi
   - batches processed with no corresponding sent feedback reports
 - [ ] Review the operational needs of the asset owner for managing compliance 
 - [ ] Identify and confirm service owner
-- [ ] Publish open data per [Transparency of official controls legislation](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0625&from=EN#d1e2420-1-1)
+- [ ] Publish open data on controls outcomes, including non-compliances, as per [Transparency of official controls legislation](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0625&from=EN#d1e2420-1-1).
 
 ## Communicate value proposition
 
