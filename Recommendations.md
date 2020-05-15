@@ -4,13 +4,17 @@ We recommend the following priorities to sustain improved compliance:
 2. [Build service management capability](#build-service-management-capability)
 3. [Communicate value proposition](#communicate-value-proposition)
 
-The delivery strategy will require different approaches depending on the FSA’s sphere of control, dependency and influence. Key principles to bear in mind are: 
+The delivery strategy will require different approaches depending on the FSA’s sphere of control, dependency and influence. 
 
-- **Fix what you own:** within the FSA’s control and mandate. See [early actions](early-actions) for suggested ways to get started. 
+Key principles to bear in mind are: 
+
+- **Fix what you own:** within the FSA’s control and mandate.
 
 - **Collaborate proactively:** lead where the FSA has authority and interest
 
 - **Enable others:** facilitate adoption and engagement
+
+See [early actions](early-actions) for suggested ways to get started. 
 
 These recommendations should be considered in light of [service success criteria](service-success-criteria). 
 
